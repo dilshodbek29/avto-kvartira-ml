@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narxni ML orqali baholash</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">MACHINE LEARNING · REGRESSION</div>
+      <h1>Bozor narxini <span>baholash</span></h1>
+      <p>Avtomobil yoki kvartira xususiyatlarini kiriting va modeldan taxminiy narx oling.</p>
+    </header>
+    <nav class="tabs">
+      <a class="{{ 'active' if kind == 'car' else '' }}" href="/?kind=car" onclick="return setKind('car')">🚗 Avtomobil</a>
+      <a class="{{ 'active' if kind == 'house' else '' }}" href="/?kind=house" onclick="return setKind('house')">🏠 Kvartira</a>
+    </nav>
+    <form method="POST" id="form">
+      <input type="hidden" name="kind" id="kind" value="{{ kind }}">
+      <section id="carFields" class="fields" style="{{ '' if kind == 'car' else 'display:none' }}">
+        <label>Marka<select name="brand"><option>Chevrolet</option><option>Toyota</option><option>Kia</option><option>Hyundai</option><option>BMW</option><option>Mercedes</option><option>Lexus</option></select></label>
+        <label>Ishlab chiqarilgan yil<input name="year" type="number" min="1980" max="2026" value="2018" required></label>
+        <label>Probeg (km)<input name="mileage" type="number" min="0" value="80000" required></label>
+        <label>Motor hajmi (L)<input name="engine" type="number" step="0.1" min="0.5" value="1.6" required></label>
+        <label>Ot kuchi<input name="horsepower" type="number" min="40" value="120" required></label>
+        <label>Yoqilg‘i<select name="fuel"><option>Benzin</option><option>Gaz</option><option>Dizel</option><option>Gibrid</option><option>Elektr</option></select></label>
+        <label>Uzatma<select name="transmission"><option>Avtomat</option><option>Mexanika</option></select></label>
+      </section>
+      <section id="houseFields" class="fields" style="{{ '' if kind == 'house' else 'display:none' }}">
+        <label>Xonalar soni<input name="rooms" type="number" min="1" max="10" value="3" required></label>
+        <label>Maydon (m²)<input name="area" type="number" min="15" step="0.1" value="75" required></label>
+        <label>Qavat<input name="floor" type="number" min="1" max="30" value="4" required></label>
+        <label>Binodagi jami qavat<input name="total_floors" type="number" min="1" max="30" value="9" required></label>
+        <label>Tuman<select name="district"><option>Chilonzor</option><option>Yunusobod</option><option>Mirzo Ulug‘bek</option><option>Yakkasaroy</option><option>Sergeli</option><option>Olmazor</option><option>Uchtepa</option></select></label>
+        <label>Holati<select name="condition"><option>Yangi</option><option>Yaxshi</option><option>Ta’mirtalab</option></select></label>
+        <label>Bino turi<select name="building_type"><option>Yangi qurilish</option><option>Panel</option><option>G‘isht</option></select></label>
+      </section>
+      <button type="submit">Narxni hisoblash <span>→</span></button>
+    </form>
+    {% if result %}
+    <div class="result"><div>{{ result.label }}</div><strong>{{ result.value }} {{ result.unit }}</strong><small>Model bashorati — real savdo narxi emas.</small></div>
+    {% endif %}
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <footer>Demo loyiha · Flask + Scikit-learn · Random Forest Regression</footer>
+  </main>
+  <script>
+    function setKind(k) {
+      document.getElementById('kind').value = k;
+      document.getElementById('carFields').style.display = k === 'car' ? 'grid' : 'none';
+      document.getElementById('houseFields').style.display = k === 'house' ? 'grid' : 'none';
+      document.querySelectorAll('.tabs a').forEach(a => a.classList.remove('active'));
+      event.currentTarget.classList.add('active');
+      return false;
+    }
+  </script>
+</body>
+</html>

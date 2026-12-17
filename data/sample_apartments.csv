@@ -1,0 +1,3001 @@
+rooms,area,floor,total_floors,district,condition,building_type,price
+2,39,9,16,Uchtepa,Yangi,Panel,38364.84441594716
+3,67,8,16,Uchtepa,Yaxshi,Panel,63645.99036139631
+3,82,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,75326.12278917848
+2,206,5,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,203178.21813631168
+5,68,4,5,Mirzo Ulug‘bek,Yangi,G‘isht,83324.42318483368
+5,204,5,5,Uchtepa,Yangi,Yangi qurilish,213949.83747113287
+3,129,9,9,Yakkasaroy,Ta’mirtalab,Panel,116965.73295501183
+1,209,5,5,Uchtepa,Ta’mirtalab,G‘isht,142268.8412036822
+1,187,9,9,Sergeli,Ta’mirtalab,Panel,106696.37407143014
+2,82,5,5,Uchtepa,Yaxshi,Yangi qurilish,75744.02251716875
+5,134,11,16,Chilonzor,Yaxshi,G‘isht,139760.08972263645
+3,164,1,12,Sergeli,Ta’mirtalab,Yangi qurilish,127106.538448699
+1,40,5,5,Olmazor,Ta’mirtalab,G‘isht,25327.350049374843
+3,154,3,12,Yunusobod,Ta’mirtalab,Yangi qurilish,144157.43493598822
+5,114,4,12,Olmazor,Yangi,Panel,82093.68304292379
+3,31,9,9,Yunusobod,Ta’mirtalab,Panel,25196.585159351336
+3,194,4,16,Uchtepa,Yangi,Panel,146990.66646967636
+1,76,8,16,Uchtepa,Yangi,Panel,62829.89997348108
+5,195,15,16,Chilonzor,Yaxshi,Panel,161950.6149235047
+1,65,5,5,Yakkasaroy,Yaxshi,G‘isht,81239.21377306759
+5,130,8,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,154328.27962238723
+2,97,2,16,Uchtepa,Ta’mirtalab,Panel,60345.44542021934
+1,199,5,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,178420.05761041172
+2,210,9,9,Olmazor,Ta’mirtalab,G‘isht,156892.0718935792
+1,175,6,9,Chilonzor,Yangi,Panel,163734.96795616476
+1,189,9,9,Yunusobod,Yangi,Panel,189880.4404506631
+1,174,12,12,Uchtepa,Yangi,Yangi qurilish,170532.53377131114
+4,82,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,87655.06800777624
+5,204,10,16,Olmazor,Ta’mirtalab,Yangi qurilish,160888.56303946665
+2,128,9,12,Uchtepa,Ta’mirtalab,Yangi qurilish,88051.02188282913
+4,91,3,5,Uchtepa,Yangi,G‘isht,93682.87345855746
+2,62,10,16,Chilonzor,Yangi,Yangi qurilish,82443.48930127971
+3,163,12,12,Yunusobod,Yaxshi,Panel,159319.127642038
+2,79,9,9,Olmazor,Yaxshi,G‘isht,78599.84350984402
+5,152,9,9,Uchtepa,Yangi,Panel,138160.02784212044
+3,37,12,12,Uchtepa,Ta’mirtalab,G‘isht,40115.33872959886
+3,148,5,5,Olmazor,Yangi,G‘isht,144299.2455814382
+5,150,6,12,Chilonzor,Yaxshi,Panel,126632.71881060867
+4,127,12,12,Olmazor,Ta’mirtalab,G‘isht,80546.39246948612
+1,153,8,9,Yunusobod,Yangi,G‘isht,182038.4249953603
+1,218,9,9,Olmazor,Ta’mirtalab,Panel,132053.18638292767
+2,188,11,12,Yakkasaroy,Yaxshi,G‘isht,238189.0938852778
+1,110,2,12,Yunusobod,Ta’mirtalab,Yangi qurilish,93267.75350862928
+4,194,6,9,Olmazor,Yaxshi,Yangi qurilish,180497.511233144
+3,211,6,16,Uchtepa,Ta’mirtalab,Panel,127818.92831756842
+1,56,3,16,Yakkasaroy,Yaxshi,Panel,54807.552272734574
+3,94,9,9,Olmazor,Yangi,Panel,80478.44909404182
+5,169,12,12,Chilonzor,Ta’mirtalab,G‘isht,140172.35800571513
+5,125,16,16,Yunusobod,Ta’mirtalab,Panel,107293.53966666733
+5,51,4,5,Chilonzor,Yaxshi,G‘isht,66425.31005316116
+5,117,8,12,Yunusobod,Ta’mirtalab,G‘isht,106083.34159303067
+4,97,4,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,102049.84998163955
+5,169,2,5,Yakkasaroy,Yaxshi,Panel,189896.94962162388
+5,125,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,133957.31158602439
+4,52,14,16,Yakkasaroy,Yaxshi,Panel,65185.12005666874
+3,34,2,16,Yunusobod,Ta’mirtalab,Panel,38929.81214194851
+5,81,11,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,88943.12125356455
+3,55,1,12,Olmazor,Yaxshi,Yangi qurilish,57216.26200844945
+1,195,5,5,Yakkasaroy,Yangi,Panel,238574.5715586575
+1,77,2,5,Chilonzor,Yangi,Yangi qurilish,88485.58998855522
+3,148,7,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,166281.3366737787
+1,49,2,12,Olmazor,Ta’mirtalab,Panel,29689.58627997138
+1,111,5,5,Yunusobod,Yangi,G‘isht,127808.96304251517
+2,207,5,5,Uchtepa,Yangi,Panel,173528.5501645042
+3,150,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,189866.1939038812
+3,81,14,16,Sergeli,Yaxshi,Yangi qurilish,69005.54862128731
+3,170,16,16,Yakkasaroy,Yaxshi,G‘isht,203572.80746883154
+3,122,6,16,Sergeli,Yangi,Panel,100325.06293441945
+5,70,5,5,Olmazor,Ta’mirtalab,G‘isht,59668.4047593337
+2,219,7,12,Yunusobod,Yaxshi,Yangi qurilish,254203.00046750196
+3,207,2,16,Mirzo Ulug‘bek,Yangi,Panel,224800.16263401147
+4,135,10,12,Yakkasaroy,Ta’mirtalab,Panel,122295.94156498845
+2,31,12,16,Yunusobod,Ta’mirtalab,G‘isht,36707.97228859305
+1,105,5,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,122281.70143250845
+1,125,5,5,Uchtepa,Ta’mirtalab,G‘isht,73180.110085881
+2,206,7,9,Yunusobod,Yaxshi,G‘isht,210880.15301438278
+2,167,3,9,Yunusobod,Yangi,G‘isht,213184.50719978297
+1,68,5,5,Sergeli,Yangi,Yangi qurilish,73072.10827517608
+2,124,7,12,Chilonzor,Yangi,Yangi qurilish,137337.48346731433
+4,60,6,16,Chilonzor,Yangi,G‘isht,58767.32975025113
+5,117,5,5,Uchtepa,Yaxshi,Panel,89405.01842646579
+3,129,7,9,Yunusobod,Yaxshi,G‘isht,132931.29995282373
+1,124,11,12,Chilonzor,Yaxshi,G‘isht,115644.90197848849
+4,108,1,9,Sergeli,Ta’mirtalab,Panel,65311.27726759507
+1,110,5,5,Yakkasaroy,Yangi,Yangi qurilish,169511.35047237933
+1,180,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,193248.69883158623
+3,123,5,5,Yakkasaroy,Yangi,Yangi qurilish,204950.47555431578
+3,33,16,16,Yunusobod,Ta’mirtalab,Yangi qurilish,32599.390956590956
+2,169,1,9,Uchtepa,Yangi,Yangi qurilish,162169.79543527894
+5,145,14,16,Chilonzor,Yangi,Yangi qurilish,176710.80000739323
+1,160,5,12,Yakkasaroy,Yangi,Panel,204027.82074387773
+1,163,1,9,Yunusobod,Yangi,G‘isht,191142.16548379237
+3,58,2,16,Sergeli,Ta’mirtalab,G‘isht,47380.95679809238
+3,214,9,9,Yakkasaroy,Yaxshi,Panel,228252.6186485282
+5,218,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,298811.27189265075
+1,53,10,16,Yakkasaroy,Yaxshi,Panel,50710.37516504897
+3,67,12,12,Yunusobod,Yaxshi,G‘isht,75131.45839311511
+1,73,2,9,Chilonzor,Ta’mirtalab,Yangi qurilish,62181.85013834859
+1,213,2,12,Uchtepa,Ta’mirtalab,Yangi qurilish,159109.93384455348
+3,206,15,16,Sergeli,Ta’mirtalab,Yangi qurilish,161362.38445648187
+4,76,9,9,Sergeli,Yangi,G‘isht,70325.42776408927
+1,147,13,16,Uchtepa,Yaxshi,Yangi qurilish,117825.01054225299
+5,72,9,16,Uchtepa,Yaxshi,G‘isht,64020.324720332756
+3,32,3,16,Sergeli,Yaxshi,Yangi qurilish,33971.964552674784
+3,69,5,5,Olmazor,Ta’mirtalab,Panel,46066.191573668795
+5,40,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,47460.351733145835
+2,190,2,5,Yunusobod,Ta’mirtalab,Yangi qurilish,192377.65711517626
+2,178,3,12,Sergeli,Yangi,Yangi qurilish,175374.86650914082
+4,60,6,9,Uchtepa,Yaxshi,G‘isht,53513.82427672346
+1,135,8,16,Uchtepa,Ta’mirtalab,G‘isht,85364.68517559869
+5,65,5,5,Yakkasaroy,Yangi,G‘isht,87109.98053228225
+5,135,3,9,Uchtepa,Ta’mirtalab,Yangi qurilish,107028.3325860666
+5,199,9,9,Yunusobod,Yangi,G‘isht,243821.28834913782
+3,196,3,16,Chilonzor,Yangi,Yangi qurilish,222924.19152296687
+4,187,4,5,Mirzo Ulug‘bek,Yangi,Panel,201181.93166291324
+5,72,9,9,Yunusobod,Ta’mirtalab,G‘isht,68742.94168207375
+1,62,7,16,Uchtepa,Ta’mirtalab,G‘isht,38277.97659134036
+2,56,10,16,Chilonzor,Ta’mirtalab,Yangi qurilish,44974.620364529976
+3,49,7,16,Yakkasaroy,Yangi,Panel,65909.51086218156
+4,144,5,12,Olmazor,Ta’mirtalab,Yangi qurilish,111875.79993992271
+4,153,5,5,Chilonzor,Yangi,Panel,139803.46165571958
+5,197,5,5,Chilonzor,Yangi,G‘isht,208666.39183271016
+3,42,1,9,Yakkasaroy,Yangi,Yangi qurilish,68029.33707254352
+1,76,9,9,Uchtepa,Yangi,Yangi qurilish,82393.46319765349
+1,166,3,12,Chilonzor,Yaxshi,Yangi qurilish,173221.41048238764
+5,157,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,138094.22435716484
+3,108,12,12,Uchtepa,Yangi,Panel,89786.14775969474
+4,54,9,9,Sergeli,Yangi,G‘isht,62369.494595339405
+3,119,5,5,Sergeli,Yaxshi,Yangi qurilish,110051.49122867084
+5,58,15,16,Yunusobod,Yangi,Panel,67830.69838022359
+2,129,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,122328.99477768925
+1,200,5,5,Yakkasaroy,Yaxshi,Panel,214672.9107126048
+4,63,9,9,Yunusobod,Yaxshi,Yangi qurilish,79863.79083500188
+3,48,6,16,Yakkasaroy,Yangi,Yangi qurilish,74892.34974478425
+5,168,14,16,Uchtepa,Ta’mirtalab,Yangi qurilish,118615.76341131903
+1,29,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,25346.236540517733
+2,216,11,12,Uchtepa,Ta’mirtalab,Yangi qurilish,161074.74054883097
+5,176,2,12,Yakkasaroy,Yaxshi,Panel,194125.86577124335
+5,103,4,16,Olmazor,Yangi,Panel,96305.70894591148
+1,95,3,16,Mirzo Ulug‘bek,Yangi,G‘isht,112663.21841439941
+5,100,9,12,Sergeli,Yangi,G‘isht,83950.80132287956
+1,102,7,12,Olmazor,Yaxshi,Yangi qurilish,89694.39700194122
+1,188,9,9,Olmazor,Yangi,Panel,141286.8065334121
+5,180,5,16,Uchtepa,Yangi,G‘isht,171632.43631068943
+1,64,3,16,Chilonzor,Yangi,Yangi qurilish,70182.05384691346
+2,60,10,16,Olmazor,Yangi,G‘isht,65178.15975122256
+1,130,3,16,Sergeli,Yangi,Yangi qurilish,133009.8122166365
+3,151,12,12,Olmazor,Yaxshi,Panel,105916.61839395216
+1,166,2,16,Chilonzor,Ta’mirtalab,G‘isht,123808.76038884046
+2,86,8,16,Yakkasaroy,Yaxshi,Panel,98579.85774244374
+2,119,5,5,Uchtepa,Yangi,Panel,101132.23857941195
+4,45,5,5,Uchtepa,Yaxshi,Panel,23900.466024449666
+3,113,13,16,Yunusobod,Yangi,Panel,120576.57265519214
+1,159,7,9,Yakkasaroy,Yaxshi,G‘isht,185886.16114651877
+3,84,13,16,Uchtepa,Yangi,G‘isht,76504.40528565805
+3,87,9,9,Uchtepa,Yaxshi,Yangi qurilish,88147.0192513255
+2,115,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,110573.69586722583
+3,193,2,16,Olmazor,Yaxshi,G‘isht,163142.47007803174
+2,142,12,12,Olmazor,Ta’mirtalab,Panel,77734.9847905947
+2,204,1,12,Yunusobod,Yaxshi,Panel,183813.1008663021
+4,37,6,9,Chilonzor,Ta’mirtalab,G‘isht,34861.825472261975
+2,190,11,12,Chilonzor,Ta’mirtalab,G‘isht,144647.5069429973
+2,33,9,9,Yunusobod,Yaxshi,Yangi qurilish,35052.496106131264
+1,87,9,16,Olmazor,Yaxshi,G‘isht,70937.64995792977
+4,108,7,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,126167.05223046408
+4,71,5,5,Sergeli,Yangi,Yangi qurilish,73301.94589613375
+4,217,12,12,Chilonzor,Yangi,G‘isht,228028.4417993953
+1,199,6,16,Sergeli,Ta’mirtalab,Panel,106997.36975204234
+3,136,14,16,Olmazor,Yaxshi,Yangi qurilish,125444.11942714218
+2,113,1,5,Uchtepa,Ta’mirtalab,Panel,60300.13841570259
+4,173,11,16,Mirzo Ulug‘bek,Yaxshi,Panel,162864.45752347953
+2,163,9,9,Yakkasaroy,Yangi,Panel,202705.39400392436
+3,118,11,16,Yakkasaroy,Yaxshi,Yangi qurilish,164485.9137520343
+3,186,7,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,195628.4347659539
+4,62,12,16,Sergeli,Yaxshi,Panel,54400.56654392234
+4,79,8,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,97360.10882860296
+5,28,10,12,Olmazor,Yaxshi,Panel,18430.23573564322
+3,48,12,12,Chilonzor,Yangi,Panel,45307.756460259676
+5,63,5,5,Yunusobod,Yangi,Yangi qurilish,83738.78961112438
+5,146,12,16,Sergeli,Ta’mirtalab,G‘isht,105927.97510901761
+3,191,5,5,Sergeli,Yaxshi,Panel,130665.46053069025
+4,140,4,16,Uchtepa,Yaxshi,G‘isht,117981.97332974125
+5,111,5,5,Sergeli,Yangi,G‘isht,103911.16427102534
+5,77,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,62684.443056784934
+2,44,9,9,Yakkasaroy,Yaxshi,Yangi qurilish,72349.0750917215
+4,139,3,5,Olmazor,Ta’mirtalab,G‘isht,104911.39487169287
+3,52,5,5,Uchtepa,Ta’mirtalab,Panel,28999.646593175858
+1,179,4,5,Olmazor,Ta’mirtalab,Yangi qurilish,136181.1309864697
+2,104,7,9,Yakkasaroy,Yangi,Yangi qurilish,168734.646446508
+5,93,9,9,Chilonzor,Yaxshi,Panel,82564.56658292435
+5,30,5,5,Yunusobod,Yaxshi,Panel,44699.90221334259
+4,72,3,5,Olmazor,Ta’mirtalab,Yangi qurilish,78637.81847246573
+5,27,11,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,33083.26571657601
+3,166,5,9,Olmazor,Yangi,Panel,132986.3406702344
+4,120,14,16,Chilonzor,Ta’mirtalab,Panel,78608.63986186529
+1,178,15,16,Yakkasaroy,Yangi,Yangi qurilish,259935.92494988066
+2,135,5,5,Uchtepa,Ta’mirtalab,Yangi qurilish,108501.26783442269
+1,211,12,16,Yunusobod,Ta’mirtalab,Yangi qurilish,198772.20923458866
+5,177,4,12,Chilonzor,Yangi,Panel,172426.09235855547
+4,53,15,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,76202.08911077732
+5,47,4,9,Chilonzor,Yaxshi,Yangi qurilish,48713.318505448355
+3,198,5,5,Sergeli,Ta’mirtalab,G‘isht,125967.25173415626
+3,77,13,16,Yunusobod,Ta’mirtalab,G‘isht,82336.35578142782
+4,174,6,12,Yunusobod,Yangi,Panel,181462.7525263416
+3,147,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,103896.63900872841
+2,161,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,192547.80558312262
+2,77,5,5,Sergeli,Yaxshi,G‘isht,62556.33742739278
+3,86,7,9,Uchtepa,Yangi,G‘isht,91670.35373635881
+1,133,4,9,Uchtepa,Yangi,Yangi qurilish,137002.9068814603
+1,29,9,9,Olmazor,Yaxshi,Panel,23313.50525102016
+1,85,1,16,Uchtepa,Yangi,G‘isht,88294.78613334183
+1,123,6,16,Olmazor,Yangi,Yangi qurilish,135806.7105723083
+1,64,3,12,Chilonzor,Ta’mirtalab,Yangi qurilish,57535.954369696396
+1,80,1,12,Uchtepa,Yaxshi,Yangi qurilish,89924.77777398488
+1,216,1,16,Yakkasaroy,Yaxshi,Panel,231227.74948864218
+5,81,2,9,Chilonzor,Ta’mirtalab,Panel,67989.05023153475
+1,200,12,12,Sergeli,Yangi,Yangi qurilish,191630.3220672262
+3,205,12,12,Yunusobod,Ta’mirtalab,G‘isht,187403.02983672623
+1,156,9,9,Yakkasaroy,Yangi,Panel,187010.60330682897
+5,54,2,16,Sergeli,Ta’mirtalab,Yangi qurilish,48588.550053460625
+2,65,5,5,Chilonzor,Yangi,G‘isht,86758.5834142366
+4,207,5,5,Yakkasaroy,Yangi,G‘isht,301871.1167089783
+4,25,9,9,Chilonzor,Yangi,Yangi qurilish,37837.967232484036
+4,123,14,16,Chilonzor,Yaxshi,G‘isht,116230.80685084045
+4,141,5,9,Yunusobod,Ta’mirtalab,Yangi qurilish,140585.37557927094
+3,188,5,5,Olmazor,Ta’mirtalab,G‘isht,125904.63773976562
+4,199,11,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,164061.2402635407
+5,80,5,5,Chilonzor,Yangi,Yangi qurilish,105065.40465798398
+2,122,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,92776.23260156164
+5,148,4,16,Yakkasaroy,Yaxshi,G‘isht,203238.9579147441
+5,213,3,9,Chilonzor,Yangi,Panel,209022.14445090495
+4,133,5,5,Yakkasaroy,Ta’mirtalab,Panel,123775.96288989868
+5,48,9,9,Yunusobod,Ta’mirtalab,G‘isht,52627.806290754066
+1,205,10,12,Sergeli,Yangi,Panel,152241.74808338287
+3,124,12,16,Uchtepa,Yaxshi,Yangi qurilish,111819.82657257216
+4,59,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,51671.512859236784
+5,62,4,9,Olmazor,Ta’mirtalab,Panel,40560.92756681351
+1,64,12,12,Chilonzor,Yangi,Yangi qurilish,74392.03238233725
+5,165,12,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,144029.01789674218
+1,210,4,12,Uchtepa,Yangi,G‘isht,194173.69083747486
+2,111,9,9,Chilonzor,Yaxshi,Yangi qurilish,123571.45875842076
+4,44,8,16,Uchtepa,Yangi,Panel,39877.814723089396
+2,198,5,5,Chilonzor,Ta’mirtalab,G‘isht,137619.5416201497
+5,148,2,16,Yakkasaroy,Ta’mirtalab,G‘isht,157494.86703130187
+5,136,8,16,Yunusobod,Yangi,Yangi qurilish,174136.4936196114
+1,36,2,12,Chilonzor,Yaxshi,G‘isht,31273.976288511116
+2,214,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,298267.9699540854
+1,40,7,9,Sergeli,Ta’mirtalab,Panel,18000.0
+4,144,5,9,Olmazor,Yangi,Panel,115436.29958823218
+5,141,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,181041.75247705678
+4,125,5,5,Yakkasaroy,Yangi,G‘isht,176367.48022293372
+1,132,6,12,Yunusobod,Ta’mirtalab,Yangi qurilish,121289.63184838246
+1,102,12,12,Olmazor,Yangi,G‘isht,109532.69609594895
+1,136,9,9,Yunusobod,Yaxshi,G‘isht,147187.9180571684
+3,95,8,9,Uchtepa,Yangi,Panel,83829.36567170786
+4,117,5,5,Yunusobod,Yaxshi,Panel,114831.25316618243
+1,157,3,16,Sergeli,Ta’mirtalab,Yangi qurilish,113293.18104539205
+5,169,15,16,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,166608.9949148188
+2,54,5,5,Uchtepa,Yangi,G‘isht,63965.31292903736
+3,218,1,9,Yunusobod,Ta’mirtalab,Panel,154923.79199003082
+4,43,12,12,Uchtepa,Yangi,Yangi qurilish,48139.1971847842
+3,78,5,5,Olmazor,Ta’mirtalab,Panel,49723.550135410216
+3,92,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,95971.97797047038
+2,88,3,16,Yakkasaroy,Yangi,G‘isht,132527.61409157736
+3,93,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,117076.91993637387
+2,87,12,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,93194.13261887807
+2,110,15,16,Yakkasaroy,Yangi,Yangi qurilish,178750.93166042466
+4,173,6,12,Yunusobod,Yangi,Panel,189777.71784562737
+5,186,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,173299.2325700895
+5,92,5,5,Uchtepa,Ta’mirtalab,Yangi qurilish,68628.78149388915
+2,75,5,12,Uchtepa,Yangi,Yangi qurilish,72195.00554334647
+2,156,4,9,Chilonzor,Yaxshi,G‘isht,157791.7722146279
+1,36,15,16,Olmazor,Ta’mirtalab,Panel,18000.0
+2,111,11,12,Yunusobod,Yangi,G‘isht,127831.03473013005
+3,67,2,5,Sergeli,Yangi,Panel,47728.11778689639
+2,143,3,9,Sergeli,Yangi,Panel,128714.3889227119
+4,40,12,12,Uchtepa,Yaxshi,Yangi qurilish,40265.49258717019
+1,186,3,12,Sergeli,Yaxshi,Panel,130159.47210763392
+3,77,4,12,Olmazor,Yangi,G‘isht,68667.34343303119
+2,125,5,5,Olmazor,Yaxshi,Yangi qurilish,122869.55459947984
+3,136,5,5,Sergeli,Ta’mirtalab,Panel,68046.43093592383
+1,117,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,84677.28415619711
+3,112,11,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,99746.053653432
+4,77,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,82720.27200030377
+5,175,10,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,211041.2149584332
+2,125,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,179862.98765712185
+3,67,4,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,97259.90282877177
+4,76,5,5,Yakkasaroy,Yaxshi,G‘isht,96479.57773045216
+3,110,1,9,Yunusobod,Yaxshi,Yangi qurilish,137864.01100094526
+3,189,12,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,146586.48428672508
+2,212,5,5,Sergeli,Yangi,Yangi qurilish,203408.04985793927
+5,100,12,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,102608.50170871941
+4,102,1,5,Chilonzor,Yangi,Panel,81819.92025672673
+5,50,5,5,Chilonzor,Yaxshi,Panel,52438.81093373661
+4,131,7,12,Olmazor,Yaxshi,G‘isht,110098.15883761123
+2,71,2,12,Uchtepa,Ta’mirtalab,Yangi qurilish,49574.097526259575
+2,184,9,12,Sergeli,Ta’mirtalab,G‘isht,134229.0420769977
+1,129,5,5,Chilonzor,Yangi,Panel,114100.67698349625
+4,68,5,5,Yakkasaroy,Ta’mirtalab,Panel,71932.40511295553
+4,203,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,199818.3777395726
+2,184,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,251250.14566477222
+1,83,4,16,Uchtepa,Ta’mirtalab,G‘isht,54540.67032412397
+5,48,9,9,Olmazor,Yangi,G‘isht,50154.49323477117
+2,76,5,12,Olmazor,Yaxshi,G‘isht,76013.8245360523
+3,98,2,5,Yakkasaroy,Yangi,Yangi qurilish,160754.55045362347
+1,104,5,12,Sergeli,Yangi,G‘isht,89735.46576909319
+1,185,5,5,Uchtepa,Yaxshi,Yangi qurilish,157455.55508551872
+5,213,9,9,Sergeli,Ta’mirtalab,G‘isht,140878.88473302568
+4,170,6,9,Sergeli,Yaxshi,Panel,126823.7192553301
+1,189,5,5,Chilonzor,Yaxshi,G‘isht,186278.12153533165
+1,49,5,5,Uchtepa,Yaxshi,Yangi qurilish,48214.883413103555
+3,54,11,16,Olmazor,Yangi,G‘isht,44190.90094714529
+4,202,9,9,Mirzo Ulug‘bek,Yangi,Panel,222049.35602343667
+3,144,10,12,Yunusobod,Yangi,Panel,158560.7143234189
+5,70,12,12,Uchtepa,Yangi,Panel,62606.51754690725
+4,179,11,12,Uchtepa,Ta’mirtalab,G‘isht,136769.75486141082
+4,59,7,12,Mirzo Ulug‘bek,Yaxshi,Panel,52478.39073659221
+2,174,5,16,Yunusobod,Yangi,Panel,183369.42488290535
+4,197,1,12,Olmazor,Yaxshi,Panel,139524.2111699905
+5,120,9,9,Sergeli,Yaxshi,Yangi qurilish,117604.52240501436
+1,152,9,9,Uchtepa,Yangi,G‘isht,142228.87556231668
+4,167,11,16,Yakkasaroy,Ta’mirtalab,G‘isht,188815.3428089577
+5,196,8,9,Yakkasaroy,Ta’mirtalab,Panel,182879.22583960343
+3,138,3,12,Yunusobod,Ta’mirtalab,G‘isht,121048.41488260732
+4,82,11,16,Sergeli,Ta’mirtalab,Yangi qurilish,60647.89161926331
+2,64,4,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,77697.04793341705
+1,94,5,5,Yunusobod,Ta’mirtalab,G‘isht,79357.09573203196
+5,35,5,5,Olmazor,Yaxshi,G‘isht,45307.083310507354
+2,161,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,207633.0807989512
+4,97,12,12,Yunusobod,Yangi,Yangi qurilish,121583.11960787475
+2,163,4,12,Uchtepa,Ta’mirtalab,Panel,95274.2509300372
+2,37,6,9,Uchtepa,Yaxshi,G‘isht,33126.44485920095
+4,87,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,98550.37066829577
+2,102,1,12,Mirzo Ulug‘bek,Yangi,G‘isht,130238.84894848
+5,42,5,5,Yunusobod,Yaxshi,G‘isht,61227.83044588202
+1,186,3,12,Sergeli,Yangi,Yangi qurilish,186493.62239569623
+1,141,7,16,Sergeli,Yangi,Panel,116567.68852812305
+1,189,1,9,Sergeli,Yangi,G‘isht,163083.43099101822
+2,181,3,9,Olmazor,Yangi,G‘isht,171499.96852298334
+1,31,7,12,Yakkasaroy,Yaxshi,G‘isht,35257.79008477005
+2,193,1,5,Sergeli,Yangi,G‘isht,174328.35945877372
+1,38,12,12,Sergeli,Yangi,G‘isht,37068.05490919711
+4,194,9,9,Olmazor,Ta’mirtalab,G‘isht,144279.3240351059
+1,155,8,9,Olmazor,Yangi,G‘isht,154130.03705000525
+5,184,5,5,Chilonzor,Yaxshi,Yangi qurilish,200831.35156564743
+5,122,14,16,Sergeli,Ta’mirtalab,Panel,69255.82389153427
+4,56,9,9,Uchtepa,Ta’mirtalab,Panel,28826.79735689258
+4,54,1,5,Yakkasaroy,Yangi,Panel,74154.21019958465
+4,48,11,16,Yakkasaroy,Yangi,Yangi qurilish,89323.94720759788
+5,182,8,16,Sergeli,Ta’mirtalab,G‘isht,124551.94879905641
+3,129,12,12,Yakkasaroy,Yaxshi,G‘isht,155757.44184613536
+4,67,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,82082.0137186021
+3,49,12,16,Uchtepa,Yaxshi,G‘isht,47040.37957604939
+4,40,5,5,Chilonzor,Yaxshi,Yangi qurilish,48167.41985431933
+2,75,4,5,Olmazor,Yaxshi,G‘isht,57660.06251845855
+1,171,12,12,Yunusobod,Yangi,Yangi qurilish,222514.14944882045
+5,199,9,9,Yunusobod,Yangi,G‘isht,246690.8190542711
+4,143,5,5,Sergeli,Yangi,Panel,117089.34668359807
+4,219,4,12,Sergeli,Yangi,Panel,166703.22966700923
+2,101,9,9,Uchtepa,Ta’mirtalab,G‘isht,69154.24066077625
+4,89,6,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,89028.25543676101
+3,160,5,5,Chilonzor,Yaxshi,G‘isht,165257.05028882655
+1,51,7,16,Yunusobod,Yangi,Panel,58878.90486113474
+5,202,3,12,Yakkasaroy,Yangi,G‘isht,286778.7033541023
+5,177,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,135364.10921744228
+5,31,12,12,Yunusobod,Yaxshi,Yangi qurilish,45062.748034503195
+3,61,14,16,Uchtepa,Ta’mirtalab,Panel,35735.45696683769
+2,147,5,5,Yakkasaroy,Yaxshi,Panel,157718.00668593307
+1,169,13,16,Sergeli,Ta’mirtalab,G‘isht,102961.84013185713
+4,67,2,9,Olmazor,Yangi,Panel,52813.05129060868
+5,170,16,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,138659.3759916434
+1,117,5,5,Olmazor,Yaxshi,Yangi qurilish,106127.06508902684
+4,156,1,12,Uchtepa,Yaxshi,Yangi qurilish,159468.34350913452
+1,107,12,16,Olmazor,Yaxshi,Panel,81487.79731234079
+4,113,8,9,Mirzo Ulug‘bek,Yangi,Panel,116632.42932082192
+1,101,5,5,Olmazor,Yaxshi,Panel,63374.814420388764
+5,55,4,9,Yunusobod,Ta’mirtalab,Yangi qurilish,62108.70902627765
+1,62,12,12,Chilonzor,Ta’mirtalab,G‘isht,46563.79888427439
+3,57,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,71556.21717178026
+4,181,5,9,Yakkasaroy,Yaxshi,Yangi qurilish,255530.61494998957
+5,107,7,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,114685.8079869868
+2,99,11,12,Yunusobod,Ta’mirtalab,G‘isht,81868.45906028603
+5,191,4,12,Yunusobod,Yangi,G‘isht,228400.5146359537
+1,198,16,16,Uchtepa,Yaxshi,G‘isht,163416.74009939356
+3,70,4,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,51228.52920598315
+5,94,4,9,Olmazor,Yaxshi,G‘isht,86515.66436073075
+2,105,9,9,Yunusobod,Yangi,G‘isht,118165.46616211932
+3,188,8,12,Chilonzor,Yaxshi,Yangi qurilish,197498.70522335992
+3,155,1,12,Chilonzor,Yaxshi,Panel,131408.9188989134
+2,131,9,9,Yunusobod,Yaxshi,Yangi qurilish,163601.76706282672
+4,70,4,12,Olmazor,Yangi,G‘isht,72670.20025343359
+3,100,2,12,Yakkasaroy,Yangi,G‘isht,139135.2229923699
+4,30,9,16,Sergeli,Yaxshi,Yangi qurilish,41510.533065228024
+3,162,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,120175.33276464928
+5,204,1,16,Chilonzor,Yaxshi,Yangi qurilish,221908.68399265938
+3,178,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,150325.87248739402
+4,85,15,16,Uchtepa,Ta’mirtalab,Yangi qurilish,67908.63368930068
+4,119,5,5,Yakkasaroy,Yangi,G‘isht,167325.11842524336
+5,211,3,16,Sergeli,Yangi,Panel,168685.31370976986
+5,107,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,129231.83261856352
+2,188,14,16,Olmazor,Yaxshi,Panel,133536.40470909042
+2,137,11,16,Sergeli,Ta’mirtalab,G‘isht,87650.28452398661
+2,122,11,16,Yunusobod,Yaxshi,G‘isht,133803.61842001573
+3,139,13,16,Sergeli,Ta’mirtalab,Yangi qurilish,97182.99219513136
+3,68,8,9,Chilonzor,Ta’mirtalab,Yangi qurilish,51864.03603231934
+1,107,2,5,Yunusobod,Yaxshi,Panel,100384.67671960805
+5,84,11,16,Yunusobod,Yaxshi,Panel,82626.76835197043
+5,172,11,12,Olmazor,Yangi,G‘isht,166558.42995563627
+4,144,14,16,Olmazor,Ta’mirtalab,Yangi qurilish,116730.53369477805
+2,102,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,93140.88229079767
+5,185,6,12,Uchtepa,Ta’mirtalab,Panel,110898.93770468321
+2,113,9,9,Olmazor,Yangi,Yangi qurilish,110755.18086561532
+2,210,1,9,Yakkasaroy,Yangi,G‘isht,292731.58577938756
+5,143,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,146555.81254802502
+5,197,3,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,222890.0673123924
+3,217,11,12,Sergeli,Yaxshi,Panel,147010.96412257638
+1,88,5,5,Sergeli,Yaxshi,G‘isht,65516.6878420717
+1,75,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,94957.09826666352
+5,187,5,5,Chilonzor,Yaxshi,G‘isht,181301.63436384665
+2,70,9,12,Sergeli,Yangi,G‘isht,69468.0190620189
+4,171,3,12,Sergeli,Ta’mirtalab,Panel,106111.78668335066
+2,59,5,5,Yunusobod,Yaxshi,Yangi qurilish,69020.09162314629
+3,194,5,12,Sergeli,Yaxshi,Yangi qurilish,177551.50865143462
+5,159,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,225991.16340400252
+3,126,7,16,Yakkasaroy,Ta’mirtalab,Panel,116896.14854429624
+3,112,1,12,Chilonzor,Yangi,G‘isht,107826.0908817723
+3,149,11,12,Mirzo Ulug‘bek,Yangi,Panel,153938.11556089757
+2,100,2,12,Mirzo Ulug‘bek,Yangi,G‘isht,118992.68663479667
+3,102,6,9,Olmazor,Ta’mirtalab,G‘isht,71852.0353043768
+3,64,10,16,Olmazor,Yangi,G‘isht,64739.473549749564
+1,55,12,12,Uchtepa,Yangi,G‘isht,51989.32711276634
+3,198,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,209226.17515414313
+4,171,5,16,Mirzo Ulug‘bek,Yangi,G‘isht,210084.41215676992
+1,111,5,12,Yakkasaroy,Yaxshi,Yangi qurilish,157897.35926453644
+5,187,9,9,Olmazor,Yaxshi,Panel,152301.52488308534
+5,143,4,16,Sergeli,Yaxshi,Panel,101470.98823158068
+4,141,5,5,Sergeli,Yaxshi,G‘isht,112427.5569116813
+1,46,12,12,Yakkasaroy,Yaxshi,Yangi qurilish,59996.34314457932
+3,129,2,12,Sergeli,Yaxshi,G‘isht,106372.1408724482
+5,46,16,16,Uchtepa,Ta’mirtalab,Panel,30052.759787515475
+1,158,9,12,Sergeli,Yaxshi,G‘isht,114346.06531495915
+4,38,11,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,37907.41282906414
+5,125,9,9,Olmazor,Ta’mirtalab,Panel,87054.8609065384
+1,96,16,16,Uchtepa,Yangi,G‘isht,96197.10126080194
+2,50,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,50671.35732172683
+4,117,15,16,Uchtepa,Yangi,Yangi qurilish,122753.41885206595
+5,64,5,16,Yunusobod,Yangi,Panel,65764.65019830024
+4,72,4,12,Mirzo Ulug‘bek,Yangi,Panel,78414.20703047833
+3,198,5,5,Yunusobod,Yaxshi,Yangi qurilish,223189.08037263097
+4,93,3,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,79091.40306797717
+3,103,2,5,Olmazor,Yaxshi,Yangi qurilish,99793.93261865771
+3,26,4,16,Sergeli,Yaxshi,Panel,25506.77507114562
+4,83,5,9,Chilonzor,Yaxshi,Yangi qurilish,103918.55311222059
+1,93,2,16,Olmazor,Ta’mirtalab,Yangi qurilish,70285.95125479101
+2,165,12,16,Yunusobod,Ta’mirtalab,Yangi qurilish,150235.85872976357
+1,48,5,5,Yunusobod,Ta’mirtalab,Panel,36237.789505592285
+4,206,4,16,Yakkasaroy,Yaxshi,G‘isht,261561.0152057629
+4,50,5,9,Yunusobod,Ta’mirtalab,Yangi qurilish,50098.44410081009
+1,152,5,5,Uchtepa,Yangi,G‘isht,140479.65218858668
+1,25,9,9,Yunusobod,Ta’mirtalab,Panel,18000.0
+2,184,2,12,Yunusobod,Ta’mirtalab,G‘isht,162748.96131336875
+2,160,10,16,Olmazor,Yaxshi,Panel,121067.1612271766
+3,188,6,12,Mirzo Ulug‘bek,Yaxshi,Panel,189188.69550650776
+3,206,5,5,Olmazor,Yangi,Panel,170663.18701873362
+2,187,9,9,Sergeli,Yaxshi,G‘isht,156650.0829283753
+1,146,9,9,Yunusobod,Yangi,Panel,146224.1797380104
+4,188,10,12,Sergeli,Yaxshi,G‘isht,151677.31321848504
+4,43,12,12,Yakkasaroy,Yaxshi,Panel,60814.00576790167
+4,150,5,5,Chilonzor,Yaxshi,Yangi qurilish,151040.9512377352
+5,217,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,166640.3935354036
+5,98,5,5,Uchtepa,Ta’mirtalab,Panel,70162.76099371877
+5,215,13,16,Uchtepa,Yaxshi,Yangi qurilish,195274.02385410864
+4,123,5,12,Chilonzor,Yaxshi,Yangi qurilish,130387.71179283685
+1,116,9,9,Yunusobod,Yangi,Panel,117054.12524231769
+2,83,15,16,Olmazor,Yaxshi,Yangi qurilish,79214.7115365071
+3,46,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,52630.966972475064
+4,195,5,5,Sergeli,Yangi,G‘isht,183538.86486910091
+5,165,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,187234.72206974323
+4,103,3,5,Yunusobod,Yaxshi,Panel,106078.62568869018
+2,212,2,16,Sergeli,Yangi,Yangi qurilish,209467.54226164328
+4,60,16,16,Yunusobod,Yangi,G‘isht,82355.96109083541
+4,176,9,12,Chilonzor,Ta’mirtalab,Panel,115240.63841839551
+4,113,12,16,Yakkasaroy,Yaxshi,Panel,138323.59276731493
+3,146,9,9,Yunusobod,Yaxshi,Panel,137725.58485194528
+4,32,5,5,Yunusobod,Yangi,Yangi qurilish,29475.63724243421
+2,144,1,9,Olmazor,Yangi,Panel,128529.58262755083
+2,157,5,5,Yakkasaroy,Yangi,Panel,191357.49705286932
+2,215,2,16,Yakkasaroy,Yangi,G‘isht,301308.889252516
+2,92,7,12,Yunusobod,Ta’mirtalab,Panel,67162.7480762832
+4,39,1,16,Yunusobod,Yaxshi,G‘isht,49929.612145473395
+2,37,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,30261.181026907623
+1,54,5,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,62147.807992640235
+1,83,9,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,91046.40232522401
+5,187,1,9,Chilonzor,Yangi,Panel,173833.07421593548
+3,63,1,12,Uchtepa,Ta’mirtalab,G‘isht,42647.0413767429
+3,53,7,16,Mirzo Ulug‘bek,Yaxshi,Panel,59508.19185575661
+5,31,12,12,Olmazor,Yangi,Yangi qurilish,40824.98898118505
+1,99,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,79820.03279923784
+5,142,9,12,Yakkasaroy,Yaxshi,G‘isht,188897.91438786237
+4,79,9,9,Chilonzor,Yangi,Yangi qurilish,96208.54724392295
+4,121,12,16,Sergeli,Ta’mirtalab,Panel,66162.89336069515
+3,72,11,16,Chilonzor,Yaxshi,Panel,74067.62111594973
+4,181,9,9,Olmazor,Yaxshi,Panel,140801.4252550912
+2,30,1,16,Uchtepa,Yaxshi,Yangi qurilish,39875.875590581294
+2,64,7,9,Mirzo Ulug‘bek,Yangi,G‘isht,87773.26773624943
+5,135,12,12,Uchtepa,Yangi,G‘isht,125958.98587487439
+2,189,8,12,Sergeli,Ta’mirtalab,Panel,92070.67940086237
+4,103,3,16,Chilonzor,Yaxshi,Panel,80745.62323406966
+5,38,11,16,Yunusobod,Ta’mirtalab,Panel,39765.525303603536
+3,132,5,9,Sergeli,Yangi,Yangi qurilish,131010.60652431274
+2,77,9,12,Sergeli,Yaxshi,Yangi qurilish,66506.37591704766
+5,84,9,12,Chilonzor,Yaxshi,G‘isht,69997.40223926624
+5,204,12,16,Sergeli,Yangi,Yangi qurilish,203953.16878241216
+3,208,5,5,Olmazor,Ta’mirtalab,G‘isht,139037.50342336006
+1,75,12,12,Chilonzor,Yangi,Panel,64264.51322502151
+3,140,12,12,Uchtepa,Yaxshi,Panel,106415.67662983139
+3,130,1,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,143692.6772984539
+1,212,9,9,Sergeli,Ta’mirtalab,G‘isht,131964.95551507425
+3,209,7,12,Chilonzor,Yangi,Panel,193731.03212816583
+1,93,9,9,Sergeli,Yaxshi,G‘isht,80212.5535954865
+4,29,2,5,Yakkasaroy,Yaxshi,G‘isht,39617.911679855824
+3,25,9,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,38484.175132648896
+4,25,1,9,Olmazor,Yangi,G‘isht,20929.35034348646
+3,177,5,5,Yunusobod,Yaxshi,Panel,154826.53859604534
+4,169,4,5,Chilonzor,Ta’mirtalab,Yangi qurilish,138229.68851114583
+4,186,3,16,Yakkasaroy,Ta’mirtalab,Panel,158609.7255313322
+1,52,2,9,Olmazor,Ta’mirtalab,Panel,34023.79627354076
+3,36,5,9,Chilonzor,Ta’mirtalab,Panel,21856.30942397038
+4,58,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,38674.659634980075
+3,146,5,5,Sergeli,Yaxshi,G‘isht,121637.07851838144
+2,26,2,12,Uchtepa,Ta’mirtalab,Yangi qurilish,27111.940106739657
+5,153,5,5,Yakkasaroy,Yaxshi,Panel,178193.57957995008
+1,198,10,16,Chilonzor,Ta’mirtalab,G‘isht,159340.9640203535
+5,53,6,9,Yunusobod,Ta’mirtalab,Yangi qurilish,51661.26447072316
+4,169,5,5,Yakkasaroy,Yangi,Panel,210513.47126892308
+2,132,4,9,Sergeli,Ta’mirtalab,Panel,79096.83325305075
+1,209,3,5,Olmazor,Ta’mirtalab,G‘isht,140662.9434069209
+5,72,4,9,Olmazor,Ta’mirtalab,G‘isht,57575.56467538065
+3,69,3,5,Olmazor,Ta’mirtalab,G‘isht,43327.29600524906
+5,28,8,12,Sergeli,Yangi,Panel,24532.150855387696
+5,162,3,16,Chilonzor,Yangi,Panel,155658.29748632255
+1,194,4,9,Yakkasaroy,Yangi,Yangi qurilish,308646.7072532567
+4,28,5,5,Olmazor,Yaxshi,G‘isht,36725.057486591955
+2,120,5,5,Olmazor,Yaxshi,Yangi qurilish,116384.58010527305
+5,166,14,16,Olmazor,Yaxshi,Panel,126118.75025203604
+2,177,2,9,Chilonzor,Ta’mirtalab,G‘isht,138525.32416566045
+1,206,9,9,Yakkasaroy,Ta’mirtalab,G‘isht,203156.14029973024
+4,165,2,5,Sergeli,Yangi,Yangi qurilish,159534.16752971822
+3,204,12,12,Yunusobod,Ta’mirtalab,G‘isht,175452.37544514102
+3,218,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,211695.33555101423
+2,205,14,16,Chilonzor,Ta’mirtalab,Panel,144168.4855146579
+3,110,5,5,Yunusobod,Yaxshi,Yangi qurilish,136167.227226922
+5,104,5,5,Chilonzor,Yaxshi,G‘isht,112648.3318474537
+4,108,6,12,Uchtepa,Yangi,Panel,89750.63408492213
+5,210,6,9,Uchtepa,Yangi,Yangi qurilish,208028.15381313974
+2,79,8,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,79928.82517372983
+5,171,5,5,Chilonzor,Yangi,G‘isht,182266.7389121889
+2,146,11,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,202281.86594641465
+5,37,8,9,Yakkasaroy,Yangi,Panel,49548.171879866946
+5,119,13,16,Yunusobod,Ta’mirtalab,G‘isht,109625.92148797604
+1,62,8,16,Sergeli,Yaxshi,G‘isht,54703.344492862045
+5,167,5,12,Uchtepa,Yaxshi,Yangi qurilish,149601.1371176548
+4,112,6,9,Olmazor,Yaxshi,Yangi qurilish,114082.24780784461
+4,94,9,9,Olmazor,Yaxshi,Yangi qurilish,82693.6737122625
+3,37,3,12,Olmazor,Yaxshi,G‘isht,37203.50629160237
+2,50,5,5,Chilonzor,Yaxshi,Panel,42571.656517403055
+5,173,5,5,Yakkasaroy,Yangi,G‘isht,254980.8416767559
+1,193,11,12,Yakkasaroy,Yangi,Yangi qurilish,288381.52924788406
+5,81,3,5,Chilonzor,Ta’mirtalab,G‘isht,59793.70020185712
+2,186,8,9,Yunusobod,Yaxshi,Yangi qurilish,222416.98850809736
+4,132,11,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,151585.44607993026
+3,93,9,9,Olmazor,Ta’mirtalab,Panel,58164.963325506666
+2,113,8,16,Yunusobod,Ta’mirtalab,Panel,82355.8124540906
+2,159,16,16,Yakkasaroy,Yaxshi,Panel,179222.26746887705
+2,202,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,174953.66036766523
+5,121,5,5,Chilonzor,Yangi,Panel,117920.75657237078
+4,92,4,16,Sergeli,Yaxshi,Panel,60331.86695686339
+4,173,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,186513.8560958286
+4,127,5,9,Olmazor,Yangi,G‘isht,117613.37202807641
+3,101,3,16,Uchtepa,Yangi,Panel,78102.52532007173
+5,114,2,12,Yunusobod,Yangi,G‘isht,133091.43217889653
+2,129,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,122378.18041520132
+5,52,5,5,Olmazor,Yaxshi,Panel,51414.47619043752
+2,36,4,9,Chilonzor,Yaxshi,G‘isht,38210.01742956067
+2,154,12,12,Olmazor,Yangi,Panel,122839.06010777273
+3,59,5,5,Uchtepa,Yaxshi,Panel,45830.95106765773
+4,128,10,12,Chilonzor,Ta’mirtalab,Panel,90982.6108188724
+4,177,9,9,Chilonzor,Yangi,G‘isht,192205.10644552222
+4,66,9,9,Sergeli,Ta’mirtalab,G‘isht,49658.52179668885
+1,99,12,16,Yakkasaroy,Yangi,Panel,113492.51669935731
+1,215,15,16,Uchtepa,Yangi,Yangi qurilish,214036.2993401964
+5,31,12,12,Yakkasaroy,Yangi,Panel,33276.005599547476
+5,172,12,12,Sergeli,Yangi,Panel,140926.80145462588
+1,57,9,9,Yunusobod,Yaxshi,G‘isht,54361.68025258253
+5,201,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,234013.23589603297
+2,105,9,9,Yunusobod,Yaxshi,Yangi qurilish,108218.21428619826
+5,26,4,5,Yunusobod,Yangi,G‘isht,49051.49012642365
+5,164,9,9,Chilonzor,Yaxshi,G‘isht,150533.56560094355
+4,53,9,9,Uchtepa,Ta’mirtalab,G‘isht,33109.669910608645
+1,95,12,12,Chilonzor,Yangi,Panel,88909.67074661652
+4,122,9,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,146926.38739875978
+1,170,9,9,Yakkasaroy,Yangi,Panel,203576.3947276457
+2,106,12,12,Chilonzor,Yaxshi,G‘isht,108137.18933967617
+4,192,4,5,Olmazor,Yaxshi,Panel,137420.7973570856
+1,118,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,119803.62234591672
+2,91,9,12,Chilonzor,Yaxshi,Yangi qurilish,94436.61837386459
+4,90,7,12,Chilonzor,Yaxshi,G‘isht,86841.67692184137
+1,181,12,16,Sergeli,Ta’mirtalab,Yangi qurilish,116598.72326645702
+2,154,12,12,Sergeli,Yangi,G‘isht,138305.45606769482
+1,49,16,16,Mirzo Ulug‘bek,Yangi,G‘isht,60508.54150093225
+4,171,12,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,199201.5379641172
+1,105,1,16,Chilonzor,Yangi,Panel,87603.5612979247
+2,93,5,5,Chilonzor,Yangi,Panel,82510.372393547
+3,44,6,12,Yakkasaroy,Yaxshi,G‘isht,67300.69296590304
+2,219,11,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,297415.0415983483
+2,35,6,16,Yunusobod,Yaxshi,Yangi qurilish,46941.717960016416
+5,219,9,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,271615.7685517069
+4,37,5,16,Sergeli,Yaxshi,Yangi qurilish,40803.5657083246
+1,123,8,9,Mirzo Ulug‘bek,Yaxshi,Panel,128132.72496650994
+5,45,5,5,Mirzo Ulug‘bek,Yangi,Panel,55133.33427687207
+3,121,6,16,Yunusobod,Yaxshi,Panel,107152.9687005222
+1,187,1,9,Sergeli,Yangi,Yangi qurilish,185812.4716604813
+5,140,5,5,Chilonzor,Yaxshi,Panel,116272.4141175238
+2,131,5,5,Uchtepa,Ta’mirtalab,Panel,76244.07965328111
+2,48,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,59270.33651141216
+1,209,12,16,Yunusobod,Yangi,G‘isht,242682.54895107748
+5,98,9,16,Olmazor,Yangi,G‘isht,95286.62813917153
+2,129,7,16,Uchtepa,Ta’mirtalab,G‘isht,91060.80071195768
+3,200,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,169259.30768714103
+2,147,3,16,Yunusobod,Yangi,Panel,157947.53255393734
+5,168,3,12,Yunusobod,Ta’mirtalab,G‘isht,146171.9196138929
+4,60,9,9,Chilonzor,Yangi,Panel,53546.49155332481
+3,114,12,12,Olmazor,Yaxshi,Yangi qurilish,120523.91312740959
+2,130,9,16,Yunusobod,Yangi,Panel,124486.64812964584
+4,59,1,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,84630.04656151112
+3,100,5,5,Olmazor,Ta’mirtalab,Panel,74873.54500915884
+5,187,6,16,Sergeli,Yaxshi,Panel,133202.55558865477
+4,206,5,5,Sergeli,Yangi,G‘isht,195961.49734891602
+1,185,5,5,Chilonzor,Ta’mirtalab,G‘isht,147902.94911863262
+5,207,12,12,Uchtepa,Yangi,Panel,167075.02775247378
+1,219,2,16,Chilonzor,Yangi,Panel,197671.96580049134
+2,63,3,16,Sergeli,Ta’mirtalab,Yangi qurilish,33662.36880807216
+3,191,11,16,Sergeli,Yaxshi,G‘isht,152437.17421074514
+2,145,13,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,198179.54028790275
+5,192,5,5,Olmazor,Ta’mirtalab,G‘isht,139684.94491300173
+5,149,9,9,Uchtepa,Yangi,G‘isht,157574.44192150034
+1,49,3,12,Chilonzor,Yaxshi,G‘isht,49245.35242997178
+2,134,9,9,Uchtepa,Yangi,G‘isht,127647.70458516001
+2,173,11,12,Yunusobod,Yaxshi,Yangi qurilish,210119.11058816433
+4,49,8,9,Olmazor,Ta’mirtalab,G‘isht,42863.66302493064
+3,123,9,9,Olmazor,Ta’mirtalab,Panel,75697.52806621153
+4,152,4,5,Yakkasaroy,Yaxshi,Panel,168264.28222149386
+1,115,12,12,Uchtepa,Yaxshi,G‘isht,91594.49586546418
+3,180,1,16,Olmazor,Ta’mirtalab,Panel,112397.39168938776
+2,49,14,16,Yakkasaroy,Ta’mirtalab,Panel,44925.69531363078
+2,92,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,94078.35453845542
+4,210,11,12,Yakkasaroy,Yaxshi,Yangi qurilish,286825.9324828569
+1,125,5,5,Uchtepa,Yaxshi,G‘isht,102860.76497965619
+1,60,12,12,Yunusobod,Ta’mirtalab,Panel,56001.277589147896
+3,47,3,9,Uchtepa,Yangi,Yangi qurilish,49349.98726725871
+4,140,9,16,Yunusobod,Ta’mirtalab,G‘isht,138881.13057528404
+3,206,11,12,Sergeli,Ta’mirtalab,G‘isht,138233.632407638
+1,34,5,5,Sergeli,Yaxshi,Yangi qurilish,30379.496751050996
+4,46,12,16,Yunusobod,Ta’mirtalab,Yangi qurilish,50266.15426497512
+2,98,10,12,Yakkasaroy,Yaxshi,Yangi qurilish,135088.74891293535
+4,65,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,54605.27053780829
+2,48,3,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,60985.936578450484
+5,83,5,5,Uchtepa,Yangi,Yangi qurilish,103534.19556565623
+2,150,7,9,Chilonzor,Ta’mirtalab,G‘isht,121389.16525521236
+5,186,15,16,Uchtepa,Ta’mirtalab,Panel,116028.60624881697
+2,84,14,16,Sergeli,Yangi,Yangi qurilish,82740.76354387304
+4,161,11,12,Olmazor,Ta’mirtalab,G‘isht,123105.52964239918
+3,185,2,9,Yunusobod,Yaxshi,Yangi qurilish,217632.98448001142
+1,26,9,9,Uchtepa,Ta’mirtalab,G‘isht,20362.22063827983
+1,191,8,16,Yunusobod,Yangi,Yangi qurilish,238072.11696148256
+3,60,5,5,Yakkasaroy,Yangi,Panel,73030.47784341109
+1,158,7,16,Chilonzor,Yangi,Yangi qurilish,185515.11546317805
+4,171,12,16,Uchtepa,Ta’mirtalab,Panel,108438.34627479593
+1,189,4,16,Sergeli,Ta’mirtalab,G‘isht,129298.40032384178
+3,103,3,12,Yunusobod,Ta’mirtalab,G‘isht,83184.37305043463
+2,153,4,16,Sergeli,Yaxshi,Yangi qurilish,125005.03146088745
+1,30,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,33671.76115685888
+2,112,2,16,Yakkasaroy,Yangi,Yangi qurilish,169810.38547796858
+3,212,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,227527.93193927154
+2,55,5,5,Uchtepa,Yaxshi,Panel,30271.40664096688
+2,54,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,50574.6133657326
+2,161,6,12,Chilonzor,Ta’mirtalab,Panel,108822.52568791973
+2,124,5,5,Yakkasaroy,Yaxshi,Panel,138927.0361305211
+3,113,12,12,Uchtepa,Yangi,Yangi qurilish,109138.62002504872
+5,73,5,5,Olmazor,Yangi,Yangi qurilish,69042.00560138478
+3,58,6,12,Chilonzor,Ta’mirtalab,G‘isht,50182.93795004693
+3,168,5,5,Chilonzor,Yaxshi,Yangi qurilish,180352.7967715456
+4,94,11,12,Olmazor,Yangi,Panel,87449.91325711475
+3,176,2,5,Olmazor,Ta’mirtalab,Panel,104845.87825300301
+5,111,14,16,Yakkasaroy,Yaxshi,Panel,131422.9306666004
+3,102,7,9,Chilonzor,Yangi,G‘isht,114714.68953677481
+2,69,12,12,Yunusobod,Ta’mirtalab,G‘isht,71182.86000514319
+3,153,9,9,Olmazor,Yaxshi,Panel,112991.82854571259
+4,80,12,12,Chilonzor,Ta’mirtalab,G‘isht,56231.05453183848
+2,202,2,9,Yunusobod,Ta’mirtalab,Panel,152083.4401214749
+2,104,1,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,120280.60986500759
+3,183,2,16,Olmazor,Ta’mirtalab,Panel,114628.4495755902
+5,116,12,12,Olmazor,Ta’mirtalab,G‘isht,76489.542618786
+2,105,9,9,Sergeli,Ta’mirtalab,G‘isht,68594.64870374883
+3,113,5,5,Yakkasaroy,Yaxshi,Panel,131165.67321516998
+4,111,6,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,113869.34555731261
+4,118,5,9,Chilonzor,Ta’mirtalab,G‘isht,94688.94151614144
+1,197,6,16,Yunusobod,Yangi,Yangi qurilish,268388.3295855927
+2,162,14,16,Yunusobod,Yangi,G‘isht,187128.50878559492
+5,31,5,16,Chilonzor,Yaxshi,G‘isht,44566.380614898044
+5,36,9,12,Olmazor,Yangi,G‘isht,47604.73128318224
+4,29,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,39120.36799948974
+1,159,5,5,Yakkasaroy,Yangi,Panel,192009.8914049649
+3,65,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,65741.90323581091
+1,100,9,9,Sergeli,Ta’mirtalab,Yangi qurilish,73219.06041623297
+2,186,12,12,Chilonzor,Yangi,Panel,166468.52117665438
+5,50,4,16,Sergeli,Ta’mirtalab,G‘isht,36918.43652821364
+2,54,5,5,Olmazor,Yangi,Yangi qurilish,55671.89654916422
+1,40,3,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,38514.20494610725
+4,80,1,5,Yunusobod,Ta’mirtalab,G‘isht,73066.72450141155
+4,42,9,9,Olmazor,Ta’mirtalab,G‘isht,20020.699871265533
+4,147,5,5,Yunusobod,Yaxshi,G‘isht,161447.76907154146
+5,168,5,9,Yunusobod,Yangi,G‘isht,202232.16342899945
+4,60,1,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,47437.14793700445
+4,127,12,12,Uchtepa,Yangi,G‘isht,117978.94840307892
+5,84,14,16,Yakkasaroy,Yaxshi,G‘isht,109981.77639295196
+2,40,12,12,Yunusobod,Yangi,G‘isht,58470.20942603607
+3,116,2,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,131166.72527020876
+3,160,1,16,Mirzo Ulug‘bek,Yaxshi,Panel,158168.6361691777
+4,69,4,16,Sergeli,Yaxshi,Panel,61439.07802200716
+3,178,2,16,Yakkasaroy,Yangi,Panel,213932.1133913597
+3,218,8,16,Sergeli,Ta’mirtalab,G‘isht,144589.37213589856
+1,35,11,16,Yakkasaroy,Yangi,Yangi qurilish,66381.69653691306
+4,56,4,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,70329.8650084701
+1,81,7,12,Yakkasaroy,Ta’mirtalab,Panel,75065.19397344801
+3,190,9,9,Mirzo Ulug‘bek,Yangi,G‘isht,233560.12949420593
+3,52,6,9,Uchtepa,Ta’mirtalab,G‘isht,43216.410397809566
+4,116,5,5,Yunusobod,Yangi,Yangi qurilish,155598.5470110437
+3,129,5,5,Olmazor,Ta’mirtalab,Panel,67848.51190378089
+1,50,16,16,Sergeli,Ta’mirtalab,Panel,26792.188529111685
+3,33,5,16,Yakkasaroy,Yangi,Panel,36393.497863571414
+2,48,2,12,Mirzo Ulug‘bek,Yangi,G‘isht,62266.14226777155
+2,35,5,5,Yakkasaroy,Yangi,Panel,39023.745869117294
+2,122,10,12,Olmazor,Ta’mirtalab,G‘isht,89143.53602700112
+1,207,5,5,Yunusobod,Ta’mirtalab,G‘isht,180552.64323606968
+5,93,12,12,Sergeli,Yangi,Panel,69508.45347673738
+2,75,5,5,Olmazor,Ta’mirtalab,Panel,43552.67724851106
+3,70,3,9,Sergeli,Ta’mirtalab,Panel,47175.33756060205
+5,216,5,5,Yunusobod,Yaxshi,G‘isht,242442.35473279082
+2,211,11,16,Yakkasaroy,Yangi,Yangi qurilish,320538.1819967194
+5,151,10,12,Yunusobod,Yaxshi,G‘isht,159392.2867828832
+3,115,14,16,Uchtepa,Yaxshi,Panel,96358.90211195685
+5,56,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,62198.40434778244
+3,206,12,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,229397.64807959282
+1,25,9,9,Uchtepa,Yangi,Yangi qurilish,21326.958141839285
+5,56,9,9,Mirzo Ulug‘bek,Yangi,Panel,67435.50748551251
+5,157,8,16,Yunusobod,Yaxshi,G‘isht,183992.67189751117
+5,60,5,5,Uchtepa,Yaxshi,G‘isht,57348.374247570064
+1,46,8,16,Sergeli,Yaxshi,G‘isht,44550.66111940574
+5,141,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,107144.71906748612
+2,30,7,9,Chilonzor,Yangi,G‘isht,27819.679260944376
+5,77,5,5,Yakkasaroy,Ta’mirtalab,Panel,70681.90164959553
+5,150,12,12,Yakkasaroy,Yaxshi,Yangi qurilish,205509.28586051858
+1,61,4,12,Yunusobod,Ta’mirtalab,G‘isht,55594.17579331346
+2,173,12,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,205090.687158725
+2,43,10,16,Yunusobod,Ta’mirtalab,Yangi qurilish,44717.218123980354
+2,144,2,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,162591.89817890324
+3,39,13,16,Olmazor,Yaxshi,Panel,27113.891610132072
+3,167,3,9,Olmazor,Yaxshi,G‘isht,145424.57310849364
+4,171,5,5,Yunusobod,Yaxshi,Panel,152313.84165684145
+4,179,5,5,Yunusobod,Yangi,G‘isht,209763.8549912902
+2,80,9,9,Chilonzor,Ta’mirtalab,G‘isht,70326.4612396638
+1,71,8,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,63087.569094786115
+4,215,2,5,Chilonzor,Yaxshi,Yangi qurilish,224737.17274539152
+1,167,13,16,Chilonzor,Ta’mirtalab,Yangi qurilish,140952.8633939671
+1,60,12,16,Uchtepa,Yaxshi,Yangi qurilish,59003.16193384858
+4,30,5,5,Olmazor,Yangi,Panel,30980.487374658394
+2,94,4,16,Yakkasaroy,Ta’mirtalab,G‘isht,94481.43062917158
+1,154,12,12,Olmazor,Yaxshi,Yangi qurilish,136901.45058983474
+2,98,9,9,Yakkasaroy,Ta’mirtalab,Panel,87797.33972949427
+3,182,5,12,Sergeli,Yangi,Yangi qurilish,181807.59632750868
+5,122,12,12,Uchtepa,Yaxshi,Panel,91266.18536726349
+5,218,4,9,Chilonzor,Ta’mirtalab,G‘isht,174211.27878987495
+4,194,3,12,Mirzo Ulug‘bek,Yangi,Panel,209088.26713389094
+5,116,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,104893.3313668878
+3,187,9,9,Olmazor,Yaxshi,Panel,132468.6611333344
+3,112,15,16,Olmazor,Yangi,G‘isht,115814.16693020205
+5,26,5,5,Olmazor,Ta’mirtalab,G‘isht,22061.108541253077
+2,85,3,12,Sergeli,Ta’mirtalab,Panel,50761.973579446385
+5,104,9,9,Yakkasaroy,Yaxshi,G‘isht,124055.8209007506
+5,215,9,9,Chilonzor,Yaxshi,Panel,178800.11712762096
+2,186,5,5,Olmazor,Ta’mirtalab,G‘isht,122448.08343781531
+4,53,2,12,Uchtepa,Yangi,G‘isht,47317.27849695462
+4,25,11,12,Uchtepa,Yaxshi,G‘isht,41825.458655284085
+4,128,9,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,146994.7183541006
+2,129,9,9,Yunusobod,Yangi,Panel,141391.24015731766
+5,168,2,12,Sergeli,Yangi,G‘isht,160840.33729158514
+3,75,1,12,Chilonzor,Yaxshi,Panel,71134.82873298741
+1,183,10,12,Chilonzor,Ta’mirtalab,Panel,120741.72919964486
+1,105,4,12,Olmazor,Yaxshi,Panel,86643.86307742495
+4,90,9,9,Uchtepa,Yangi,Yangi qurilish,100182.26744074721
+3,106,1,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,99411.51918671497
+1,209,12,12,Yakkasaroy,Yangi,Panel,253911.0625589745
+3,101,6,16,Yakkasaroy,Yangi,Panel,124762.75929299375
+3,134,8,9,Chilonzor,Yangi,G‘isht,145483.27470163148
+1,198,6,9,Yunusobod,Ta’mirtalab,Yangi qurilish,188490.73722193614
+2,28,7,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,32860.916603037185
+3,129,9,12,Olmazor,Yangi,G‘isht,135731.84170916805
+4,163,9,9,Yakkasaroy,Yaxshi,Panel,172739.10823976822
+4,201,5,5,Olmazor,Ta’mirtalab,Panel,130686.49496280724
+1,36,12,12,Yunusobod,Ta’mirtalab,Panel,25754.179855876755
+4,166,3,12,Uchtepa,Ta’mirtalab,G‘isht,123591.20046372124
+5,181,14,16,Uchtepa,Yangi,Panel,144905.325140408
+1,93,10,12,Yakkasaroy,Yangi,Panel,115738.25889751165
+5,170,5,12,Yunusobod,Yangi,Yangi qurilish,226084.39238283015
+1,121,5,5,Uchtepa,Ta’mirtalab,Panel,58564.121198041306
+4,153,9,9,Olmazor,Yaxshi,Panel,126155.19969591091
+2,101,3,5,Yakkasaroy,Yaxshi,G‘isht,123071.6015121072
+4,59,3,12,Yunusobod,Yaxshi,G‘isht,68681.08859751606
+5,186,11,12,Sergeli,Yaxshi,G‘isht,146743.65838986202
+5,67,12,16,Mirzo Ulug‘bek,Yangi,Panel,68844.32126533156
+5,61,1,12,Sergeli,Ta’mirtalab,Yangi qurilish,49195.09504202064
+5,197,11,16,Olmazor,Yaxshi,Yangi qurilish,182729.95179654323
+2,207,9,12,Yakkasaroy,Ta’mirtalab,Panel,177194.2423615082
+3,143,16,16,Chilonzor,Ta’mirtalab,G‘isht,114156.96550427329
+4,138,9,9,Yakkasaroy,Ta’mirtalab,G‘isht,137761.0262998641
+1,95,12,12,Uchtepa,Ta’mirtalab,G‘isht,64888.75468969439
+3,144,1,12,Yunusobod,Ta’mirtalab,G‘isht,128028.32767651638
+3,143,12,12,Uchtepa,Yangi,Yangi qurilish,129278.1207757417
+5,125,6,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,171056.78563017602
+1,152,9,16,Sergeli,Ta’mirtalab,Panel,88452.3130664739
+1,133,5,5,Sergeli,Yangi,Yangi qurilish,122722.34374778262
+1,196,9,9,Yunusobod,Ta’mirtalab,G‘isht,174088.9172638328
+3,155,4,12,Chilonzor,Yangi,Panel,146756.6148644383
+3,100,4,12,Uchtepa,Ta’mirtalab,Yangi qurilish,70024.31072481065
+3,152,12,12,Sergeli,Yaxshi,Yangi qurilish,135170.5650285111
+2,69,5,5,Sergeli,Yangi,Panel,60387.338041759765
+2,66,10,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,76011.55550200664
+3,186,1,12,Chilonzor,Yangi,Yangi qurilish,216976.67137572163
+1,138,3,9,Yunusobod,Yangi,Panel,148497.86626687745
+4,35,12,16,Yakkasaroy,Yaxshi,G‘isht,44157.89157906514
+1,94,9,9,Sergeli,Yaxshi,Panel,67765.32885771377
+4,216,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,287486.9537961002
+3,149,9,16,Yunusobod,Yangi,Panel,154096.3236292325
+5,194,7,9,Yunusobod,Yaxshi,G‘isht,214714.82364473032
+4,131,2,16,Uchtepa,Yaxshi,Panel,80564.0758654114
+3,33,12,12,Sergeli,Yaxshi,Panel,23242.499972728885
+4,60,5,5,Uchtepa,Ta’mirtalab,G‘isht,48310.55752671146
+1,42,1,9,Chilonzor,Yaxshi,Yangi qurilish,46075.736709789584
+1,168,8,16,Yakkasaroy,Yangi,Panel,199623.90049985872
+3,172,6,16,Yakkasaroy,Ta’mirtalab,Panel,148374.0569637224
+5,114,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,113370.7197342626
+5,166,13,16,Mirzo Ulug‘bek,Yangi,G‘isht,207843.34820610823
+2,132,4,16,Chilonzor,Ta’mirtalab,Yangi qurilish,117639.58681058852
+2,169,12,12,Chilonzor,Ta’mirtalab,Panel,116785.83538086379
+5,156,3,5,Olmazor,Yaxshi,G‘isht,134075.68114380486
+3,113,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,127250.32132946522
+1,152,9,9,Yunusobod,Ta’mirtalab,G‘isht,128901.81153476496
+2,87,3,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,88416.50983198738
+5,171,11,16,Uchtepa,Ta’mirtalab,Yangi qurilish,139446.94644855894
+5,203,5,12,Yakkasaroy,Yangi,Panel,257828.30538418645
+5,65,5,5,Uchtepa,Yangi,Panel,56449.152503119076
+1,155,2,9,Yunusobod,Yaxshi,Yangi qurilish,196840.76443839193
+5,46,12,16,Chilonzor,Ta’mirtalab,G‘isht,43835.343984080086
+1,98,9,9,Yakkasaroy,Yaxshi,Panel,108024.86711250198
+5,155,9,9,Sergeli,Yangi,Panel,124224.12125595231
+5,79,5,5,Uchtepa,Ta’mirtalab,Panel,44757.54789913377
+2,71,5,5,Yakkasaroy,Yaxshi,G‘isht,100132.47604300096
+1,99,10,16,Yunusobod,Ta’mirtalab,Panel,71060.56370718441
+4,47,13,16,Yakkasaroy,Yaxshi,Yangi qurilish,76296.97166924254
+1,146,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,120771.77120407054
+3,50,10,12,Yunusobod,Ta’mirtalab,Panel,45432.28897357037
+2,89,3,12,Chilonzor,Yaxshi,Panel,69991.44970666102
+3,85,9,16,Olmazor,Ta’mirtalab,G‘isht,60135.73383917082
+5,213,12,12,Sergeli,Yangi,Panel,150697.5968255714
+5,218,13,16,Yunusobod,Ta’mirtalab,Yangi qurilish,212933.68223361712
+3,40,5,5,Yakkasaroy,Yaxshi,G‘isht,59697.616220049895
+2,55,5,5,Uchtepa,Ta’mirtalab,Yangi qurilish,41132.941985967496
+5,167,9,9,Olmazor,Yangi,G‘isht,158912.3541003274
+3,83,9,9,Yakkasaroy,Yaxshi,Yangi qurilish,116150.14499328824
+1,150,14,16,Chilonzor,Yangi,Panel,144345.87880707363
+5,204,9,9,Sergeli,Yangi,G‘isht,186594.8150221925
+5,56,9,9,Yakkasaroy,Yaxshi,Yangi qurilish,96212.45514665598
+2,212,6,12,Uchtepa,Yangi,Yangi qurilish,208178.0722182493
+1,35,7,16,Yakkasaroy,Yangi,Panel,44895.20660335322
+1,69,5,5,Olmazor,Yaxshi,Yangi qurilish,61409.06248342432
+3,123,7,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,156011.0716894269
+2,196,9,9,Yakkasaroy,Ta’mirtalab,G‘isht,204987.72452351078
+4,133,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,182027.5908918077
+4,52,15,16,Mirzo Ulug‘bek,Yangi,G‘isht,66683.79489313494
+1,73,10,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,90915.3146430579
+5,173,4,5,Yakkasaroy,Yaxshi,Panel,193550.02191977773
+1,134,3,16,Uchtepa,Yangi,Panel,110268.3413645464
+1,27,5,12,Mirzo Ulug‘bek,Yangi,G‘isht,26498.70264359118
+4,122,11,12,Yakkasaroy,Yangi,Panel,154606.1306698605
+4,104,6,9,Uchtepa,Yaxshi,Yangi qurilish,90544.71715306045
+5,25,9,9,Yunusobod,Yaxshi,Yangi qurilish,38007.376604582685
+3,73,5,5,Yunusobod,Yaxshi,Panel,60527.56465525201
+3,207,5,5,Yakkasaroy,Yaxshi,G‘isht,262534.96037278575
+4,162,5,5,Mirzo Ulug‘bek,Yangi,Panel,182459.4302413236
+4,38,9,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,38640.72821346233
+4,28,5,5,Olmazor,Yangi,Yangi qurilish,26487.916677659254
+2,92,1,12,Yakkasaroy,Yaxshi,G‘isht,105614.48851155887
+5,115,5,12,Mirzo Ulug‘bek,Yangi,G‘isht,150974.019772995
+2,113,9,9,Yakkasaroy,Yaxshi,Yangi qurilish,167918.29216982969
+2,160,5,5,Uchtepa,Yaxshi,Panel,106894.35076034392
+2,58,10,12,Uchtepa,Yaxshi,Panel,56566.12650814635
+2,34,1,16,Yunusobod,Ta’mirtalab,Yangi qurilish,35115.9796269015
+2,156,1,9,Chilonzor,Yaxshi,Panel,115575.49203111662
+3,199,7,16,Chilonzor,Yangi,Yangi qurilish,223112.73768136225
+4,57,9,9,Yakkasaroy,Yaxshi,Panel,72051.66947091417
+3,95,5,5,Sergeli,Yaxshi,Yangi qurilish,87061.19226542773
+5,147,12,12,Chilonzor,Ta’mirtalab,Panel,113958.19127765621
+3,57,9,16,Yakkasaroy,Yaxshi,G‘isht,67933.6890164618
+3,192,3,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,193025.28818806456
+1,68,9,16,Uchtepa,Yaxshi,Yangi qurilish,61366.94689902431
+5,128,5,5,Sergeli,Yaxshi,G‘isht,107101.60560012792
+1,91,4,5,Mirzo Ulug‘bek,Yangi,G‘isht,109988.64501379456
+1,155,11,12,Sergeli,Yangi,G‘isht,135487.8940589999
+5,63,4,16,Chilonzor,Yangi,Yangi qurilish,81056.21785782244
+3,44,15,16,Yakkasaroy,Yaxshi,Yangi qurilish,66680.7766809484
+1,124,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,113855.99152567108
+3,193,9,9,Yunusobod,Yangi,Panel,207466.55080789627
+3,148,2,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,128834.52567012333
+1,172,16,16,Sergeli,Ta’mirtalab,Yangi qurilish,111046.66502571921
+4,109,5,5,Sergeli,Yaxshi,Yangi qurilish,106372.07285352111
+4,52,12,16,Uchtepa,Yangi,Yangi qurilish,51103.72723409155
+1,108,4,16,Yunusobod,Yaxshi,Yangi qurilish,123606.00717900133
+4,217,5,5,Sergeli,Ta’mirtalab,G‘isht,141775.42834076195
+2,177,6,16,Yakkasaroy,Yangi,G‘isht,246583.04990640352
+4,162,12,12,Uchtepa,Yaxshi,Panel,108058.283751538
+2,83,5,16,Uchtepa,Yangi,Yangi qurilish,81079.63067972435
+2,141,5,5,Sergeli,Yaxshi,Yangi qurilish,128508.85222981696
+3,146,12,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,199480.22164253518
+3,152,5,5,Yakkasaroy,Yangi,G‘isht,220494.17633529493
+2,199,5,5,Sergeli,Ta’mirtalab,G‘isht,127937.03901660847
+5,157,1,9,Olmazor,Ta’mirtalab,Panel,104960.57194008255
+4,68,5,12,Yunusobod,Yangi,G‘isht,82903.55181026703
+3,68,5,5,Uchtepa,Yaxshi,G‘isht,45415.37754658169
+2,145,9,9,Olmazor,Yangi,G‘isht,139854.11465402096
+3,193,9,9,Chilonzor,Yaxshi,Yangi qurilish,207578.3759986864
+1,209,2,5,Yunusobod,Yangi,G‘isht,244386.29841927506
+5,143,5,5,Yunusobod,Ta’mirtalab,G‘isht,138787.2097381547
+1,128,5,5,Sergeli,Yangi,Panel,92480.45277991862
+4,184,6,16,Yunusobod,Yaxshi,Panel,176456.5242836377
+2,215,4,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,248443.79362402146
+4,30,5,12,Yunusobod,Yangi,Panel,36569.47139841507
+2,85,12,12,Chilonzor,Yaxshi,Panel,69804.10994085034
+1,90,5,5,Yakkasaroy,Yangi,G‘isht,126762.7341094186
+5,135,1,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,165078.67001518668
+4,82,9,9,Yakkasaroy,Yaxshi,Yangi qurilish,120835.08672964264
+1,85,9,16,Yunusobod,Yaxshi,G‘isht,104955.06740192136
+1,29,9,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,37899.08402163613
+3,25,10,16,Uchtepa,Yaxshi,Panel,18000.0
+5,112,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,87196.65292111412
+3,219,9,9,Yunusobod,Ta’mirtalab,G‘isht,194025.12422570414
+1,82,12,16,Yunusobod,Yangi,G‘isht,84952.69899619704
+4,71,9,9,Uchtepa,Yangi,Panel,57662.086061315924
+3,76,9,12,Sergeli,Yangi,Panel,58859.598078676514
+4,214,2,12,Yakkasaroy,Yangi,Panel,264255.9134102227
+2,154,2,12,Sergeli,Ta’mirtalab,Yangi qurilish,124247.8744326094
+1,152,7,12,Yunusobod,Ta’mirtalab,Panel,114368.83517465967
+1,61,8,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,55422.565933678634
+4,201,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,196615.69127579973
+4,63,1,9,Olmazor,Yaxshi,Panel,52526.22110216094
+2,213,12,12,Yunusobod,Yaxshi,Yangi qurilish,249289.3159379115
+1,210,1,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,247714.66089503176
+4,135,5,5,Olmazor,Yangi,G‘isht,137740.28243941395
+1,194,7,9,Yunusobod,Yangi,Panel,203684.4065795552
+1,219,9,12,Chilonzor,Yangi,Panel,197109.79490100872
+3,138,1,12,Olmazor,Yangi,Panel,121605.99873758072
+4,174,9,9,Uchtepa,Yangi,G‘isht,156713.85967971763
+5,140,3,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,170897.71301040926
+4,127,9,9,Chilonzor,Ta’mirtalab,Panel,87814.73212947711
+5,90,10,12,Yakkasaroy,Yaxshi,Yangi qurilish,121253.04286125656
+4,152,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,175361.2385539967
+5,77,16,16,Sergeli,Yangi,G‘isht,84316.92952099352
+1,62,12,12,Chilonzor,Yangi,G‘isht,63931.04783644625
+1,78,8,12,Olmazor,Yaxshi,Yangi qurilish,82565.80137658249
+4,27,7,9,Sergeli,Yangi,Yangi qurilish,21248.832056909945
+5,207,11,16,Sergeli,Ta’mirtalab,Panel,113989.81196095364
+4,75,9,9,Yakkasaroy,Yangi,Panel,95010.28072861112
+2,180,13,16,Yunusobod,Ta’mirtalab,G‘isht,156034.97474146998
+3,109,5,5,Uchtepa,Yangi,G‘isht,98224.39299061506
+1,91,8,16,Yunusobod,Yangi,Panel,94372.08917231846
+2,69,2,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,81850.1120241027
+4,185,3,5,Uchtepa,Yangi,Yangi qurilish,185950.86468528223
+1,125,5,5,Chilonzor,Yaxshi,Panel,103716.01295727742
+3,112,16,16,Chilonzor,Yangi,Yangi qurilish,128909.49026393617
+2,153,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,116363.43145142666
+3,181,6,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,216155.54619866266
+4,152,1,5,Sergeli,Ta’mirtalab,Yangi qurilish,105378.7952910598
+5,116,1,9,Sergeli,Yaxshi,Panel,90555.26413537907
+3,199,11,12,Olmazor,Ta’mirtalab,G‘isht,151044.14336547308
+5,199,11,16,Sergeli,Yaxshi,G‘isht,170714.31796798046
+4,213,5,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,198334.69553209856
+5,42,4,5,Yakkasaroy,Ta’mirtalab,Panel,40215.30512221621
+4,198,2,9,Olmazor,Ta’mirtalab,G‘isht,138897.88729281217
+3,62,11,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,71999.88019303762
+4,145,10,16,Yunusobod,Ta’mirtalab,Yangi qurilish,128315.5410143478
+2,153,6,16,Yakkasaroy,Ta’mirtalab,G‘isht,157401.07854143996
+4,65,12,16,Uchtepa,Yangi,G‘isht,69248.35347833774
+4,26,5,5,Chilonzor,Yangi,G‘isht,25890.257515800728
+4,208,9,12,Yunusobod,Yangi,Panel,219045.01584759602
+1,198,5,12,Uchtepa,Yaxshi,Yangi qurilish,178140.93025997697
+3,59,1,9,Olmazor,Yangi,G‘isht,49894.89120329381
+4,142,13,16,Chilonzor,Yangi,Yangi qurilish,169800.03771592907
+1,54,10,16,Yunusobod,Yaxshi,Yangi qurilish,59772.90575799012
+4,135,5,5,Sergeli,Yangi,G‘isht,127457.12139324298
+5,86,1,16,Olmazor,Ta’mirtalab,Yangi qurilish,75961.59545829319
+3,171,14,16,Olmazor,Ta’mirtalab,Yangi qurilish,134563.59956952545
+5,136,12,12,Uchtepa,Yangi,G‘isht,130322.89010758016
+5,122,8,9,Yakkasaroy,Yaxshi,G‘isht,161816.6632707467
+3,157,5,16,Uchtepa,Ta’mirtalab,G‘isht,100265.98192204598
+5,117,10,12,Sergeli,Yangi,Yangi qurilish,120020.72140488906
+5,27,14,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,32621.44889630696
+1,141,10,12,Sergeli,Yaxshi,G‘isht,118946.40189766583
+5,176,1,16,Yakkasaroy,Yaxshi,Yangi qurilish,252797.04801387934
+1,120,4,9,Sergeli,Yangi,Yangi qurilish,121533.48877577916
+3,59,2,5,Olmazor,Yaxshi,Panel,57613.245112465884
+5,26,7,9,Uchtepa,Yaxshi,Panel,23256.14647879773
+4,82,8,16,Sergeli,Yangi,G‘isht,74562.58821062949
+2,174,9,12,Chilonzor,Ta’mirtalab,Panel,115309.29234432662
+4,87,12,12,Sergeli,Yaxshi,G‘isht,63915.263349051675
+2,211,2,12,Yunusobod,Ta’mirtalab,Panel,149281.86371450097
+2,89,12,12,Yunusobod,Yangi,G‘isht,112015.16155829273
+5,108,5,5,Uchtepa,Ta’mirtalab,Panel,59405.149148995115
+1,173,9,9,Yakkasaroy,Yaxshi,G‘isht,210676.56832743462
+5,144,4,5,Olmazor,Yaxshi,G‘isht,126362.42079881777
+3,32,6,9,Mirzo Ulug‘bek,Yangi,G‘isht,40844.90458220517
+1,39,12,12,Sergeli,Ta’mirtalab,Panel,28785.676325674434
+4,63,1,16,Sergeli,Yangi,Panel,53893.990482509726
+1,194,5,5,Uchtepa,Ta’mirtalab,Panel,105836.5335853807
+2,29,10,12,Yunusobod,Yaxshi,Yangi qurilish,42765.664563330014
+2,38,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,59740.14400145208
+4,176,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,188466.20765576966
+2,146,7,16,Yakkasaroy,Yangi,Yangi qurilish,228416.85319029022
+4,216,12,12,Olmazor,Yaxshi,Panel,155025.20086769655
+1,67,4,5,Chilonzor,Yangi,Panel,56956.53434679892
+4,153,5,5,Yakkasaroy,Ta’mirtalab,Panel,152519.50529853132
+4,51,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,62339.11402493663
+2,140,9,9,Uchtepa,Yangi,Yangi qurilish,139530.79982465936
+5,45,5,5,Yunusobod,Yangi,G‘isht,61130.94296442154
+3,202,12,12,Yunusobod,Ta’mirtalab,G‘isht,184626.32770839042
+4,106,2,9,Chilonzor,Yangi,G‘isht,112695.05090630263
+1,74,2,12,Yakkasaroy,Yangi,G‘isht,101608.0351986335
+5,216,5,5,Chilonzor,Yangi,Panel,206090.6044779512
+2,37,5,5,Yakkasaroy,Yangi,Panel,37525.70961181261
+4,180,2,5,Yunusobod,Yangi,G‘isht,224755.05696591042
+1,124,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,101780.59972364685
+1,159,5,5,Sergeli,Yangi,Yangi qurilish,153086.93174425987
+1,75,7,9,Sergeli,Ta’mirtalab,Panel,32509.3863244123
+5,196,13,16,Chilonzor,Ta’mirtalab,Panel,129732.70419742679
+2,112,10,12,Yunusobod,Yaxshi,Yangi qurilish,140621.23458093219
+5,106,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,155868.5121799257
+3,113,14,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,138788.80494855763
+1,82,2,16,Uchtepa,Yangi,G‘isht,65852.05615700038
+3,87,4,16,Chilonzor,Yaxshi,Panel,67550.88497168919
+3,52,7,16,Chilonzor,Yangi,Panel,53490.451697402365
+2,119,12,12,Sergeli,Ta’mirtalab,Yangi qurilish,91587.87968616575
+4,117,10,16,Uchtepa,Yaxshi,Panel,81357.66104685894
+5,99,7,9,Olmazor,Yangi,G‘isht,95770.18301346453
+5,217,1,16,Yakkasaroy,Yaxshi,G‘isht,271287.74030061887
+3,47,5,5,Chilonzor,Ta’mirtalab,G‘isht,51395.39188878002
+5,202,5,9,Sergeli,Ta’mirtalab,Yangi qurilish,146896.3153061521
+5,194,6,16,Yakkasaroy,Ta’mirtalab,Panel,178078.07997348293
+1,29,5,5,Yakkasaroy,Yangi,Panel,36829.76991444708
+4,161,9,12,Yakkasaroy,Ta’mirtalab,G‘isht,178145.52294757974
+4,65,3,9,Yakkasaroy,Yaxshi,G‘isht,81026.46732988935
+1,33,1,5,Olmazor,Ta’mirtalab,G‘isht,31554.17192247
+4,192,5,5,Yunusobod,Yaxshi,Yangi qurilish,219150.715348459
+5,47,2,12,Chilonzor,Yaxshi,Panel,52829.931675555206
+2,83,7,12,Chilonzor,Yangi,G‘isht,78965.69269681915
+5,43,7,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,58100.03826285731
+5,52,5,5,Yakkasaroy,Yangi,Panel,80440.3819410688
+4,37,6,9,Olmazor,Yaxshi,Yangi qurilish,44167.93970359675
+4,189,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,267384.5748761681
+3,36,5,5,Yakkasaroy,Ta’mirtalab,Panel,29301.221579442878
+3,173,9,9,Uchtepa,Yaxshi,Panel,118834.29191290568
+3,55,1,12,Olmazor,Yaxshi,Panel,52368.32283670253
+3,203,2,9,Sergeli,Yangi,Yangi qurilish,203145.2786931704
+3,190,3,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,217168.12010550368
+5,147,5,5,Yunusobod,Yaxshi,Panel,140676.55978112482
+4,186,4,9,Uchtepa,Ta’mirtalab,G‘isht,126680.43535391233
+2,83,9,9,Yakkasaroy,Yangi,G‘isht,124136.82059809033
+3,177,8,16,Chilonzor,Yangi,Panel,165422.07472396383
+2,68,12,12,Yakkasaroy,Yaxshi,Yangi qurilish,94953.25999292772
+1,144,4,16,Chilonzor,Ta’mirtalab,Yangi qurilish,113503.31413248088
+2,204,5,5,Uchtepa,Ta’mirtalab,G‘isht,143568.06393257724
+1,166,3,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,190640.39102565596
+5,77,5,5,Olmazor,Yaxshi,Panel,58340.94668053895
+1,169,5,5,Yakkasaroy,Yangi,Panel,211884.02277183233
+2,197,2,16,Chilonzor,Yaxshi,G‘isht,189198.40624393307
+2,198,9,9,Sergeli,Yangi,G‘isht,178882.39645411805
+2,169,12,12,Sergeli,Ta’mirtalab,Panel,102037.37724559143
+2,167,9,9,Yunusobod,Ta’mirtalab,G‘isht,151564.9540319844
+4,178,5,5,Olmazor,Yaxshi,Panel,134546.9841143505
+5,168,5,16,Yunusobod,Yangi,Panel,176126.22915195752
+1,51,7,12,Sergeli,Yangi,G‘isht,59255.86500252444
+2,181,12,12,Olmazor,Ta’mirtalab,G‘isht,121422.60516438392
+3,60,10,12,Chilonzor,Yangi,Yangi qurilish,78321.21695346152
+2,133,9,9,Mirzo Ulug‘bek,Yangi,Panel,141479.2834185799
+4,91,9,9,Yunusobod,Yaxshi,G‘isht,104792.28857851062
+2,66,10,16,Olmazor,Yangi,Yangi qurilish,78216.07556940676
+3,79,3,5,Yunusobod,Ta’mirtalab,Panel,60951.64622470285
+3,41,4,9,Sergeli,Yangi,Yangi qurilish,47912.32022386882
+2,110,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,102940.39232331353
+4,106,4,12,Chilonzor,Ta’mirtalab,Yangi qurilish,91044.05528719092
+4,103,11,16,Uchtepa,Yangi,Panel,93603.00349167487
+3,42,8,16,Sergeli,Yaxshi,Yangi qurilish,45251.120671880286
+3,143,10,12,Yunusobod,Ta’mirtalab,G‘isht,125167.79444517416
+5,58,4,5,Uchtepa,Ta’mirtalab,Yangi qurilish,56514.26955204752
+5,191,5,16,Sergeli,Ta’mirtalab,Panel,107532.35627452529
+5,29,9,9,Olmazor,Ta’mirtalab,G‘isht,27049.921791246637
+1,35,3,9,Yunusobod,Yangi,Panel,34095.88507538525
+5,83,5,16,Chilonzor,Yaxshi,Yangi qurilish,97572.65292862995
+5,104,9,9,Chilonzor,Ta’mirtalab,G‘isht,84300.07818903464
+5,214,3,9,Yakkasaroy,Yangi,Yangi qurilish,340432.2202602468
+4,127,10,16,Olmazor,Yangi,Panel,111060.63892682875
+2,98,3,9,Uchtepa,Yangi,Yangi qurilish,97122.24054181438
+4,188,12,12,Uchtepa,Ta’mirtalab,G‘isht,141722.18434446596
+3,71,3,5,Sergeli,Ta’mirtalab,Yangi qurilish,49736.81877679747
+5,199,10,16,Sergeli,Yangi,G‘isht,173391.36044063108
+2,103,8,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,146137.21238834647
+4,85,12,12,Chilonzor,Yaxshi,G‘isht,71684.47338488151
+4,83,1,12,Yunusobod,Ta’mirtalab,Yangi qurilish,94200.61637114914
+5,26,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,30043.715197421378
+1,156,9,9,Sergeli,Ta’mirtalab,Yangi qurilish,102261.38101376593
+5,137,4,5,Yakkasaroy,Ta’mirtalab,G‘isht,141703.8107338971
+2,148,5,9,Olmazor,Yaxshi,G‘isht,115222.12360915242
+5,152,9,9,Yunusobod,Yangi,Panel,163664.38719257308
+1,30,9,9,Uchtepa,Yaxshi,Panel,18000.0
+2,196,9,9,Olmazor,Yaxshi,Yangi qurilish,184442.27869952365
+4,124,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,93471.62301555177
+3,159,7,16,Sergeli,Yaxshi,Panel,108448.93308862139
+4,32,14,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,33800.54078460035
+3,173,16,16,Sergeli,Yangi,G‘isht,160731.92764258262
+1,157,10,12,Sergeli,Ta’mirtalab,Yangi qurilish,119689.86666829545
+4,96,4,9,Yunusobod,Yaxshi,Yangi qurilish,112611.64081450098
+3,207,7,12,Chilonzor,Yaxshi,Panel,170578.98849270394
+3,151,1,5,Sergeli,Ta’mirtalab,Yangi qurilish,106880.33763854583
+2,201,12,16,Chilonzor,Yaxshi,Panel,165512.66859105416
+5,185,5,12,Chilonzor,Yangi,G‘isht,196613.4170457442
+4,65,5,5,Chilonzor,Yaxshi,G‘isht,64156.496251746634
+1,219,9,9,Sergeli,Ta’mirtalab,Panel,119669.7526864881
+1,169,8,9,Uchtepa,Ta’mirtalab,G‘isht,114721.23113617687
+1,61,3,9,Yakkasaroy,Yaxshi,Yangi qurilish,84997.70728702476
+1,179,2,5,Yunusobod,Yaxshi,G‘isht,193304.8104374967
+4,108,5,5,Yakkasaroy,Yangi,G‘isht,156444.04221605152
+4,193,9,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,218810.4176657384
+3,58,5,9,Sergeli,Yaxshi,G‘isht,51296.53883217358
+3,75,1,16,Yakkasaroy,Yangi,Panel,88502.30436795957
+5,92,6,9,Yakkasaroy,Ta’mirtalab,G‘isht,105461.8058025658
+5,112,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,115168.2682782285
+3,148,10,16,Uchtepa,Yangi,G‘isht,138976.09616304698
+3,68,2,16,Yakkasaroy,Yaxshi,G‘isht,90896.15603214421
+3,162,2,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,159552.879648506
+5,29,2,5,Chilonzor,Ta’mirtalab,Yangi qurilish,34387.49156015806
+4,89,5,5,Sergeli,Yangi,Yangi qurilish,92220.65919495352
+2,153,9,9,Mirzo Ulug‘bek,Yangi,Panel,158429.87767090704
+5,76,7,12,Yunusobod,Ta’mirtalab,Panel,68971.76750704828
+2,109,9,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,123560.19411731858
+4,143,1,5,Yakkasaroy,Ta’mirtalab,G‘isht,142600.74905147808
+5,73,5,5,Olmazor,Yaxshi,Panel,58167.77655530135
+5,213,5,12,Yakkasaroy,Ta’mirtalab,Panel,195805.5436633934
+1,190,9,9,Sergeli,Yaxshi,Yangi qurilish,159617.71296525755
+2,214,5,5,Sergeli,Ta’mirtalab,G‘isht,140053.82001678672
+4,121,12,12,Olmazor,Yangi,Panel,101951.06556178085
+1,91,10,12,Chilonzor,Yangi,Yangi qurilish,105744.73868720718
+1,218,8,9,Mirzo Ulug‘bek,Yangi,G‘isht,275378.78815315047
+2,167,16,16,Olmazor,Yangi,Yangi qurilish,164508.2619022994
+3,179,16,16,Chilonzor,Yangi,Panel,178755.27598470618
+1,60,5,5,Yakkasaroy,Yaxshi,Panel,65546.57041875715
+1,194,6,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,264388.637020691
+2,127,5,5,Olmazor,Yaxshi,G‘isht,109244.11073249606
+3,175,3,9,Uchtepa,Yaxshi,Yangi qurilish,147237.09678352627
+3,185,7,16,Chilonzor,Yangi,G‘isht,191804.54524259185
+4,45,14,16,Yunusobod,Yaxshi,G‘isht,49983.95678235437
+5,44,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,46758.604817760264
+1,37,5,5,Yunusobod,Yaxshi,Panel,25901.812617626856
+4,150,5,5,Yakkasaroy,Yangi,Yangi qurilish,230345.706724233
+1,203,9,9,Uchtepa,Ta’mirtalab,Panel,117179.24046180866
+2,30,4,9,Uchtepa,Yaxshi,Panel,26728.566910589085
+2,51,1,9,Uchtepa,Yaxshi,Panel,40991.185699404756
+4,119,2,9,Chilonzor,Yangi,G‘isht,124503.98676079587
+2,101,2,12,Yunusobod,Yangi,Panel,94726.4801587563
+5,45,15,16,Yunusobod,Yangi,G‘isht,64082.64768088472
+2,143,1,12,Olmazor,Ta’mirtalab,Panel,95739.93262000824
+5,201,6,9,Yunusobod,Yangi,Panel,208471.36350005807
+5,66,10,12,Yakkasaroy,Yaxshi,Yangi qurilish,90380.53785085378
+3,25,10,12,Olmazor,Ta’mirtalab,Yangi qurilish,20341.815403978515
+1,68,14,16,Yakkasaroy,Yaxshi,Panel,76889.40672700075
+4,60,16,16,Uchtepa,Yangi,Panel,50751.76948095189
+3,115,7,9,Yakkasaroy,Ta’mirtalab,Panel,114642.05866984629
+2,45,4,16,Mirzo Ulug‘bek,Yangi,G‘isht,63890.34967612788
+3,95,2,16,Uchtepa,Ta’mirtalab,Yangi qurilish,74230.72243032763
+2,48,5,5,Yakkasaroy,Ta’mirtalab,Panel,32451.461152409145
+2,156,6,12,Yunusobod,Yaxshi,G‘isht,162791.68641253273
+5,116,5,5,Sergeli,Yangi,Panel,91399.99887875318
+2,39,6,9,Olmazor,Yaxshi,Yangi qurilish,33600.92111928804
+3,33,5,5,Olmazor,Yangi,Panel,32035.530267122016
+4,120,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,108369.67352672898
+2,140,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,109946.36335699107
+4,58,9,9,Sergeli,Ta’mirtalab,G‘isht,48583.51140339748
+5,88,5,5,Olmazor,Ta’mirtalab,Panel,58943.036091121154
+5,143,2,9,Sergeli,Yangi,G‘isht,135614.33318780598
+1,116,1,12,Mirzo Ulug‘bek,Yangi,G‘isht,147804.76317664544
+3,47,7,16,Olmazor,Yaxshi,Yangi qurilish,42241.221824288914
+1,101,5,5,Sergeli,Yaxshi,G‘isht,89008.28698055283
+4,63,9,9,Uchtepa,Ta’mirtalab,G‘isht,46574.23687893337
+2,205,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,257304.30697268504
+5,181,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,136614.35067067234
+1,85,5,5,Yunusobod,Yaxshi,G‘isht,100366.35294505079
+5,70,7,16,Olmazor,Yangi,G‘isht,66698.06384161088
+2,51,3,16,Olmazor,Yangi,Yangi qurilish,71493.44236293633
+5,168,10,12,Yunusobod,Yaxshi,Panel,152966.68053800336
+1,204,6,9,Chilonzor,Yangi,G‘isht,222482.1336829601
+2,78,7,16,Uchtepa,Yaxshi,G‘isht,63297.937545998735
+2,149,9,9,Chilonzor,Yaxshi,G‘isht,147279.27049383256
+5,70,1,12,Yakkasaroy,Yangi,Panel,91202.98706368316
+4,203,12,12,Chilonzor,Yaxshi,Yangi qurilish,207261.12756014234
+5,83,4,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,52841.00197746926
+3,43,9,9,Olmazor,Yangi,G‘isht,60773.29542525382
+4,196,9,9,Yakkasaroy,Yaxshi,G‘isht,251376.65746649756
+4,209,3,9,Yunusobod,Ta’mirtalab,Panel,141571.78049343513
+4,102,4,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,144203.86794202187
+5,201,7,12,Chilonzor,Ta’mirtalab,Panel,144373.97826744386
+5,72,9,9,Sergeli,Yaxshi,Yangi qurilish,64786.37490715901
+3,77,11,12,Chilonzor,Yangi,Panel,69167.97550362659
+3,129,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,103095.50199424011
+4,142,9,9,Chilonzor,Yaxshi,Panel,127878.36249995414
+4,100,8,16,Yunusobod,Ta’mirtalab,Panel,80671.14077884969
+5,180,12,12,Chilonzor,Yaxshi,Panel,161595.96447822615
+4,179,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,142482.62962144657
+5,48,3,16,Olmazor,Ta’mirtalab,G‘isht,38682.68296728718
+4,218,7,12,Uchtepa,Ta’mirtalab,Panel,118867.85556524439
+5,56,1,12,Sergeli,Yaxshi,Panel,43725.83954782371
+4,127,4,9,Yakkasaroy,Ta’mirtalab,Panel,120956.07560256762
+5,107,1,16,Yunusobod,Yangi,Yangi qurilish,146118.75559646657
+1,113,2,12,Uchtepa,Yaxshi,Panel,83424.26140599341
+5,50,1,12,Uchtepa,Yaxshi,Panel,47537.22984497318
+2,91,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,117426.17259720327
+4,30,7,16,Yunusobod,Ta’mirtalab,Panel,26416.784398659882
+2,214,8,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,170154.72658744807
+3,53,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,70858.8705049381
+4,119,5,5,Uchtepa,Yaxshi,Panel,78247.28285563842
+3,67,5,5,Chilonzor,Yaxshi,G‘isht,70454.74353479448
+4,59,5,5,Sergeli,Yaxshi,Panel,57626.821352862265
+1,101,5,5,Olmazor,Ta’mirtalab,Panel,52787.45402545114
+5,213,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,172786.1900969984
+3,118,8,9,Yunusobod,Yangi,Panel,131176.49408968308
+4,212,5,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,227236.6999930924
+2,186,4,16,Mirzo Ulug‘bek,Yangi,Panel,202055.40714371827
+3,109,4,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,100057.85964245266
+3,200,9,9,Chilonzor,Yaxshi,Panel,164757.10232268597
+1,92,14,16,Chilonzor,Yaxshi,G‘isht,85603.29428607195
+3,122,7,12,Chilonzor,Yangi,Panel,122788.55909432512
+4,157,2,16,Uchtepa,Yangi,G‘isht,146514.69336740373
+5,139,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,110865.9960247709
+5,186,5,5,Yunusobod,Ta’mirtalab,Panel,142278.36316327564
+2,56,5,5,Olmazor,Yaxshi,Panel,40624.765286720925
+4,122,1,12,Yakkasaroy,Ta’mirtalab,Panel,106125.85912045151
+1,154,2,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,166114.02862579838
+5,89,9,9,Chilonzor,Yaxshi,Yangi qurilish,99612.22756057222
+5,194,9,9,Mirzo Ulug‘bek,Yangi,G‘isht,246713.80722988636
+5,83,1,16,Sergeli,Yaxshi,G‘isht,80514.45387597826
+3,83,13,16,Sergeli,Yangi,G‘isht,79077.14684702142
+2,88,9,9,Mirzo Ulug‘bek,Yangi,Panel,91901.99475762037
+4,156,1,12,Sergeli,Yaxshi,G‘isht,121950.64004020278
+4,48,4,9,Olmazor,Yangi,Yangi qurilish,56786.03672524291
+2,52,1,16,Uchtepa,Ta’mirtalab,Panel,31594.72992507405
+3,176,9,9,Yakkasaroy,Yangi,G‘isht,250253.3779139079
+4,65,3,12,Yunusobod,Ta’mirtalab,G‘isht,63839.33686146263
+3,45,15,16,Chilonzor,Yangi,Panel,48359.82902809075
+2,76,2,5,Yunusobod,Ta’mirtalab,Panel,61009.54295688706
+2,102,5,5,Chilonzor,Yaxshi,G‘isht,97478.38232890944
+3,31,9,9,Yakkasaroy,Ta’mirtalab,G‘isht,31053.308273717692
+2,187,3,16,Yunusobod,Yaxshi,G‘isht,195955.94900230577
+2,47,5,12,Yunusobod,Yaxshi,Panel,50940.58886331529
+1,103,5,5,Olmazor,Yangi,G‘isht,94498.37345042132
+2,64,2,9,Mirzo Ulug‘bek,Yaxshi,Panel,53981.921849156504
+4,82,8,12,Olmazor,Yaxshi,Panel,71876.13542982952
+2,33,5,16,Chilonzor,Ta’mirtalab,G‘isht,22233.142300499676
+1,209,1,9,Mirzo Ulug‘bek,Yangi,Panel,220195.9701747457
+5,207,5,5,Chilonzor,Yangi,Yangi qurilish,248647.34005386144
+3,49,5,5,Yakkasaroy,Yangi,G‘isht,73093.47944099555
+3,63,5,5,Chilonzor,Yangi,Panel,45069.423677875035
+3,197,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,193366.4849779437
+3,105,2,9,Olmazor,Yangi,Panel,96788.53112581518
+3,37,7,9,Uchtepa,Ta’mirtalab,Yangi qurilish,36304.074481999065
+4,51,3,9,Yakkasaroy,Yangi,G‘isht,63565.47911702946
+5,105,13,16,Uchtepa,Ta’mirtalab,G‘isht,90486.91309951755
+5,133,9,9,Olmazor,Yaxshi,Yangi qurilish,119788.93991242698
+3,148,12,12,Olmazor,Yangi,G‘isht,135075.21751231048
+2,54,2,12,Uchtepa,Yaxshi,G‘isht,51457.70435799239
+1,97,5,5,Chilonzor,Ta’mirtalab,G‘isht,78982.39193080006
+3,75,1,16,Yunusobod,Ta’mirtalab,Yangi qurilish,75959.35318405874
+5,129,6,9,Yakkasaroy,Yangi,Yangi qurilish,201519.73942572312
+2,87,16,16,Sergeli,Yaxshi,G‘isht,79980.36873349381
+5,64,5,5,Uchtepa,Yaxshi,Yangi qurilish,63548.381973819334
+4,183,2,16,Chilonzor,Yaxshi,Panel,142816.93943744042
+4,135,6,12,Yunusobod,Ta’mirtalab,G‘isht,130593.65467486001
+3,117,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,115121.45245428664
+4,51,3,16,Sergeli,Yaxshi,Yangi qurilish,57117.743597371795
+1,38,12,12,Uchtepa,Yaxshi,G‘isht,35745.06605246286
+1,180,6,16,Uchtepa,Ta’mirtalab,Panel,118668.14785033697
+1,213,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,158264.23273335048
+4,138,15,16,Olmazor,Ta’mirtalab,Panel,86612.28806858792
+3,32,11,16,Mirzo Ulug‘bek,Yangi,Panel,42628.37118573865
+2,118,5,9,Sergeli,Yangi,G‘isht,104823.81414225641
+1,79,1,9,Yunusobod,Yangi,Yangi qurilish,108774.40110739689
+3,35,4,9,Yakkasaroy,Yangi,Panel,27325.015071080117
+2,52,7,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,53377.2408371331
+1,122,3,16,Uchtepa,Ta’mirtalab,Yangi qurilish,88840.73895366801
+1,108,15,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,144845.9491123271
+4,134,1,5,Mirzo Ulug‘bek,Yaxshi,Panel,125362.17483469509
+4,160,5,5,Mirzo Ulug‘bek,Yangi,Panel,179137.15845055095
+2,76,5,5,Uchtepa,Yangi,Yangi qurilish,74605.4286454824
+3,80,6,12,Uchtepa,Yaxshi,Yangi qurilish,76181.78360046791
+2,157,9,9,Yakkasaroy,Yangi,G‘isht,222470.5163418567
+3,63,2,16,Uchtepa,Ta’mirtalab,Yangi qurilish,53200.25235104967
+1,39,12,16,Olmazor,Ta’mirtalab,Panel,33553.416192875266
+5,191,5,5,Olmazor,Yaxshi,Yangi qurilish,182401.50005888686
+4,65,12,12,Uchtepa,Yangi,Panel,61591.88067147972
+5,48,3,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,60706.45611695732
+2,168,6,16,Yakkasaroy,Ta’mirtalab,Panel,147251.9067394778
+5,128,12,12,Yunusobod,Yangi,Panel,135990.9480123604
+3,53,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,54485.19752075171
+1,190,7,16,Yakkasaroy,Yangi,Yangi qurilish,296409.85385747696
+2,72,9,9,Chilonzor,Yangi,Yangi qurilish,86460.11827474971
+5,156,4,16,Yunusobod,Yaxshi,Panel,143158.480213347
+4,151,9,9,Olmazor,Yaxshi,G‘isht,129891.02028326421
+4,186,8,16,Yunusobod,Yangi,Yangi qurilish,236368.24545600545
+2,167,12,16,Sergeli,Ta’mirtalab,Panel,93988.08727377228
+4,162,10,12,Olmazor,Ta’mirtalab,G‘isht,116269.00914137761
+5,35,5,5,Yunusobod,Yaxshi,Panel,50849.413302508605
+1,207,5,5,Yakkasaroy,Yaxshi,G‘isht,268911.43839548907
+2,49,14,16,Uchtepa,Yangi,Panel,34063.39511529851
+1,74,14,16,Olmazor,Yaxshi,Panel,55458.80122565657
+1,111,2,12,Uchtepa,Yangi,G‘isht,102785.55704179354
+5,81,7,16,Sergeli,Yangi,Panel,67074.86120702888
+2,140,12,16,Uchtepa,Ta’mirtalab,G‘isht,94129.6245882721
+1,35,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,37309.07666860073
+1,113,6,16,Sergeli,Ta’mirtalab,Yangi qurilish,93378.73716474147
+5,93,12,16,Sergeli,Yangi,Yangi qurilish,94393.23435267936
+3,151,9,9,Uchtepa,Yaxshi,Panel,110679.59143339524
+4,126,4,5,Mirzo Ulug‘bek,Yangi,Panel,121268.60013076042
+2,172,12,12,Uchtepa,Yangi,Panel,140985.83449209906
+4,57,8,9,Yakkasaroy,Ta’mirtalab,Panel,63756.19624714083
+5,210,9,9,Chilonzor,Yaxshi,G‘isht,197458.05481084596
+4,101,5,12,Sergeli,Yaxshi,G‘isht,81998.13612442528
+3,93,1,16,Uchtepa,Ta’mirtalab,G‘isht,68690.61788082148
+2,131,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,150130.7645136809
+2,56,12,16,Yakkasaroy,Yangi,G‘isht,84400.04233837494
+3,183,6,9,Uchtepa,Yaxshi,G‘isht,149627.68308026402
+3,76,12,12,Uchtepa,Ta’mirtalab,G‘isht,66669.76501583488
+1,205,13,16,Mirzo Ulug‘bek,Yangi,Panel,211432.36914109645
+1,53,5,5,Olmazor,Ta’mirtalab,Panel,49914.852634813404
+3,193,5,5,Sergeli,Yaxshi,Panel,142500.1054627694
+1,101,14,16,Sergeli,Yangi,Panel,83061.1333679981
+3,143,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,104335.02987667754
+2,195,14,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,158147.6054940173
+2,50,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,73708.399799424
+1,92,12,12,Chilonzor,Ta’mirtalab,G‘isht,58419.242382625984
+3,209,2,12,Olmazor,Ta’mirtalab,G‘isht,137619.78250306204
+1,54,6,16,Yunusobod,Yaxshi,Yangi qurilish,66110.88152170072
+4,45,12,12,Sergeli,Yaxshi,Yangi qurilish,43842.55180917223
+5,126,8,12,Sergeli,Yangi,Panel,99144.87563791961
+5,29,1,9,Sergeli,Yaxshi,G‘isht,37289.7697639605
+4,218,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,157519.54462527437
+5,201,9,9,Uchtepa,Ta’mirtalab,Panel,118019.50387039561
+5,61,9,9,Chilonzor,Yaxshi,Yangi qurilish,65903.18137788979
+4,58,1,16,Olmazor,Yangi,G‘isht,63234.52417621824
+2,176,3,5,Yunusobod,Ta’mirtalab,G‘isht,143814.12970116345
+3,126,9,12,Sergeli,Ta’mirtalab,Yangi qurilish,90140.99696297236
+5,185,3,12,Sergeli,Yangi,Yangi qurilish,174535.46606569254
+4,213,9,16,Chilonzor,Ta’mirtalab,Yangi qurilish,183232.96691092764
+2,103,6,12,Yunusobod,Yangi,G‘isht,129191.2025634239
+1,74,4,9,Uchtepa,Ta’mirtalab,G‘isht,55057.03721910622
+1,145,5,5,Chilonzor,Ta’mirtalab,Panel,92277.03583701144
+2,148,1,9,Yunusobod,Yaxshi,Yangi qurilish,177177.19269395352
+5,109,9,9,Chilonzor,Yaxshi,Panel,93850.6877554079
+3,83,3,5,Yunusobod,Yangi,G‘isht,111247.87632500967
+1,76,10,12,Sergeli,Yangi,G‘isht,67508.48940041933
+5,126,9,9,Olmazor,Yangi,Panel,88575.01614515908
+3,108,2,16,Sergeli,Ta’mirtalab,G‘isht,79870.45055662132
+2,114,5,5,Yunusobod,Yaxshi,G‘isht,120074.95520494593
+5,43,5,16,Uchtepa,Yangi,G‘isht,44402.22031102869
+2,196,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,188110.30256956327
+4,162,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,155157.7405650142
+5,204,4,9,Yakkasaroy,Yaxshi,Panel,226469.2482367112
+3,186,6,16,Chilonzor,Ta’mirtalab,Panel,130485.92046675587
+4,145,12,12,Mirzo Ulug‘bek,Yangi,G‘isht,185195.65723150998
+2,84,2,5,Olmazor,Yangi,G‘isht,77195.69886828277
+5,152,2,16,Sergeli,Yaxshi,G‘isht,133328.3577628881
+1,135,5,5,Uchtepa,Yaxshi,G‘isht,103455.02632990136
+2,205,9,9,Olmazor,Ta’mirtalab,Panel,118528.85438954082
+5,70,12,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,69115.98066907356
+3,30,10,12,Olmazor,Yangi,Panel,30325.26433526702
+1,49,8,9,Uchtepa,Ta’mirtalab,G‘isht,31665.053430686054
+3,59,14,16,Sergeli,Yangi,Yangi qurilish,69327.83084351037
+2,154,3,16,Olmazor,Yaxshi,Yangi qurilish,144916.91038840747
+3,53,15,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,64466.78676404913
+2,51,6,9,Uchtepa,Ta’mirtalab,Yangi qurilish,41482.03003430062
+2,102,5,16,Yunusobod,Yangi,G‘isht,128075.74455125106
+5,177,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,201791.4868054166
+1,107,11,16,Yunusobod,Ta’mirtalab,Yangi qurilish,90941.84358453096
+4,77,7,12,Chilonzor,Yangi,Panel,82354.08761618768
+1,80,6,12,Sergeli,Ta’mirtalab,G‘isht,53800.128852494636
+3,184,5,5,Chilonzor,Yaxshi,G‘isht,181382.54324694135
+4,109,13,16,Yunusobod,Yangi,Panel,113562.98308078447
+5,96,3,9,Olmazor,Yangi,Panel,72121.4464504351
+2,175,3,12,Yunusobod,Ta’mirtalab,Yangi qurilish,153707.1624708168
+1,96,5,5,Uchtepa,Yaxshi,G‘isht,72473.60936917449
+4,94,8,16,Chilonzor,Ta’mirtalab,Yangi qurilish,88475.39753957407
+5,171,9,9,Yakkasaroy,Yaxshi,G‘isht,229600.7912072678
+3,88,4,16,Chilonzor,Yaxshi,G‘isht,88929.81296429347
+1,124,13,16,Chilonzor,Ta’mirtalab,Yangi qurilish,99022.33183906792
+3,154,12,12,Olmazor,Ta’mirtalab,Panel,89245.0990663163
+2,64,5,5,Chilonzor,Yangi,G‘isht,79018.21014123266
+3,50,9,9,Uchtepa,Ta’mirtalab,Panel,24208.42434147992
+1,190,12,12,Sergeli,Yangi,Yangi qurilish,198212.08372984338
+2,82,12,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,107212.18391786008
+5,91,7,12,Uchtepa,Yangi,Panel,91547.61345415426
+1,140,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,170931.5596686489
+5,45,12,12,Mirzo Ulug‘bek,Yangi,G‘isht,60158.128685609794
+3,33,5,5,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,36280.531729984985
+3,106,1,9,Sergeli,Ta’mirtalab,Yangi qurilish,85174.38618183762
+5,213,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,162048.9961123629
+2,136,6,12,Yakkasaroy,Yaxshi,Yangi qurilish,181958.17895412995
+5,137,12,12,Yunusobod,Ta’mirtalab,Panel,107063.73078880069
+2,143,14,16,Uchtepa,Yangi,G‘isht,126628.51944603963
+2,192,2,9,Sergeli,Yaxshi,Yangi qurilish,176224.16211122734
+3,187,5,5,Olmazor,Ta’mirtalab,G‘isht,127769.24166075945
+4,29,5,5,Yakkasaroy,Yaxshi,G‘isht,42857.169532882726
+2,130,13,16,Yunusobod,Yangi,Yangi qurilish,177332.083383951
+4,131,5,16,Uchtepa,Yaxshi,Yangi qurilish,129566.22501724794
+1,68,5,5,Sergeli,Yaxshi,G‘isht,56262.83533205569
+4,215,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,173038.7155379861
+4,76,9,9,Olmazor,Ta’mirtalab,Panel,43727.124921227405
+3,187,7,9,Chilonzor,Yaxshi,Yangi qurilish,203081.99320500536
+4,44,12,12,Uchtepa,Ta’mirtalab,Panel,39053.981074932235
+4,142,7,16,Sergeli,Yangi,Panel,100908.43302927574
+5,168,5,5,Sergeli,Yangi,G‘isht,166740.01183348158
+2,123,11,16,Chilonzor,Yaxshi,Panel,97245.46346534295
+3,45,5,5,Yunusobod,Ta’mirtalab,Panel,41674.73077287927
+3,49,4,12,Olmazor,Ta’mirtalab,Yangi qurilish,41530.78471130327
+2,143,5,5,Yakkasaroy,Yaxshi,G‘isht,181286.05700028126
+5,193,5,5,Chilonzor,Yangi,G‘isht,208726.5731412004
+3,141,5,5,Sergeli,Ta’mirtalab,G‘isht,88856.28634184689
+3,44,6,16,Olmazor,Yaxshi,G‘isht,44425.98206921185
+1,178,12,12,Yunusobod,Yangi,G‘isht,209596.6936530881
+3,114,12,12,Sergeli,Yaxshi,G‘isht,85524.35491139146
+4,39,5,5,Uchtepa,Ta’mirtalab,G‘isht,24960.404525081263
+3,96,12,16,Yakkasaroy,Yangi,Panel,111253.01928600602
+4,64,3,16,Yunusobod,Yaxshi,Yangi qurilish,76410.96142303688
+1,217,9,9,Uchtepa,Yangi,Yangi qurilish,218467.58550481033
+1,202,4,16,Uchtepa,Ta’mirtalab,G‘isht,129928.06267110727
+2,45,5,5,Yakkasaroy,Yangi,G‘isht,72315.17011878807
+2,136,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,106306.72188378713
+5,26,3,5,Olmazor,Ta’mirtalab,G‘isht,23315.001008031093
+5,114,1,5,Chilonzor,Ta’mirtalab,Yangi qurilish,103554.51029692443
+3,55,12,16,Mirzo Ulug‘bek,Yaxshi,Panel,64900.00705641609
+3,170,9,9,Yakkasaroy,Ta’mirtalab,Panel,144883.698502375
+2,39,12,12,Sergeli,Yangi,Yangi qurilish,51339.92131422444
+3,200,1,16,Sergeli,Yangi,G‘isht,186670.64070801015
+4,70,11,16,Mirzo Ulug‘bek,Yangi,Panel,79029.9527822569
+4,76,7,9,Uchtepa,Yangi,Yangi qurilish,88573.98695100573
+5,197,9,9,Sergeli,Yaxshi,G‘isht,160127.72646151698
+3,200,5,5,Yakkasaroy,Yaxshi,Panel,220556.9094396253
+2,43,13,16,Uchtepa,Ta’mirtalab,Panel,23757.315700978736
+1,46,7,16,Chilonzor,Yangi,Panel,49165.52856525441
+4,191,6,12,Sergeli,Yaxshi,Panel,129984.03856596818
+5,215,9,9,Uchtepa,Ta’mirtalab,Panel,128548.65937148868
+3,120,2,16,Sergeli,Yangi,G‘isht,114472.16231911379
+5,57,2,9,Yakkasaroy,Ta’mirtalab,G‘isht,72714.8626696732
+2,54,1,9,Mirzo Ulug‘bek,Yaxshi,Panel,48060.692228502274
+1,76,9,16,Yunusobod,Yaxshi,Yangi qurilish,94057.59852828237
+4,158,2,9,Yakkasaroy,Yangi,Yangi qurilish,241786.85697267985
+1,43,10,16,Uchtepa,Yangi,G‘isht,26207.369633541966
+1,150,3,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,164963.08629299988
+4,181,9,9,Chilonzor,Ta’mirtalab,G‘isht,150513.38234449606
+3,53,7,9,Yakkasaroy,Yaxshi,Panel,61183.59028664399
+4,216,2,9,Chilonzor,Yaxshi,Panel,176024.51318358476
+4,217,12,16,Uchtepa,Yaxshi,Yangi qurilish,197266.35910269152
+2,82,6,9,Yakkasaroy,Yaxshi,Panel,90967.59787460891
+4,46,5,16,Yunusobod,Ta’mirtalab,G‘isht,49767.15856761812
+3,88,5,5,Sergeli,Yaxshi,Yangi qurilish,69721.48549123328
+3,75,9,9,Yakkasaroy,Yangi,G‘isht,108792.70578057565
+4,79,9,9,Yakkasaroy,Yangi,Yangi qurilish,127892.68226501992
+2,205,7,12,Sergeli,Ta’mirtalab,Panel,107290.01393494733
+3,55,5,5,Uchtepa,Ta’mirtalab,Panel,26587.314261974876
+3,86,4,9,Olmazor,Yangi,G‘isht,82077.40327661448
+1,178,12,12,Yunusobod,Yangi,Yangi qurilish,231507.1998412558
+2,36,9,9,Yunusobod,Yangi,Panel,39475.163162860954
+1,36,9,16,Uchtepa,Yaxshi,G‘isht,26800.734871268905
+1,83,9,9,Sergeli,Yaxshi,Yangi qurilish,69013.92514571369
+3,213,10,16,Chilonzor,Yangi,Panel,193554.67391038476
+5,188,2,5,Yakkasaroy,Yangi,Panel,234950.15144876688
+5,205,14,16,Chilonzor,Yangi,Yangi qurilish,251245.7365441566
+4,193,9,9,Chilonzor,Yaxshi,Panel,146594.6702381132
+3,48,5,5,Yunusobod,Yangi,Panel,57078.665788461876
+2,103,2,12,Yunusobod,Yaxshi,Yangi qurilish,121082.86420224237
+2,128,5,5,Chilonzor,Yangi,G‘isht,140763.43482714245
+4,57,5,5,Olmazor,Ta’mirtalab,G‘isht,52501.40019219643
+5,218,12,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,247224.7405071922
+5,142,16,16,Yakkasaroy,Yaxshi,Panel,165719.9804063321
+2,191,9,9,Uchtepa,Ta’mirtalab,G‘isht,120653.73638186847
+3,75,12,12,Olmazor,Yaxshi,Yangi qurilish,73510.02001298717
+3,164,2,5,Olmazor,Yangi,Yangi qurilish,169902.53699931613
+1,45,5,5,Yunusobod,Yangi,Panel,47296.89654204802
+1,29,5,16,Olmazor,Yangi,G‘isht,22030.489148478253
+1,149,5,5,Uchtepa,Ta’mirtalab,G‘isht,102480.82746432631
+4,38,9,9,Chilonzor,Ta’mirtalab,Panel,41340.137225846076
+2,78,11,12,Uchtepa,Yaxshi,G‘isht,59336.43033969354
+4,179,5,5,Uchtepa,Yangi,Panel,145263.17589081096
+2,122,13,16,Olmazor,Yangi,G‘isht,121977.7912870136
+4,98,3,12,Mirzo Ulug‘bek,Yaxshi,Panel,95534.58526692458
+1,81,9,9,Yunusobod,Yangi,G‘isht,105884.32199011829
+2,155,9,16,Olmazor,Yangi,Panel,123714.74578077836
+2,211,4,12,Sergeli,Yangi,G‘isht,187849.81242920787
+3,169,11,12,Olmazor,Yaxshi,G‘isht,138318.72272322729
+3,94,5,5,Yunusobod,Yangi,G‘isht,116198.46932095363
+1,107,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,102723.3521457433
+4,45,5,5,Uchtepa,Yaxshi,G‘isht,46279.60809149163
+5,52,12,12,Yakkasaroy,Yangi,Yangi qurilish,83066.10073725508
+1,77,8,16,Olmazor,Yangi,G‘isht,68648.38444042127
+1,100,1,16,Uchtepa,Ta’mirtalab,Yangi qurilish,76645.69876634986
+5,218,12,12,Yakkasaroy,Yaxshi,G‘isht,288972.73818548466
+4,194,5,5,Yunusobod,Ta’mirtalab,Panel,153690.0826096014
+5,47,11,12,Uchtepa,Ta’mirtalab,Panel,46042.96961597244
+4,89,1,12,Olmazor,Ta’mirtalab,G‘isht,70184.72306294269
+4,35,12,12,Sergeli,Ta’mirtalab,Panel,28696.243563053395
+1,37,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,32607.01872435447
+3,98,12,12,Yunusobod,Ta’mirtalab,Yangi qurilish,106864.35191256455
+2,212,3,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,200329.8894297617
+5,61,9,9,Chilonzor,Yangi,Panel,55326.33148479301
+1,157,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,177653.2322694655
+1,101,3,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,116563.98728769028
+3,130,10,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,149120.87239672194
+5,194,8,9,Yunusobod,Yangi,G‘isht,224804.3924895268
+5,186,9,9,Olmazor,Yangi,Yangi qurilish,186867.45808330821
+3,186,2,9,Yakkasaroy,Yangi,G‘isht,262426.80306926486
+3,105,5,5,Yakkasaroy,Ta’mirtalab,Panel,87193.25519517415
+2,34,11,16,Uchtepa,Yaxshi,Panel,24174.580678099555
+5,217,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,309107.71814295265
+1,218,5,5,Uchtepa,Yangi,Yangi qurilish,212523.54389753498
+1,192,9,9,Yunusobod,Yangi,G‘isht,228511.88291788308
+3,118,9,9,Olmazor,Ta’mirtalab,Panel,66385.21427118607
+2,79,2,5,Uchtepa,Yangi,Panel,65860.46735231041
+3,59,9,9,Olmazor,Yangi,G‘isht,62650.93204455219
+5,97,6,16,Uchtepa,Yangi,Panel,73049.56732940809
+2,90,9,9,Olmazor,Yangi,G‘isht,81779.2590721131
+5,78,9,16,Sergeli,Yaxshi,G‘isht,60524.5932618522
+2,210,9,9,Olmazor,Ta’mirtalab,Panel,128821.58617931604
+2,153,5,5,Uchtepa,Yangi,Yangi qurilish,154820.0026435632
+1,68,5,5,Sergeli,Yaxshi,Panel,46954.47333746873
+4,149,13,16,Sergeli,Yangi,G‘isht,136233.72200208146
+5,162,9,9,Chilonzor,Yaxshi,Yangi qurilish,175871.18033031185
+5,126,6,16,Uchtepa,Yangi,Panel,106889.65469807416
+1,209,6,16,Olmazor,Yaxshi,Yangi qurilish,188275.42129021196
+4,213,5,5,Yunusobod,Yaxshi,Panel,194143.7207748423
+1,109,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,119801.18123226037
+4,117,3,12,Yunusobod,Yangi,Panel,123056.53116300177
+4,67,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,101101.73846282059
+1,177,13,16,Uchtepa,Yangi,Yangi qurilish,173406.32462958797
+1,206,2,5,Yakkasaroy,Ta’mirtalab,G‘isht,214448.36452874343
+1,153,3,16,Mirzo Ulug‘bek,Yangi,G‘isht,191113.85817384048
+4,64,3,16,Olmazor,Yaxshi,G‘isht,68225.00788899226
+4,126,9,12,Mirzo Ulug‘bek,Yaxshi,Panel,118323.10015365013
+1,179,8,16,Uchtepa,Yaxshi,G‘isht,153989.46088942085
+3,33,6,16,Olmazor,Yangi,G‘isht,34219.652766914536
+4,140,3,12,Yunusobod,Yaxshi,G‘isht,169699.7439927016
+2,153,11,12,Sergeli,Ta’mirtalab,G‘isht,103893.19842496996
+4,129,9,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,142771.89065921935
+2,150,4,9,Mirzo Ulug‘bek,Yangi,Panel,158512.86862782127
+2,199,11,16,Uchtepa,Yaxshi,G‘isht,171532.50082263365
+2,49,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,63286.10550367299
+2,136,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,117073.7748506188
+3,180,10,12,Mirzo Ulug‘bek,Yaxshi,Panel,177167.48156513995
+2,185,3,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,208358.96501066088
+2,116,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,99259.02435741089
+4,219,12,12,Olmazor,Yangi,Yangi qurilish,222837.53168544496
+2,88,9,9,Yunusobod,Yaxshi,G‘isht,106914.53507628154
+4,110,15,16,Chilonzor,Yaxshi,Yangi qurilish,110954.27668489103
+1,185,5,5,Yakkasaroy,Yangi,Panel,224512.7332884627
+1,110,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,108660.43956253256
+5,91,14,16,Olmazor,Yaxshi,G‘isht,82943.54272053001
+3,133,1,9,Chilonzor,Yangi,G‘isht,135944.03182931617
+4,146,4,12,Mirzo Ulug‘bek,Yaxshi,Panel,135769.83381987765
+4,214,4,12,Chilonzor,Ta’mirtalab,G‘isht,173843.05496931804
+1,145,9,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,169350.534494125
+5,61,4,12,Uchtepa,Ta’mirtalab,G‘isht,34210.453053824975
+3,35,5,5,Sergeli,Ta’mirtalab,Panel,26336.199098129146
+5,213,8,12,Yakkasaroy,Yaxshi,Panel,229951.7800302874
+3,107,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,109806.62827820663
+3,64,9,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,72875.86156154216
+4,68,1,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,85469.61986466027
+1,45,11,16,Sergeli,Ta’mirtalab,G‘isht,30820.808189610983
+4,63,7,12,Yunusobod,Yangi,G‘isht,72910.05735460753
+5,177,2,5,Uchtepa,Ta’mirtalab,G‘isht,118718.25993061553
+4,152,5,5,Sergeli,Yaxshi,Yangi qurilish,135060.89368309468
+1,141,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,147589.6209889913
+4,27,8,16,Chilonzor,Ta’mirtalab,G‘isht,31387.762286500678
+1,156,12,12,Sergeli,Yaxshi,Panel,104521.2366268274
+1,213,4,9,Yakkasaroy,Ta’mirtalab,Panel,179139.5220892691
+2,205,9,9,Sergeli,Yaxshi,Yangi qurilish,175707.31163787132
+2,102,5,5,Sergeli,Yangi,Panel,80564.1846719924
+1,142,5,5,Sergeli,Yaxshi,G‘isht,110127.21205217273
+1,83,14,16,Olmazor,Yangi,Yangi qurilish,88606.41526157198
+4,198,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,212600.05627183212
+3,204,4,9,Olmazor,Yangi,Yangi qurilish,227816.50779369526
+1,68,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,83020.98730884472
+3,119,6,9,Uchtepa,Ta’mirtalab,Panel,61047.42276163831
+4,71,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,98490.06484750862
+4,144,5,5,Sergeli,Yaxshi,Panel,101207.63159908823
+2,82,10,12,Uchtepa,Yaxshi,Yangi qurilish,78877.46099576015
+1,160,12,12,Mirzo Ulug‘bek,Yaxshi,Panel,144759.69054043887
+5,216,9,16,Chilonzor,Ta’mirtalab,Panel,146318.5009327108
+4,194,1,9,Yunusobod,Yangi,Panel,194049.9788065894
+5,60,9,9,Yunusobod,Yaxshi,Yangi qurilish,72792.2727973052
+2,50,9,16,Chilonzor,Yangi,Yangi qurilish,56804.7239428615
+1,183,1,9,Yakkasaroy,Yaxshi,G‘isht,228123.96221643346
+2,40,2,12,Yunusobod,Ta’mirtalab,Panel,24896.22721002158
+2,103,12,12,Chilonzor,Yangi,Panel,102046.0873061058
+4,218,15,16,Chilonzor,Yaxshi,Yangi qurilish,232819.14010841696
+4,112,9,9,Yunusobod,Yangi,G‘isht,128689.74247735608
+1,26,8,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,36395.88010458828
+3,215,5,5,Uchtepa,Ta’mirtalab,G‘isht,135938.81828167345
+2,163,7,16,Sergeli,Ta’mirtalab,G‘isht,116701.22621917311
+4,89,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,82835.99792551807
+2,144,5,12,Sergeli,Yaxshi,Yangi qurilish,126506.50758972444
+3,144,3,5,Olmazor,Yaxshi,Yangi qurilish,129864.60641219464
+4,132,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,130763.86137062871
+2,212,4,5,Chilonzor,Yaxshi,G‘isht,198721.17646520727
+1,178,3,12,Yakkasaroy,Ta’mirtalab,Panel,157128.7829664901
+4,75,5,9,Chilonzor,Yangi,Panel,82381.05270814113
+5,218,12,12,Yunusobod,Yangi,Panel,234114.64376700894
+3,212,9,9,Olmazor,Yaxshi,G‘isht,186776.82927427164
+5,34,5,5,Yakkasaroy,Yangi,G‘isht,56189.71875937352
+1,82,10,12,Sergeli,Yangi,Yangi qurilish,73002.29179437883
+5,144,10,12,Yakkasaroy,Yangi,G‘isht,204013.99138739443
+5,196,8,12,Yakkasaroy,Yangi,Panel,243000.60821049078
+2,164,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,141621.39737051338
+1,136,12,12,Yunusobod,Yaxshi,G‘isht,146704.2891785887
+4,84,3,12,Yunusobod,Ta’mirtalab,Panel,73411.27888916725
+5,43,5,5,Olmazor,Yangi,Panel,45308.177047729114
+1,199,3,5,Uchtepa,Yangi,Panel,158236.61157396916
+4,128,2,9,Chilonzor,Yaxshi,Yangi qurilish,125245.1627752834
+5,114,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,144094.19267836213
+1,216,7,12,Yakkasaroy,Ta’mirtalab,Panel,181007.51535479186
+3,57,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,61908.76011000215
+1,74,5,5,Yunusobod,Yaxshi,Panel,72320.33303460949
+1,191,1,5,Chilonzor,Ta’mirtalab,Panel,129635.89891890137
+3,80,8,9,Yunusobod,Yangi,Panel,77075.98387420125
+2,208,5,5,Yunusobod,Yaxshi,Yangi qurilish,235778.48345112594
+1,192,12,12,Chilonzor,Yangi,Panel,176096.8455456441
+5,44,5,5,Mirzo Ulug‘bek,Yangi,Panel,56813.5165895017
+2,114,10,16,Sergeli,Yaxshi,G‘isht,85338.77501001663
+5,171,9,12,Uchtepa,Ta’mirtalab,G‘isht,122683.56715327235
+1,120,4,5,Sergeli,Yangi,G‘isht,97208.48238198861
+3,66,9,9,Yunusobod,Ta’mirtalab,Panel,57412.654172474635
+4,33,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,36187.078158514305
+3,26,1,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,30448.50347646833
+3,59,12,12,Yunusobod,Yangi,Yangi qurilish,80151.89100007921
+4,75,4,16,Uchtepa,Ta’mirtalab,G‘isht,62944.14763142324
+1,83,1,9,Sergeli,Yangi,Panel,65654.5171865522
+5,191,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,264989.33794483665
+4,124,5,5,Yakkasaroy,Ta’mirtalab,Panel,117236.63258603713
+4,52,7,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,66354.25005493636
+3,41,10,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,64072.694988364434
+2,50,9,9,Sergeli,Yangi,Panel,40314.61441073098
+3,86,10,16,Uchtepa,Yaxshi,G‘isht,68161.01568630316
+4,169,9,9,Yakkasaroy,Yaxshi,G‘isht,213158.30524604986
+5,34,5,5,Yunusobod,Yangi,Panel,46294.769990629
+5,104,1,9,Uchtepa,Yangi,G‘isht,95304.84327990914
+1,112,4,5,Mirzo Ulug‘bek,Yangi,G‘isht,138102.82094701438
+1,53,8,12,Chilonzor,Yangi,Panel,58525.442930206176
+5,36,5,5,Yakkasaroy,Yaxshi,G‘isht,53459.55055465375
+2,69,6,12,Olmazor,Yangi,G‘isht,60129.975356566705
+3,54,3,9,Yunusobod,Ta’mirtalab,Yangi qurilish,69730.77704237195
+1,179,2,9,Yunusobod,Ta’mirtalab,Yangi qurilish,182259.30493664838
+1,203,3,12,Mirzo Ulug‘bek,Yangi,G‘isht,252318.58362946415
+3,146,12,12,Olmazor,Ta’mirtalab,Yangi qurilish,121626.86917370404
+4,172,7,16,Uchtepa,Yaxshi,G‘isht,142423.63207262702
+4,173,9,9,Olmazor,Yangi,Panel,148559.50610482544
+5,196,6,16,Yunusobod,Yangi,G‘isht,235934.47926632516
+1,44,5,16,Olmazor,Yaxshi,Panel,23993.6023052928
+2,219,8,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,234005.62597046437
+3,114,16,16,Uchtepa,Yangi,Yangi qurilish,107683.98256694854
+3,130,10,16,Uchtepa,Yangi,Panel,106679.72785187642
+1,180,1,9,Olmazor,Yaxshi,Panel,131419.19845365811
+3,121,5,12,Uchtepa,Ta’mirtalab,Yangi qurilish,95142.83129723185
+5,76,16,16,Chilonzor,Yangi,G‘isht,86685.13226975301
+1,28,3,9,Sergeli,Ta’mirtalab,Yangi qurilish,20735.0680190173
+5,57,14,16,Chilonzor,Yaxshi,G‘isht,61815.801267037124
+3,41,12,12,Sergeli,Yangi,Yangi qurilish,47119.5291287151
+3,99,4,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,101299.40265070347
+4,176,9,16,Uchtepa,Yangi,Panel,141272.7725521382
+4,90,5,5,Yakkasaroy,Yaxshi,Panel,93802.78537089407
+4,141,12,12,Olmazor,Yaxshi,Panel,119403.38605303295
+1,61,13,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,64633.39547046537
+2,140,1,5,Chilonzor,Ta’mirtalab,Yangi qurilish,122185.743948477
+5,211,6,9,Olmazor,Ta’mirtalab,Yangi qurilish,160729.11908679252
+1,86,12,12,Yunusobod,Yaxshi,Panel,72608.70774647601
+4,119,5,5,Olmazor,Yangi,G‘isht,122215.64391230901
+3,212,4,16,Yakkasaroy,Yangi,Panel,257759.1344969505
+1,143,11,12,Uchtepa,Yaxshi,G‘isht,120401.66979972382
+1,102,4,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,114351.12413094251
+5,48,3,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,81666.0444858481
+1,207,5,5,Olmazor,Yangi,Yangi qurilish,218118.90133016134
+1,143,2,5,Olmazor,Yaxshi,Yangi qurilish,130970.8174970298
+1,36,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,34838.15521974889
+4,133,4,16,Olmazor,Ta’mirtalab,Panel,88407.2653369763
+5,213,2,9,Yakkasaroy,Ta’mirtalab,G‘isht,217047.29642230592
+1,206,5,5,Uchtepa,Yaxshi,Panel,154236.87479402148
+4,63,3,12,Sergeli,Ta’mirtalab,G‘isht,49714.96048753928
+4,105,6,12,Olmazor,Yaxshi,Yangi qurilish,96876.21013103741
+2,217,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,232152.60423168037
+1,177,9,12,Yunusobod,Yangi,Yangi qurilish,236576.0633189963
+3,134,5,5,Olmazor,Yaxshi,Yangi qurilish,127688.58478197553
+1,84,4,5,Chilonzor,Yangi,Panel,80206.66586905862
+1,173,4,9,Sergeli,Yaxshi,Panel,118136.91960461583
+3,137,4,12,Uchtepa,Ta’mirtalab,Yangi qurilish,96813.28102035564
+5,127,1,12,Uchtepa,Yaxshi,Yangi qurilish,122534.26563453274
+5,205,11,12,Olmazor,Yangi,G‘isht,196789.76159552205
+4,98,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,106268.82767779457
+2,146,2,9,Olmazor,Ta’mirtalab,G‘isht,117821.11058708624
+2,33,6,12,Chilonzor,Yaxshi,Yangi qurilish,42519.324395470605
+4,163,11,12,Olmazor,Yangi,Panel,141906.28391342654
+1,131,5,5,Yunusobod,Yangi,G‘isht,173701.56832834415
+3,195,7,16,Olmazor,Yangi,Panel,162380.4101691708
+4,89,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,93810.39798692052
+5,205,11,16,Olmazor,Yangi,G‘isht,193658.89222895695
+1,137,12,12,Sergeli,Yaxshi,G‘isht,106158.21292152225
+2,65,5,5,Uchtepa,Ta’mirtalab,Yangi qurilish,36584.50051743662
+2,56,8,9,Olmazor,Ta’mirtalab,G‘isht,46252.499702242734
+3,63,9,9,Uchtepa,Yangi,G‘isht,52942.33351748241
+1,83,14,16,Yunusobod,Ta’mirtalab,Panel,68805.5458827124
+5,132,1,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,136301.94288975623
+5,194,9,9,Yakkasaroy,Yaxshi,G‘isht,250735.38164596836
+2,219,15,16,Chilonzor,Yangi,G‘isht,232582.62845406146
+3,157,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,145645.00128773926
+3,120,5,16,Chilonzor,Yaxshi,Yangi qurilish,135526.37533958678
+1,144,9,16,Olmazor,Yaxshi,Yangi qurilish,132219.00586324494
+5,89,1,9,Yakkasaroy,Yaxshi,G‘isht,112861.97350331358
+4,72,2,5,Olmazor,Yangi,Panel,69376.60718465826
+2,129,9,16,Olmazor,Yaxshi,Yangi qurilish,113935.93768580079
+3,186,4,16,Chilonzor,Yangi,Panel,161726.44160773195
+2,37,4,9,Olmazor,Yangi,G‘isht,40635.510145170236
+2,46,5,5,Yunusobod,Yaxshi,Yangi qurilish,63978.884491720964
+2,59,8,9,Mirzo Ulug‘bek,Yangi,Panel,62039.41040933981
+1,65,3,5,Uchtepa,Ta’mirtalab,Yangi qurilish,51020.03997352594
+5,54,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,57604.234223704945
+4,50,11,12,Uchtepa,Yaxshi,Panel,45117.95676645782
+5,30,9,9,Yakkasaroy,Yaxshi,G‘isht,52102.6929616794
+1,92,12,12,Chilonzor,Yangi,G‘isht,96352.73610586686
+4,165,10,12,Olmazor,Yangi,Yangi qurilish,167317.63947480358
+3,55,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,41318.813583024996
+4,88,9,9,Sergeli,Yaxshi,Panel,71258.57481099162
+5,214,10,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,240256.69780389903
+2,57,8,16,Chilonzor,Yangi,Yangi qurilish,70941.93756781539
+1,217,7,16,Yakkasaroy,Yangi,Panel,266848.98594487633
+1,124,1,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,133258.93778942147
+3,166,5,5,Chilonzor,Ta’mirtalab,Panel,112758.01947383028
+1,88,9,9,Yakkasaroy,Yaxshi,G‘isht,117949.78240879402
+1,88,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,70309.96038232405
+1,101,4,12,Yakkasaroy,Yangi,Panel,116738.39456727836
+2,49,15,16,Yunusobod,Ta’mirtalab,Panel,37746.94306214104
+1,86,3,12,Olmazor,Yaxshi,G‘isht,81188.58230349643
+3,199,4,12,Uchtepa,Yangi,Panel,168422.6321149234
+4,25,2,5,Uchtepa,Yaxshi,G‘isht,25439.16036713523
+2,136,5,12,Uchtepa,Ta’mirtalab,G‘isht,87949.64941770879
+1,159,6,16,Chilonzor,Ta’mirtalab,G‘isht,130599.1025034773
+3,52,13,16,Yakkasaroy,Yangi,Panel,56024.618719206905
+1,46,6,12,Yunusobod,Ta’mirtalab,Yangi qurilish,46617.60455196258
+4,132,5,5,Chilonzor,Yangi,Panel,124467.04164654517
+2,67,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,73940.98098290848
+3,215,9,12,Yakkasaroy,Yaxshi,Yangi qurilish,307795.1205076494
+2,62,10,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,57502.80637334271
+2,50,14,16,Chilonzor,Yaxshi,G‘isht,50946.15723058734
+1,89,9,9,Mirzo Ulug‘bek,Yangi,Panel,90822.41577543
+3,89,12,12,Yunusobod,Yaxshi,G‘isht,96323.7219981062
+1,56,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,52644.160534626826
+4,154,2,12,Yakkasaroy,Ta’mirtalab,G‘isht,161610.04820640243
+2,92,2,5,Chilonzor,Yangi,G‘isht,100821.87546743218
+3,127,8,16,Uchtepa,Yaxshi,Panel,98161.76907431846
+3,72,3,16,Olmazor,Yangi,Panel,71719.87920467353
+4,43,5,5,Uchtepa,Yaxshi,G‘isht,42416.17094126145
+4,36,10,16,Chilonzor,Yaxshi,Panel,35682.4751457609
+3,35,5,16,Yakkasaroy,Ta’mirtalab,G‘isht,33163.263963367994
+5,194,2,9,Olmazor,Yangi,Yangi qurilish,215331.5059517197
+2,76,9,9,Sergeli,Ta’mirtalab,Yangi qurilish,59829.720940882966
+4,84,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,89028.3073091635
+2,137,14,16,Olmazor,Yaxshi,Yangi qurilish,128096.0949442785
+4,43,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,55164.79757810916
+3,142,11,16,Uchtepa,Yaxshi,G‘isht,123578.13818422476
+5,126,12,12,Chilonzor,Yangi,Panel,126675.71844584886
+2,179,5,16,Sergeli,Ta’mirtalab,Panel,112282.50832274293
+3,49,4,9,Chilonzor,Yaxshi,G‘isht,51996.600305332
+1,28,16,16,Uchtepa,Yangi,Panel,34493.66792522513
+4,175,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,176202.70131663664
+1,97,5,9,Chilonzor,Ta’mirtalab,Yangi qurilish,82747.01352239841
+3,37,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,21243.406265118378
+1,133,7,16,Uchtepa,Yangi,G‘isht,121708.2747179304
+2,115,9,9,Uchtepa,Ta’mirtalab,G‘isht,88876.5807317871
+3,210,9,9,Yakkasaroy,Ta’mirtalab,Panel,183886.9896541406
+2,209,6,12,Chilonzor,Yangi,G‘isht,222898.2272085066
+2,130,12,12,Yunusobod,Yaxshi,G‘isht,140983.42291059153
+1,55,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,53913.3353469028
+4,170,6,9,Chilonzor,Yangi,G‘isht,181907.8249394086
+4,64,5,5,Yunusobod,Yaxshi,G‘isht,67750.60563504063
+3,188,4,16,Yakkasaroy,Yaxshi,Yangi qurilish,265483.01398295426
+1,142,4,9,Olmazor,Yangi,Yangi qurilish,141247.2723762556
+1,94,14,16,Sergeli,Yangi,G‘isht,72256.1272110763
+4,216,9,9,Yunusobod,Yaxshi,Yangi qurilish,267107.6175087811
+5,125,1,12,Sergeli,Yangi,Yangi qurilish,133953.6993038941
+5,100,11,12,Yunusobod,Yangi,Yangi qurilish,148928.42060521175
+3,61,5,16,Yakkasaroy,Yangi,Yangi qurilish,103677.00289460098
+3,151,5,5,Uchtepa,Yangi,Panel,125361.49199100096
+1,77,7,12,Chilonzor,Yaxshi,Panel,65752.23161723232
+1,54,5,5,Uchtepa,Yangi,G‘isht,48871.3761698452
+4,48,15,16,Yunusobod,Yaxshi,Yangi qurilish,64694.29278238313
+3,150,7,12,Sergeli,Ta’mirtalab,Yangi qurilish,106708.58885156833
+3,204,5,16,Yunusobod,Yaxshi,Panel,181700.8103788851
+2,74,9,9,Yunusobod,Ta’mirtalab,G‘isht,64745.67419001301
+2,67,5,5,Yakkasaroy,Yangi,Panel,91762.53989378407
+5,144,1,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,128060.76453498586
+5,52,5,5,Yakkasaroy,Yangi,Yangi qurilish,79294.08176979935
+4,42,9,9,Yunusobod,Yangi,Panel,52306.51755763335
+2,149,9,9,Uchtepa,Ta’mirtalab,Panel,84422.91842116167
+4,127,3,5,Sergeli,Yaxshi,Yangi qurilish,118401.11779353651
+2,30,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,31797.318307216396
+3,71,11,12,Olmazor,Ta’mirtalab,Yangi qurilish,60426.3076476762
+1,63,11,16,Olmazor,Yaxshi,Panel,42211.75373859009
+4,157,9,9,Chilonzor,Yangi,Yangi qurilish,194816.84975543592
+1,154,9,9,Sergeli,Yaxshi,Yangi qurilish,138794.5974369228
+4,170,5,5,Uchtepa,Yaxshi,G‘isht,142726.88105223226
+4,44,7,12,Chilonzor,Yaxshi,Yangi qurilish,51020.211709660194
+1,190,9,16,Yakkasaroy,Yangi,G‘isht,269824.55150660046
+3,65,6,12,Yunusobod,Ta’mirtalab,Panel,50586.015948321015
+2,218,6,9,Olmazor,Yaxshi,Yangi qurilish,190575.51948431958
+3,195,12,12,Uchtepa,Ta’mirtalab,Panel,119467.17535070087
+1,114,6,16,Chilonzor,Yaxshi,Panel,97560.32962916265
+4,178,12,16,Olmazor,Yaxshi,Yangi qurilish,152858.42122297126
+3,155,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,214846.07492727213
+2,175,9,9,Uchtepa,Ta’mirtalab,G‘isht,129683.51800278312
+5,28,3,16,Chilonzor,Yangi,Yangi qurilish,32357.470704371994
+4,41,6,12,Yunusobod,Yangi,G‘isht,53884.25460921038
+4,201,13,16,Olmazor,Ta’mirtalab,Yangi qurilish,154650.8564581286
+1,177,7,16,Olmazor,Yaxshi,Panel,138219.32757341076
+3,145,5,5,Chilonzor,Yaxshi,Yangi qurilish,160610.53078702025
+4,85,12,12,Yunusobod,Yangi,G‘isht,100550.17504766921
+5,107,12,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,152638.96240183042
+4,101,4,9,Chilonzor,Yaxshi,G‘isht,115616.99385980392
+1,109,5,12,Olmazor,Yangi,Yangi qurilish,108419.2746555826
+4,147,5,5,Sergeli,Yaxshi,Yangi qurilish,132376.90040621432
+1,172,9,9,Olmazor,Ta’mirtalab,Panel,105180.70547266952
+2,99,9,9,Yakkasaroy,Yaxshi,Panel,105063.64542682482
+5,187,1,9,Sergeli,Yaxshi,Panel,144849.22005245287
+5,42,4,12,Sergeli,Yangi,G‘isht,41372.872048157114
+5,182,15,16,Sergeli,Yaxshi,Panel,120993.67166069275
+2,156,10,16,Yakkasaroy,Ta’mirtalab,G‘isht,159423.65674704412
+4,124,11,12,Sergeli,Yaxshi,Panel,93721.43056021011
+4,98,4,9,Sergeli,Ta’mirtalab,Yangi qurilish,69937.54018259734
+2,97,10,16,Sergeli,Ta’mirtalab,Panel,58510.62402763617
+5,95,6,16,Uchtepa,Ta’mirtalab,Panel,64790.72786092083
+5,209,12,16,Mirzo Ulug‘bek,Yaxshi,Panel,194701.62872648227
+1,30,2,16,Uchtepa,Yangi,G‘isht,24825.135585637545
+4,148,5,16,Chilonzor,Yangi,G‘isht,163606.15058699745
+3,217,11,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,252576.5690400228
+4,131,10,12,Yakkasaroy,Yaxshi,Yangi qurilish,181771.40387151035
+3,149,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,112974.37501661216
+2,141,12,12,Chilonzor,Ta’mirtalab,Panel,94026.17937665255
+1,123,1,9,Yunusobod,Yaxshi,Yangi qurilish,148105.37611020383
+3,147,2,16,Yakkasaroy,Yangi,Yangi qurilish,233186.02826457645
+5,201,6,12,Olmazor,Ta’mirtalab,Panel,122333.54940122813
+5,164,12,12,Yakkasaroy,Yangi,Panel,207331.16503277505
+2,190,8,12,Sergeli,Yaxshi,G‘isht,149544.11058334744
+5,132,5,5,Yunusobod,Yangi,Panel,143928.02070331713
+2,175,1,16,Uchtepa,Yangi,G‘isht,163500.41454473982
+3,195,12,12,Olmazor,Yaxshi,G‘isht,181766.6774356953
+2,66,1,16,Chilonzor,Yaxshi,Panel,53828.79542632328
+3,192,5,5,Sergeli,Yaxshi,G‘isht,154378.55483473733
+3,158,5,5,Chilonzor,Yaxshi,G‘isht,148358.74459745118
+4,111,5,16,Yakkasaroy,Yaxshi,Panel,118167.64596437024
+3,175,5,12,Sergeli,Yangi,G‘isht,155471.40679164926
+3,57,10,12,Uchtepa,Yangi,Yangi qurilish,64986.39451893805
+4,161,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,146295.52745377045
+3,137,2,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,128743.32799046763
+3,198,4,12,Sergeli,Yaxshi,G‘isht,158086.7282765556
+1,146,5,5,Yunusobod,Yangi,Yangi qurilish,186905.20659144977
+5,127,12,12,Sergeli,Ta’mirtalab,G‘isht,83332.15768199685
+1,127,3,12,Yunusobod,Ta’mirtalab,Panel,91887.40859374046
+5,133,9,9,Yunusobod,Yangi,Panel,133547.85961564022
+4,198,9,9,Yakkasaroy,Yangi,G‘isht,291915.1990271918
+5,178,14,16,Sergeli,Yangi,Yangi qurilish,190930.9566610933
+1,43,4,12,Yunusobod,Ta’mirtalab,Panel,20746.094102250478
+2,128,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,97218.77364602896
+1,81,3,12,Uchtepa,Yaxshi,Panel,59040.997709814175
+3,57,4,5,Chilonzor,Yangi,Yangi qurilish,71381.03713233586
+5,193,2,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,233809.31191211543
+4,192,8,12,Yakkasaroy,Yangi,G‘isht,281338.82073191204
+4,208,9,9,Yakkasaroy,Yangi,Yangi qurilish,327473.86246026057
+5,101,4,5,Yunusobod,Yangi,Panel,116335.21540076492
+1,108,3,12,Yakkasaroy,Yangi,G‘isht,147845.69213381674
+4,176,5,16,Uchtepa,Yangi,G‘isht,155345.95176972347
+2,62,4,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,66456.12794228311
+4,35,14,16,Yunusobod,Yaxshi,G‘isht,36601.115782181354
+4,106,3,16,Olmazor,Yaxshi,Panel,88268.59743792017
+4,147,5,12,Yakkasaroy,Yaxshi,Yangi qurilish,193346.46145655055
+3,113,5,16,Sergeli,Ta’mirtalab,Panel,63833.20268313574
+4,66,4,9,Sergeli,Ta’mirtalab,Panel,38430.09199025507
+3,126,16,16,Olmazor,Yaxshi,Panel,91982.25182809094
+4,208,4,5,Olmazor,Ta’mirtalab,Panel,129042.05596776083
+3,78,8,9,Sergeli,Yaxshi,Yangi qurilish,74171.13228400906
+2,103,10,12,Yakkasaroy,Yangi,Yangi qurilish,165028.4544150455
+2,85,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,103291.86136788261
+2,82,8,16,Yunusobod,Ta’mirtalab,G‘isht,72698.88959563355
+4,152,3,16,Yakkasaroy,Yaxshi,Panel,182498.57835109197
+5,98,5,5,Sergeli,Yaxshi,Panel,82489.68717072043
+1,146,1,16,Olmazor,Ta’mirtalab,Panel,84646.87059820115
+1,28,5,5,Olmazor,Yaxshi,G‘isht,23851.02100107714
+3,154,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,170018.08934744835
+4,45,6,16,Olmazor,Ta’mirtalab,G‘isht,38989.363490093754
+1,98,2,12,Yakkasaroy,Yangi,Yangi qurilish,145388.96410407143
+2,195,16,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,230415.2565039943
+1,90,1,9,Yunusobod,Ta’mirtalab,G‘isht,65134.58940480655
+1,161,3,12,Yunusobod,Yangi,G‘isht,188812.71716297438
+1,93,2,5,Sergeli,Yangi,Yangi qurilish,98019.36669583102
+4,200,12,12,Yunusobod,Yaxshi,Panel,185551.34336902847
+5,210,6,16,Chilonzor,Yangi,Yangi qurilish,248278.34738038218
+3,202,7,12,Yunusobod,Yaxshi,G‘isht,219044.33443506085
+1,102,13,16,Uchtepa,Yangi,G‘isht,86748.73668683169
+5,86,1,9,Yunusobod,Yaxshi,G‘isht,98235.26038218755
+2,143,2,16,Yunusobod,Yaxshi,G‘isht,159387.59172074238
+1,184,3,12,Mirzo Ulug‘bek,Yangi,Panel,195827.1245829779
+1,126,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,158119.3707532011
+2,168,9,9,Uchtepa,Yangi,G‘isht,162356.3773907463
+4,195,9,9,Yunusobod,Yangi,Panel,207456.51345064578
+2,171,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,202289.1643428296
+3,96,15,16,Mirzo Ulug‘bek,Yangi,G‘isht,119336.27213646832
+2,73,5,5,Yunusobod,Ta’mirtalab,Panel,69590.29954428313
+5,109,3,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,155128.59933663523
+4,137,3,16,Yunusobod,Yaxshi,G‘isht,151457.7678335206
+4,189,9,9,Olmazor,Yangi,Yangi qurilish,192843.26028756928
+3,83,11,12,Olmazor,Yaxshi,Yangi qurilish,79358.7274885004
+3,56,12,12,Yunusobod,Yangi,Panel,65773.77230999312
+5,86,9,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,104103.11711822702
+4,140,5,5,Yunusobod,Yangi,G‘isht,167757.96147347084
+5,70,9,9,Uchtepa,Yaxshi,G‘isht,61859.48994084178
+1,102,12,12,Chilonzor,Ta’mirtalab,Panel,76430.69456710463
+5,75,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,101281.82528231754
+5,217,2,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,177042.66347460455
+4,124,12,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,174487.07790316633
+5,165,5,5,Uchtepa,Yangi,G‘isht,148250.90526497105
+3,126,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,135368.60906387022
+2,27,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,46004.760601995804
+4,76,6,12,Olmazor,Yaxshi,Panel,58374.20998206841
+4,188,4,12,Olmazor,Yangi,G‘isht,187123.3464053454
+1,124,9,9,Yunusobod,Yaxshi,Panel,116978.77367038798
+2,162,3,12,Yakkasaroy,Yaxshi,Yangi qurilish,230076.87347661855
+2,173,8,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,172506.23016262098
+3,134,9,9,Yakkasaroy,Yaxshi,G‘isht,177695.8061479137
+1,137,3,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,96826.49151276583
+4,71,3,5,Olmazor,Ta’mirtalab,Panel,47636.06618112696
+1,73,12,12,Uchtepa,Ta’mirtalab,Yangi qurilish,58796.43159700387
+5,54,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,54873.831920598685
+4,83,5,5,Olmazor,Yaxshi,Panel,72171.90376402624
+2,147,5,5,Uchtepa,Yaxshi,Panel,103188.35763622506
+2,206,9,9,Mirzo Ulug‘bek,Yangi,Panel,214772.51672546714
+4,110,12,12,Yakkasaroy,Yangi,G‘isht,149284.41250544466
+1,142,12,12,Chilonzor,Yaxshi,Yangi qurilish,145470.96774757616
+4,193,2,12,Mirzo Ulug‘bek,Yaxshi,Panel,189486.58715432975
+3,157,5,5,Yunusobod,Yangi,Yangi qurilish,212269.20333936924
+2,76,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,48731.313719235855
+5,79,1,16,Chilonzor,Ta’mirtalab,Panel,67174.14832112311
+4,149,9,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,198679.00866265688
+1,81,1,16,Yakkasaroy,Yangi,Panel,97873.65708158472
+4,73,12,12,Uchtepa,Ta’mirtalab,Panel,43516.303519225985
+3,140,11,16,Olmazor,Yangi,Panel,118767.48424491053
+4,149,4,12,Uchtepa,Yangi,G‘isht,140657.845664022
+3,74,9,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,107745.33960990397
+5,34,2,12,Yunusobod,Ta’mirtalab,Panel,44652.0059944085
+5,174,9,9,Yakkasaroy,Yangi,G‘isht,253588.60107454387
+1,101,4,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,132652.8383488774
+3,148,5,5,Chilonzor,Yaxshi,Panel,126377.94867911111
+2,58,2,9,Olmazor,Yaxshi,G‘isht,63784.85510379295
+3,86,3,5,Chilonzor,Ta’mirtalab,Panel,65411.401714888234
+1,143,9,9,Yunusobod,Yangi,Yangi qurilish,192383.56045888993
+3,49,7,16,Uchtepa,Yangi,G‘isht,38224.11307566158
+1,86,2,9,Olmazor,Yaxshi,Yangi qurilish,82195.16089322294
+4,165,12,12,Sergeli,Yaxshi,Yangi qurilish,146190.88462548325
+3,175,4,9,Chilonzor,Yaxshi,Panel,140647.9383965293
+5,93,10,16,Yunusobod,Yangi,Yangi qurilish,127498.28937281697
+5,47,5,5,Yunusobod,Yaxshi,Panel,50633.02087843147
+4,30,11,16,Sergeli,Ta’mirtalab,Panel,18502.172637052183
+3,133,4,12,Yakkasaroy,Ta’mirtalab,G‘isht,141995.48444135673
+4,160,4,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,127321.29386430723
+4,140,4,5,Olmazor,Yangi,Panel,122121.21268435477
+1,104,11,16,Olmazor,Ta’mirtalab,G‘isht,73763.76846533373
+2,29,11,16,Olmazor,Ta’mirtalab,Yangi qurilish,27061.30533252043
+5,69,9,9,Chilonzor,Yaxshi,Panel,69290.2717964633
+2,32,7,12,Sergeli,Yangi,G‘isht,34755.94908895489
+1,115,1,12,Yunusobod,Yaxshi,Yangi qurilish,134107.20144804067
+5,85,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,74330.45282489338
+5,38,11,12,Uchtepa,Yaxshi,Yangi qurilish,44269.731959667566
+4,143,11,12,Mirzo Ulug‘bek,Yangi,G‘isht,174462.71453532923
+4,97,2,5,Olmazor,Yangi,Panel,82731.3821394481
+2,212,5,9,Yunusobod,Yaxshi,Yangi qurilish,249943.20540418857
+2,106,5,12,Uchtepa,Ta’mirtalab,G‘isht,81483.17865464289
+5,42,10,16,Yunusobod,Yaxshi,G‘isht,63707.39820942645
+5,162,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,154736.3791353358
+3,162,14,16,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,140589.725303644
+2,206,9,16,Yunusobod,Ta’mirtalab,G‘isht,183015.25959971437
+1,160,6,16,Sergeli,Yaxshi,G‘isht,128739.78040124632
+1,95,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,83541.56179349334
+3,155,12,12,Yunusobod,Yangi,Yangi qurilish,204631.00048745447
+3,180,6,9,Sergeli,Yangi,Panel,144101.13614735394
+4,125,7,16,Chilonzor,Ta’mirtalab,G‘isht,94059.32630583698
+5,179,12,12,Yakkasaroy,Ta’mirtalab,Panel,158236.57495114906
+2,213,9,12,Sergeli,Yangi,G‘isht,186177.98442014537
+1,172,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,235502.30838147775
+5,122,12,16,Chilonzor,Yangi,Panel,121766.89478754054
+4,121,5,9,Yunusobod,Yangi,G‘isht,146600.76362176085
+3,188,1,5,Uchtepa,Yaxshi,Panel,134297.55936915928
+1,195,13,16,Olmazor,Yaxshi,G‘isht,177955.03089655974
+3,76,8,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,56447.23916258814
+4,26,6,9,Uchtepa,Ta’mirtalab,Yangi qurilish,20511.812917541625
+5,182,2,12,Chilonzor,Ta’mirtalab,G‘isht,151764.1126828909
+3,71,12,12,Chilonzor,Yangi,G‘isht,85442.46074236295
+3,219,9,9,Uchtepa,Ta’mirtalab,G‘isht,151443.84067869894
+2,32,5,12,Sergeli,Yaxshi,Panel,36300.68919697468
+3,202,10,16,Sergeli,Yangi,Panel,158868.23157666795
+1,157,8,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,175885.67605718624
+1,84,6,12,Olmazor,Yangi,Panel,69063.68796840783
+4,31,5,9,Sergeli,Yaxshi,Yangi qurilish,28954.806443366186
+2,190,2,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,225207.07636756144
+5,48,16,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,60708.82441739767
+2,43,5,5,Mirzo Ulug‘bek,Yangi,Panel,37614.737953006035
+5,179,9,9,Sergeli,Yangi,G‘isht,173734.05941331905
+1,157,6,12,Sergeli,Yaxshi,G‘isht,130913.69049719186
+1,49,12,12,Olmazor,Yangi,G‘isht,44942.76816084464
+3,91,5,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,73632.97368662279
+5,154,12,12,Yunusobod,Yangi,G‘isht,198196.4627673874
+1,153,2,5,Yakkasaroy,Yangi,G‘isht,202799.49254746284
+3,95,5,5,Sergeli,Yangi,G‘isht,90961.64703275803
+2,105,10,16,Yunusobod,Yaxshi,Panel,104890.66262831271
+4,40,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,39088.465300371776
+3,26,5,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,28609.369785421637
+4,213,7,9,Chilonzor,Ta’mirtalab,G‘isht,170348.75698762585
+2,70,9,9,Chilonzor,Yaxshi,G‘isht,63502.49474687254
+2,205,8,9,Uchtepa,Yangi,Yangi qurilish,199731.90488680737
+4,33,11,12,Olmazor,Ta’mirtalab,Yangi qurilish,35227.109737964216
+2,218,7,12,Chilonzor,Ta’mirtalab,Panel,142456.876284002
+4,108,1,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,113686.02390042756
+1,182,5,9,Yunusobod,Ta’mirtalab,G‘isht,159467.69749618974
+2,188,10,16,Uchtepa,Yangi,G‘isht,168797.2907637047
+1,93,1,12,Yakkasaroy,Yaxshi,Yangi qurilish,120976.29718594186
+1,168,4,16,Yunusobod,Ta’mirtalab,G‘isht,147048.30231494128
+2,90,12,12,Sergeli,Yaxshi,Yangi qurilish,85405.29881056547
+3,178,1,9,Yakkasaroy,Ta’mirtalab,G‘isht,187007.9954172442
+1,212,4,16,Yunusobod,Ta’mirtalab,G‘isht,177649.0304355726
+1,182,10,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,143917.4151556231
+5,166,5,5,Chilonzor,Yangi,Panel,163568.75648349698
+3,97,4,9,Sergeli,Yaxshi,Panel,84185.12206142998
+4,46,1,12,Uchtepa,Yaxshi,Panel,47042.986196726946
+4,123,9,9,Olmazor,Yaxshi,G‘isht,101558.2454637085
+1,50,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,55972.08779761487
+4,124,10,16,Yakkasaroy,Yangi,Yangi qurilish,197724.68548427438
+5,194,1,9,Chilonzor,Yangi,G‘isht,203629.8754543497
+3,47,4,9,Mirzo Ulug‘bek,Yangi,G‘isht,63661.73287684282
+5,200,2,5,Chilonzor,Ta’mirtalab,Panel,151704.3985363961
+5,141,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,120380.36886967461
+3,34,13,16,Uchtepa,Yangi,G‘isht,28500.33625946186
+1,165,9,9,Yunusobod,Ta’mirtalab,G‘isht,144080.3569097521
+4,25,9,9,Sergeli,Yangi,Yangi qurilish,33281.48379699451
+5,144,3,12,Sergeli,Yaxshi,Panel,93196.42658934554
+3,123,16,16,Mirzo Ulug‘bek,Yangi,Panel,122051.06253601771
+5,170,9,16,Olmazor,Ta’mirtalab,G‘isht,124210.5659867063
+3,98,9,9,Sergeli,Ta’mirtalab,G‘isht,68704.63182457113
+3,48,5,5,Yunusobod,Yaxshi,Panel,35877.27693249211
+5,100,2,12,Olmazor,Ta’mirtalab,G‘isht,78083.87791709955
+1,173,7,9,Sergeli,Ta’mirtalab,Panel,104065.4095727397
+3,210,2,9,Mirzo Ulug‘bek,Yangi,Panel,222593.1991524457
+1,65,5,5,Olmazor,Yaxshi,G‘isht,55840.40161024266
+4,93,5,16,Sergeli,Yangi,Panel,79834.6881584476
+5,195,5,5,Chilonzor,Ta’mirtalab,Panel,138793.36529591135
+5,86,9,9,Yunusobod,Yaxshi,Panel,74286.15373592608
+2,72,5,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,67524.86425126146
+4,187,1,5,Chilonzor,Yaxshi,Yangi qurilish,195359.077664774
+5,120,3,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,145010.62416988978
+5,138,12,12,Yakkasaroy,Yangi,G‘isht,210158.0152368514
+3,120,10,12,Olmazor,Ta’mirtalab,Panel,78630.77359873799
+1,142,5,5,Yunusobod,Yangi,G‘isht,161779.76086232212
+3,77,5,5,Yakkasaroy,Yaxshi,Panel,85573.81757433571
+4,167,3,5,Sergeli,Yaxshi,Yangi qurilish,157000.94889082713
+4,95,12,12,Yakkasaroy,Ta’mirtalab,Panel,85230.34395597574
+2,127,2,12,Uchtepa,Yaxshi,Yangi qurilish,120263.54505323766
+2,61,2,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,93465.68398864426
+4,27,13,16,Mirzo Ulug‘bek,Yangi,Panel,42127.908270202686
+3,136,7,9,Chilonzor,Yangi,Yangi qurilish,162010.0669397949
+3,52,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,61163.26248254938
+5,203,1,5,Chilonzor,Ta’mirtalab,G‘isht,160099.28039219548
+1,212,9,16,Uchtepa,Ta’mirtalab,Yangi qurilish,170593.96869664962
+2,86,5,16,Yunusobod,Ta’mirtalab,G‘isht,78833.66001932451
+5,81,12,12,Olmazor,Ta’mirtalab,Panel,62208.67105371432
+5,124,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,109508.75241640174
+2,64,13,16,Yunusobod,Ta’mirtalab,Yangi qurilish,66779.25046613469
+5,193,5,16,Chilonzor,Yangi,Yangi qurilish,232893.73262429895
+2,44,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,55731.445117277384
+1,113,14,16,Sergeli,Yangi,Yangi qurilish,104137.03009557357
+2,61,12,12,Mirzo Ulug‘bek,Yangi,G‘isht,76060.9653832535
+3,187,8,16,Sergeli,Yaxshi,G‘isht,158554.46153499896
+1,53,12,12,Olmazor,Yaxshi,Panel,27302.57031500738
+1,112,5,5,Chilonzor,Ta’mirtalab,G‘isht,85207.04007199747
+4,187,2,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,237521.02204863017
+4,110,5,5,Sergeli,Ta’mirtalab,Panel,58713.798942655034
+4,60,1,9,Yakkasaroy,Yaxshi,Yangi qurilish,96260.35431116237
+5,55,11,16,Yunusobod,Ta’mirtalab,Panel,40881.11565231012
+2,142,4,16,Yunusobod,Ta’mirtalab,Panel,102152.86750845138
+5,49,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,59896.7084438061
+2,94,9,9,Sergeli,Ta’mirtalab,G‘isht,75716.11594447609
+5,144,9,9,Uchtepa,Ta’mirtalab,Panel,84638.03322331994
+4,99,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,126965.68587564552
+2,186,10,12,Yakkasaroy,Yangi,Yangi qurilish,278973.33569138567
+2,159,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,221426.96723677134
+3,51,5,5,Chilonzor,Ta’mirtalab,Panel,29286.10314690017
+3,184,9,12,Mirzo Ulug‘bek,Yaxshi,Panel,183948.9697406276
+2,202,5,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,223401.34033715396
+2,64,2,12,Yunusobod,Yangi,Yangi qurilish,85469.53302700286
+5,94,15,16,Sergeli,Yaxshi,Panel,72713.27759873647
+4,102,8,12,Yunusobod,Yaxshi,Yangi qurilish,118445.91781667098
+1,107,1,12,Yunusobod,Yaxshi,Panel,98985.06748971876
+4,115,5,5,Mirzo Ulug‘bek,Yangi,Panel,118454.06552120915
+1,199,9,9,Uchtepa,Ta’mirtalab,G‘isht,141342.12604275142
+3,152,9,9,Sergeli,Yaxshi,Panel,100148.98100558066
+1,199,6,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,270148.26812700403
+4,93,9,9,Olmazor,Yangi,G‘isht,85729.52703530603
+1,127,12,12,Chilonzor,Yangi,Panel,112288.45018780585
+2,45,5,12,Mirzo Ulug‘bek,Yangi,Panel,47608.41177796124
+1,78,5,5,Yakkasaroy,Ta’mirtalab,Panel,89379.92187598877
+1,138,16,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,156265.56043622107
+1,58,12,12,Sergeli,Ta’mirtalab,G‘isht,33513.68031923866
+3,212,5,5,Sergeli,Yangi,Yangi qurilish,205856.2765234698
+5,77,1,5,Yakkasaroy,Yaxshi,Yangi qurilish,103094.12841338105
+2,56,4,16,Uchtepa,Yangi,G‘isht,52321.73151054213
+4,177,6,9,Uchtepa,Yangi,Panel,154520.30331865765
+3,42,5,5,Yakkasaroy,Yaxshi,G‘isht,59163.256951370175
+2,88,12,12,Uchtepa,Yaxshi,G‘isht,79558.10617322456
+1,63,5,5,Sergeli,Ta’mirtalab,G‘isht,36159.13034126683
+4,160,5,5,Chilonzor,Yangi,G‘isht,172611.07589992895
+1,189,2,16,Chilonzor,Ta’mirtalab,G‘isht,148060.9996291651
+3,63,5,5,Chilonzor,Yangi,Panel,56462.82560222937
+1,106,4,16,Yunusobod,Yangi,G‘isht,129130.01178875208
+4,118,12,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,167607.69269872698
+5,159,1,9,Chilonzor,Yangi,G‘isht,177911.73233043755
+2,93,9,9,Sergeli,Yaxshi,Yangi qurilish,82016.55869730074
+2,126,9,9,Mirzo Ulug‘bek,Yangi,Panel,141798.21945424165
+3,123,2,12,Sergeli,Yangi,Panel,95565.51864962988
+3,27,11,16,Yakkasaroy,Yaxshi,G‘isht,35969.164879447686
+2,136,9,9,Yunusobod,Yangi,Yangi qurilish,188063.507546153
+2,135,1,12,Sergeli,Ta’mirtalab,Yangi qurilish,91028.85905194623
+1,218,4,12,Uchtepa,Yangi,G‘isht,186552.2220148944
+2,124,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,92257.13794445238
+3,200,4,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,224787.07252340726
+4,93,10,16,Yakkasaroy,Ta’mirtalab,G‘isht,109630.21159402371
+4,160,5,5,Olmazor,Yangi,G‘isht,150447.1096968195
+3,200,3,9,Yakkasaroy,Yangi,Panel,256200.44388188774
+4,54,2,16,Olmazor,Yangi,Yangi qurilish,61157.638802796035
+3,135,11,16,Chilonzor,Yangi,G‘isht,145442.35794321177
+2,204,5,5,Chilonzor,Yaxshi,Yangi qurilish,206855.90208467285
+2,133,5,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,160500.85859613164
+3,199,5,9,Yunusobod,Ta’mirtalab,G‘isht,175376.13929287659
+2,106,1,9,Chilonzor,Ta’mirtalab,Panel,64160.56782975387
+4,197,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,208303.15934739797
+1,147,12,12,Yunusobod,Yaxshi,Panel,136755.75561004024
+1,118,5,5,Uchtepa,Yaxshi,Yangi qurilish,110502.8979289278
+3,66,6,12,Olmazor,Ta’mirtalab,Panel,53933.8154354647
+1,58,4,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,49881.75478595386
+1,81,5,5,Uchtepa,Yaxshi,Panel,63605.28082078896
+2,172,15,16,Olmazor,Ta’mirtalab,Yangi qurilish,131569.05097013232
+1,116,2,9,Yunusobod,Yangi,G‘isht,143094.50786832898
+2,100,14,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,114994.97420538189
+3,116,5,12,Uchtepa,Ta’mirtalab,G‘isht,80773.77444203309
+2,92,5,16,Yakkasaroy,Yaxshi,Yangi qurilish,129680.15891747063
+5,182,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,174781.3015506998
+1,101,16,16,Uchtepa,Yangi,G‘isht,95642.09592968349
+4,117,16,16,Sergeli,Yaxshi,Panel,88026.3936388982
+3,134,5,9,Yakkasaroy,Yangi,Yangi qurilish,215207.43789931486
+4,151,5,5,Uchtepa,Ta’mirtalab,Panel,95407.51234773056
+4,90,5,5,Olmazor,Yangi,Panel,90714.43983550418
+1,39,4,12,Mirzo Ulug‘bek,Yangi,G‘isht,55903.0613076377
+4,159,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,153047.56271230514
+2,134,1,5,Chilonzor,Ta’mirtalab,G‘isht,108916.25977486843
+4,151,3,12,Chilonzor,Ta’mirtalab,Panel,114640.9527420401
+2,131,10,12,Uchtepa,Yaxshi,Yangi qurilish,112072.42427139904
+2,124,11,16,Chilonzor,Yangi,Panel,127647.93165525513
+4,209,5,16,Olmazor,Ta’mirtalab,G‘isht,143214.52818062616
+5,35,9,9,Yunusobod,Yaxshi,Yangi qurilish,53722.54005604553
+5,42,9,9,Yakkasaroy,Yaxshi,Panel,52524.90286145919
+4,207,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,159975.32990055613
+3,197,5,5,Uchtepa,Yaxshi,G‘isht,154271.31632128914
+3,105,4,9,Mirzo Ulug‘bek,Yaxshi,Panel,108395.25061698424
+5,130,12,16,Uchtepa,Ta’mirtalab,G‘isht,84752.12179681312
+2,112,3,16,Yakkasaroy,Yangi,G‘isht,150359.27348639883
+5,219,3,16,Uchtepa,Ta’mirtalab,G‘isht,159285.70461964273
+4,113,6,9,Chilonzor,Ta’mirtalab,Panel,92061.581372655
+4,173,6,12,Yunusobod,Yaxshi,G‘isht,183857.85251949856
+3,96,3,12,Sergeli,Yaxshi,Panel,75647.40995375904
+5,99,1,5,Sergeli,Yangi,G‘isht,99762.57329708492
+4,156,9,9,Olmazor,Yangi,G‘isht,150427.0964817754
+1,102,11,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,109927.69173042744
+4,27,9,9,Sergeli,Yaxshi,G‘isht,26142.255828202335
+4,58,2,9,Sergeli,Ta’mirtalab,G‘isht,46717.59594457366
+5,195,9,9,Uchtepa,Yangi,G‘isht,174780.29575827275
+5,96,5,5,Chilonzor,Yangi,Yangi qurilish,109984.14740401803
+5,44,12,16,Chilonzor,Ta’mirtalab,Panel,44080.05227112707
+1,208,8,16,Sergeli,Yaxshi,Yangi qurilish,184004.43387522714
+4,219,4,16,Chilonzor,Yangi,G‘isht,234932.05030640357
+5,122,5,16,Yunusobod,Yangi,G‘isht,163803.4098062691
+5,147,3,9,Yakkasaroy,Ta’mirtalab,Panel,148930.8918669085
+3,172,5,5,Yunusobod,Yangi,Yangi qurilish,229555.19999844086
+5,37,7,9,Yunusobod,Yangi,Panel,35446.12973148412
+5,82,13,16,Mirzo Ulug‘bek,Yangi,Panel,92488.87857799782
+1,134,5,5,Sergeli,Ta’mirtalab,G‘isht,82387.9701050275
+5,132,3,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,165498.43834028422
+4,89,5,5,Olmazor,Yangi,Panel,70831.40441724604
+3,25,2,9,Yunusobod,Ta’mirtalab,Panel,18000.0
+1,210,1,5,Chilonzor,Ta’mirtalab,G‘isht,148165.93891578392
+5,144,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,144786.5485377563
+2,172,5,5,Uchtepa,Yangi,G‘isht,142796.11974093592
+3,110,8,12,Yunusobod,Yangi,G‘isht,132166.51571811782
+2,123,4,12,Chilonzor,Ta’mirtalab,Panel,88529.37532621791
+5,111,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,111352.2790331736
+3,108,9,16,Sergeli,Ta’mirtalab,Yangi qurilish,73627.92666550342
+1,155,4,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,185904.24477586843
+1,219,1,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,234572.21406490894
+5,176,8,12,Chilonzor,Yangi,G‘isht,193432.85649945043
+2,155,9,12,Sergeli,Yangi,Yangi qurilish,145617.3258741735
+4,27,13,16,Yunusobod,Yangi,G‘isht,37168.045479810346
+1,125,7,16,Chilonzor,Yaxshi,Panel,99654.51530804027
+5,211,2,12,Olmazor,Yaxshi,G‘isht,182560.38449917463
+4,102,15,16,Uchtepa,Yaxshi,Yangi qurilish,106362.9853611117
+2,132,7,12,Sergeli,Yaxshi,Yangi qurilish,117845.17068696153
+5,88,9,9,Uchtepa,Yaxshi,G‘isht,81464.88679468367
+2,62,1,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,46387.816954983784
+5,162,1,5,Yakkasaroy,Yaxshi,G‘isht,211370.16672280675
+3,86,1,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,79499.47963864842
+3,139,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,160674.39426460429
+1,140,4,16,Uchtepa,Yaxshi,Panel,102108.14621062604
+2,190,13,16,Sergeli,Ta’mirtalab,G‘isht,122113.80003839493
+1,207,16,16,Chilonzor,Yangi,Yangi qurilish,236867.48466594546
+5,132,5,5,Sergeli,Yaxshi,G‘isht,108011.10464966777
+1,34,9,9,Mirzo Ulug‘bek,Yangi,Yangi qurilish,43625.126317854636
+1,138,9,9,Yakkasaroy,Yangi,Yangi qurilish,214141.3889987285
+1,197,5,5,Yakkasaroy,Yangi,Panel,235439.5574854029
+5,118,12,12,Sergeli,Yangi,Yangi qurilish,130920.74836326073
+5,135,5,5,Uchtepa,Yaxshi,Panel,117862.05762276208
+4,173,4,12,Uchtepa,Ta’mirtalab,Panel,99978.98514628247
+1,110,2,12,Uchtepa,Ta’mirtalab,Yangi qurilish,82764.4685783305
+3,105,7,12,Sergeli,Ta’mirtalab,G‘isht,78869.98924435905
+5,119,8,16,Yunusobod,Yangi,Yangi qurilish,159504.44709684417
+1,191,6,16,Yunusobod,Yaxshi,Panel,167452.15759451274
+4,120,2,9,Olmazor,Yaxshi,Yangi qurilish,126387.1265245209
+1,88,9,12,Uchtepa,Yangi,Yangi qurilish,92668.18240973382
+5,141,8,16,Chilonzor,Yangi,Yangi qurilish,171656.62794432486
+3,160,16,16,Yunusobod,Yaxshi,Yangi qurilish,198480.3956008511
+5,202,12,12,Sergeli,Ta’mirtalab,Panel,124015.36362985426
+3,199,5,5,Yunusobod,Yaxshi,Panel,183825.72226625614
+4,177,9,9,Chilonzor,Yaxshi,Yangi qurilish,181320.27437260209
+5,174,6,16,Uchtepa,Ta’mirtalab,Yangi qurilish,129816.07366124193
+2,112,5,5,Chilonzor,Yaxshi,Yangi qurilish,125785.35083470032
+4,91,12,12,Yunusobod,Ta’mirtalab,Panel,77793.03075626466
+3,134,3,12,Uchtepa,Ta’mirtalab,G‘isht,91547.77697404512
+3,162,5,5,Chilonzor,Yangi,Yangi qurilish,202208.1407642204
+4,126,8,9,Olmazor,Yaxshi,Yangi qurilish,119521.51163845972
+2,65,5,16,Yakkasaroy,Yaxshi,G‘isht,90636.36674475252
+1,27,7,12,Yakkasaroy,Yangi,G‘isht,40715.133807363774
+3,36,15,16,Olmazor,Yangi,G‘isht,50530.802743247885
+5,108,9,9,Chilonzor,Yaxshi,Yangi qurilish,123243.29566589861
+1,179,6,16,Chilonzor,Yaxshi,G‘isht,169545.4116278849
+2,179,8,12,Yunusobod,Yaxshi,Panel,163421.09038801555
+4,182,9,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,210135.01874309577
+3,163,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,117372.30273757476
+4,29,8,9,Chilonzor,Yangi,Panel,23205.989605998995
+3,197,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,246750.6440357097
+5,209,5,5,Yakkasaroy,Yaxshi,G‘isht,265177.62966313155
+5,190,5,5,Yunusobod,Yaxshi,Panel,175527.861085305
+3,111,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,88871.5044624422
+3,66,6,9,Yunusobod,Ta’mirtalab,G‘isht,61835.93034958224
+2,201,6,16,Chilonzor,Ta’mirtalab,Yangi qurilish,172215.07157530187
+3,61,9,9,Yakkasaroy,Yangi,Panel,88969.63978675492
+5,178,11,16,Uchtepa,Yaxshi,Yangi qurilish,168400.9665414241
+3,213,3,16,Mirzo Ulug‘bek,Yangi,G‘isht,277956.8572591469
+4,200,15,16,Sergeli,Yaxshi,Panel,137786.56259588065
+3,126,5,12,Sergeli,Yangi,G‘isht,120429.83218033361
+4,187,2,16,Olmazor,Ta’mirtalab,Panel,112601.56148590593
+4,187,9,9,Olmazor,Yaxshi,G‘isht,157567.3179234882
+3,214,4,12,Uchtepa,Ta’mirtalab,G‘isht,159400.3370716414
+5,95,13,16,Olmazor,Yangi,Panel,78205.31624893045
+5,147,5,5,Uchtepa,Ta’mirtalab,G‘isht,89817.48397905317
+1,184,5,5,Uchtepa,Yaxshi,Panel,123582.32949042844
+2,69,5,5,Olmazor,Yangi,G‘isht,54090.2281986421
+5,68,8,12,Yakkasaroy,Yaxshi,Yangi qurilish,94374.39074303307
+3,100,6,9,Mirzo Ulug‘bek,Yangi,G‘isht,120869.87216447489
+2,95,9,9,Yakkasaroy,Yangi,Yangi qurilish,148837.73147153508
+4,171,6,16,Olmazor,Yangi,G‘isht,151644.00992267753
+4,207,5,5,Olmazor,Ta’mirtalab,Panel,134535.21246952735
+1,55,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,51026.84978784853
+1,88,8,9,Chilonzor,Yaxshi,G‘isht,83136.61965274977
+5,206,11,16,Yunusobod,Ta’mirtalab,Yangi qurilish,200233.76772858028
+4,140,4,12,Sergeli,Yangi,Panel,116922.53733935842
+2,65,9,12,Mirzo Ulug‘bek,Yangi,G‘isht,84553.31128685462
+5,142,12,12,Yakkasaroy,Yangi,Yangi qurilish,232860.91398819495
+1,195,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,148385.22360214283
+5,97,4,9,Chilonzor,Ta’mirtalab,Panel,68369.65125715757
+1,119,1,16,Yakkasaroy,Ta’mirtalab,G‘isht,126109.35140284568
+4,144,4,12,Yakkasaroy,Ta’mirtalab,Panel,139153.49221693072
+5,188,12,12,Olmazor,Yangi,Yangi qurilish,204277.7811245334
+4,135,5,5,Chilonzor,Yaxshi,Yangi qurilish,146652.41738753935
+4,211,1,12,Yakkasaroy,Yaxshi,Yangi qurilish,296265.80626474065
+2,172,9,9,Olmazor,Ta’mirtalab,G‘isht,119830.84669529695
+2,107,9,9,Yunusobod,Ta’mirtalab,G‘isht,98067.9270691326
+2,120,4,12,Mirzo Ulug‘bek,Yaxshi,Panel,128223.07388911485
+1,160,1,9,Chilonzor,Yangi,G‘isht,167856.07301988034
+2,38,3,12,Sergeli,Ta’mirtalab,G‘isht,25103.877950799768
+2,69,3,5,Olmazor,Ta’mirtalab,G‘isht,47095.95137130436
+4,71,4,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,88204.99292779568
+2,181,3,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,230962.3917508698
+1,185,11,16,Olmazor,Yangi,G‘isht,172603.27892962683
+4,184,4,16,Yakkasaroy,Ta’mirtalab,Panel,173316.68453312482
+3,45,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,45084.594839895566
+2,82,7,16,Olmazor,Ta’mirtalab,Panel,52051.47809379
+4,85,9,9,Yunusobod,Yaxshi,Panel,96440.18051149198
+2,29,11,16,Olmazor,Ta’mirtalab,G‘isht,24893.39368736183
+4,75,9,9,Yunusobod,Yangi,Panel,67271.8269616339
+1,109,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,114652.28161737746
+3,197,4,5,Yunusobod,Yaxshi,G‘isht,210339.02886575388
+3,58,9,16,Sergeli,Yangi,Panel,43006.2035966199
+2,192,7,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,219128.6308377041
+4,184,5,5,Yunusobod,Yaxshi,Yangi qurilish,216320.0558551685
+2,55,3,16,Olmazor,Yangi,Panel,54404.78496340346
+4,75,5,5,Uchtepa,Ta’mirtalab,G‘isht,48306.22059335246
+2,114,9,9,Chilonzor,Ta’mirtalab,G‘isht,89253.69901585055
+3,209,12,12,Yakkasaroy,Yangi,Yangi qurilish,326250.6601672887
+4,178,5,5,Olmazor,Ta’mirtalab,Panel,112060.61588276277
+5,214,2,16,Olmazor,Ta’mirtalab,G‘isht,154107.02118075703
+2,85,11,12,Yunusobod,Yangi,Panel,73263.76274817223
+3,202,5,16,Chilonzor,Yaxshi,Yangi qurilish,212369.1485070524
+3,211,6,16,Yakkasaroy,Ta’mirtalab,G‘isht,219708.5865763108
+5,141,2,16,Sergeli,Yangi,G‘isht,137147.0813939336
+5,55,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,54291.13700570112
+4,77,4,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,91406.93932145655
+5,50,1,5,Yakkasaroy,Ta’mirtalab,Panel,53446.566834637415
+1,182,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,214525.43014499277
+4,86,12,12,Yakkasaroy,Yaxshi,G‘isht,120933.92469612199
+5,161,3,5,Sergeli,Yaxshi,Yangi qurilish,147781.85801469753
+4,77,1,9,Uchtepa,Yaxshi,Yangi qurilish,87685.96886956903
+3,215,2,12,Olmazor,Yaxshi,Panel,153378.47389037954
+5,175,9,12,Chilonzor,Ta’mirtalab,Yangi qurilish,147079.432297394
+4,98,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,97392.9529552261
+5,117,5,5,Chilonzor,Yaxshi,Panel,99050.4858961811
+1,36,2,5,Uchtepa,Ta’mirtalab,G‘isht,18000.0
+4,51,2,16,Sergeli,Ta’mirtalab,Yangi qurilish,37733.08873505598
+3,219,9,9,Yunusobod,Yaxshi,Panel,204424.60349973105
+5,184,6,12,Olmazor,Yaxshi,Panel,138029.61965259022
+5,188,6,12,Yakkasaroy,Yaxshi,Yangi qurilish,259731.00082398753
+5,150,4,9,Chilonzor,Yaxshi,Panel,128262.61587711447
+2,68,12,12,Yunusobod,Yaxshi,G‘isht,75414.17111508039
+3,45,6,9,Olmazor,Yangi,G‘isht,50981.24349509873
+1,166,9,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,195293.54580406414
+5,89,12,16,Yakkasaroy,Yaxshi,G‘isht,124385.56913835696
+2,25,1,9,Uchtepa,Yangi,Panel,18000.0
+4,29,4,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,31086.88902520209
+3,133,12,12,Chilonzor,Ta’mirtalab,G‘isht,117746.30831040461
+5,188,5,5,Chilonzor,Yangi,Panel,169977.1145106183
+5,95,7,12,Uchtepa,Yangi,G‘isht,88683.81246789978
+4,219,3,16,Sergeli,Yaxshi,Yangi qurilish,186238.5781061369
+4,99,5,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,97433.97750847258
+1,167,16,16,Chilonzor,Yaxshi,G‘isht,158899.235527187
+5,72,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,62878.73290347916
+1,143,2,5,Chilonzor,Yangi,Panel,130027.37213212864
+3,78,12,16,Chilonzor,Yaxshi,Panel,65043.01598006567
+2,176,3,16,Sergeli,Ta’mirtalab,G‘isht,108270.89774022019
+2,113,5,16,Sergeli,Ta’mirtalab,Panel,60652.36404131735
+5,33,8,12,Yakkasaroy,Yangi,G‘isht,43632.28730831382
+2,73,5,5,Uchtepa,Ta’mirtalab,G‘isht,55870.182561749505
+3,93,9,9,Yunusobod,Yangi,G‘isht,119435.5797912069
+2,115,3,12,Yakkasaroy,Yangi,Panel,140681.89060434495
+5,77,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,85667.03839524991
+4,137,10,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,145666.57872675697
+3,212,5,5,Yunusobod,Yangi,Panel,219494.94576993654
+1,163,5,5,Olmazor,Ta’mirtalab,Panel,105650.87644595077
+1,85,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,54801.28747442896
+2,157,5,5,Sergeli,Yangi,G‘isht,138838.37951767424
+3,213,1,5,Chilonzor,Yangi,Panel,193082.99590769055
+5,72,16,16,Chilonzor,Yangi,G‘isht,87276.80761119182
+1,70,14,16,Olmazor,Ta’mirtalab,Panel,33015.31135938049
+3,32,3,12,Sergeli,Yaxshi,Panel,35454.234946244585
+2,189,9,9,Chilonzor,Yaxshi,Yangi qurilish,200636.4084732178
+1,187,5,5,Sergeli,Yaxshi,Yangi qurilish,173734.3140720168
+4,105,7,16,Uchtepa,Yaxshi,Panel,78028.78711299933
+4,195,15,16,Olmazor,Yaxshi,Panel,141155.67455660558
+5,152,9,16,Yunusobod,Yangi,G‘isht,191059.4455834463
+3,215,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,211858.17300644278
+2,204,3,5,Olmazor,Yangi,Yangi qurilish,206061.72053693497
+5,212,2,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,183801.30670070625
+2,101,9,9,Olmazor,Yangi,Panel,71608.49895268722
+4,148,6,9,Uchtepa,Yangi,G‘isht,140845.72201800538
+5,57,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,79575.68102117075
+1,199,2,5,Sergeli,Yaxshi,G‘isht,149339.14867062293
+5,87,13,16,Yakkasaroy,Yaxshi,Yangi qurilish,124789.11876902824
+2,112,5,5,Yakkasaroy,Ta’mirtalab,Panel,99095.71791049239
+3,140,15,16,Chilonzor,Ta’mirtalab,Yangi qurilish,134811.30843696152
+2,178,16,16,Uchtepa,Yaxshi,G‘isht,160660.02239506817
+1,167,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,175365.47247383685
+4,211,6,12,Yunusobod,Yaxshi,Yangi qurilish,255214.95238498962
+3,164,5,5,Sergeli,Yangi,Panel,133809.66946305748
+3,180,3,16,Mirzo Ulug‘bek,Yangi,Panel,184331.18979736813
+3,136,8,12,Olmazor,Yangi,Panel,117408.46360033314
+4,106,5,5,Olmazor,Yangi,Panel,83835.90193654942
+5,203,5,16,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,187634.988111652
+3,98,10,16,Sergeli,Yaxshi,G‘isht,88877.49079304034
+1,145,3,16,Chilonzor,Yaxshi,Panel,118497.31661774457
+2,81,9,9,Uchtepa,Yaxshi,G‘isht,75229.47686689242
+3,119,7,16,Yakkasaroy,Yangi,Yangi qurilish,195338.89237292568
+1,96,4,12,Sergeli,Ta’mirtalab,Yangi qurilish,57794.874980360226
+2,75,9,12,Sergeli,Yangi,Yangi qurilish,61101.76584127591
+2,185,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,211990.85095640225
+5,174,9,9,Sergeli,Ta’mirtalab,Yangi qurilish,138048.9839047803
+3,161,2,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,149917.84200596987
+5,41,9,12,Sergeli,Yaxshi,G‘isht,42250.804110091354
+3,73,5,5,Chilonzor,Ta’mirtalab,G‘isht,66401.11253753792
+3,67,9,9,Yunusobod,Yangi,G‘isht,89212.0339237871
+5,163,5,5,Uchtepa,Yangi,Panel,131215.36411315165
+4,199,2,9,Olmazor,Yaxshi,G‘isht,177388.00152970705
+2,98,3,16,Chilonzor,Yangi,G‘isht,103606.76453743308
+2,89,6,12,Yunusobod,Yangi,G‘isht,109561.07415540538
+4,133,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,143570.61596084523
+1,217,12,12,Chilonzor,Ta’mirtalab,G‘isht,162665.66835894572
+1,97,5,5,Mirzo Ulug‘bek,Yangi,Panel,98064.29463964156
+1,79,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,112363.15569907975
+4,126,8,16,Chilonzor,Yaxshi,Panel,101412.2426069674
+3,203,1,5,Mirzo Ulug‘bek,Yangi,Panel,219099.82323326104
+1,167,9,9,Mirzo Ulug‘bek,Yangi,G‘isht,208927.19864703296
+4,126,5,5,Chilonzor,Ta’mirtalab,Yangi qurilish,111692.65910666763
+4,167,9,12,Sergeli,Ta’mirtalab,G‘isht,117917.36057986051
+4,27,8,12,Yunusobod,Ta’mirtalab,Yangi qurilish,33675.77422947243
+1,171,5,16,Chilonzor,Yangi,Panel,149681.80493723706
+5,44,3,16,Chilonzor,Ta’mirtalab,Yangi qurilish,48020.92241190078
+1,101,12,12,Uchtepa,Yangi,G‘isht,88823.04825216174
+3,93,2,9,Chilonzor,Ta’mirtalab,G‘isht,87279.50219167638
+3,159,5,5,Uchtepa,Yaxshi,Yangi qurilish,147169.56430191104
+2,71,2,16,Yunusobod,Yangi,Yangi qurilish,90171.34608044587
+2,71,2,12,Chilonzor,Ta’mirtalab,Panel,51990.09710066618
+1,197,5,5,Yakkasaroy,Yaxshi,G‘isht,241639.94614708744
+3,118,12,12,Uchtepa,Yangi,Yangi qurilish,122443.32401995834
+4,169,9,9,Chilonzor,Ta’mirtalab,G‘isht,134399.74686716768
+2,138,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Panel,103237.56540544252
+3,145,8,9,Olmazor,Yaxshi,Panel,102203.88093550965
+5,158,2,16,Chilonzor,Yaxshi,Panel,150240.57267806004
+2,155,5,5,Yunusobod,Yangi,Yangi qurilish,203832.969831061
+2,202,9,16,Mirzo Ulug‘bek,Yaxshi,Panel,188720.2954299102
+1,178,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,130256.61610167795
+3,84,1,5,Olmazor,Yaxshi,Panel,67324.37966886681
+2,58,2,12,Sergeli,Ta’mirtalab,Yangi qurilish,39760.887775403804
+5,189,5,5,Sergeli,Yangi,Yangi qurilish,182472.11921519064
+2,97,14,16,Chilonzor,Yangi,Panel,90054.3864201225
+4,85,12,12,Yunusobod,Yangi,Yangi qurilish,115548.64092051634
+1,46,9,9,Uchtepa,Yangi,Yangi qurilish,44113.99264152821
+2,132,6,9,Olmazor,Ta’mirtalab,G‘isht,87048.50618364224
+1,124,8,16,Yunusobod,Yaxshi,Yangi qurilish,141986.48459477728
+3,186,9,16,Sergeli,Yangi,Yangi qurilish,180644.22113195035
+1,170,10,12,Olmazor,Yaxshi,G‘isht,138649.88285773614
+1,166,4,5,Olmazor,Ta’mirtalab,Yangi qurilish,127040.53944355152
+3,130,7,12,Uchtepa,Ta’mirtalab,G‘isht,104596.93188933253
+3,193,5,5,Yakkasaroy,Yangi,Yangi qurilish,308971.4336071928
+2,216,9,9,Chilonzor,Ta’mirtalab,Yangi qurilish,197414.0165503753
+3,183,12,12,Olmazor,Yaxshi,Yangi qurilish,167170.7314912787
+3,92,9,9,Chilonzor,Ta’mirtalab,G‘isht,86082.18354356274
+4,78,4,16,Sergeli,Yaxshi,Yangi qurilish,74572.89280639957
+3,25,7,16,Olmazor,Ta’mirtalab,Yangi qurilish,29547.400196178452
+5,218,5,5,Chilonzor,Ta’mirtalab,G‘isht,177995.540727313
+2,167,16,16,Olmazor,Ta’mirtalab,Panel,98194.72609463402
+1,207,6,16,Olmazor,Yangi,Panel,171119.30252093932
+3,178,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,133206.84059852007
+1,108,9,9,Mirzo Ulug‘bek,Yangi,Panel,102898.75575381621
+4,53,11,16,Yunusobod,Ta’mirtalab,Panel,44424.53449776467
+2,34,5,5,Sergeli,Yaxshi,Panel,31559.427212758816
+2,179,5,5,Yunusobod,Yangi,Panel,185776.5364857603
+3,84,12,12,Sergeli,Yangi,Yangi qurilish,88479.17731148568
+1,98,11,16,Yunusobod,Ta’mirtalab,G‘isht,81246.87912355784
+2,188,7,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,209369.16894163046
+5,118,7,16,Yakkasaroy,Yangi,Yangi qurilish,187734.73302725892
+4,210,10,12,Yunusobod,Ta’mirtalab,G‘isht,186029.98397507978
+3,131,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,97737.66971778305
+3,187,9,9,Sergeli,Yangi,Yangi qurilish,190606.89330531054
+3,49,12,12,Chilonzor,Yangi,G‘isht,58174.965788496935
+5,102,9,9,Olmazor,Ta’mirtalab,Yangi qurilish,85124.59353710574
+5,60,5,5,Olmazor,Yaxshi,Yangi qurilish,75374.60030619525
+3,36,5,5,Olmazor,Yangi,Panel,36265.35860186351
+5,218,10,12,Sergeli,Yaxshi,Yangi qurilish,202826.82846968205
+1,125,14,16,Sergeli,Ta’mirtalab,Yangi qurilish,91444.56337914713
+2,93,5,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,111611.586027924
+2,98,4,16,Yunusobod,Ta’mirtalab,Yangi qurilish,88806.84940931166
+4,71,4,12,Yunusobod,Yangi,G‘isht,91315.52383198559
+4,48,1,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,31544.454003282703
+3,203,11,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,227307.58599329274
+2,45,9,9,Olmazor,Ta’mirtalab,Panel,31302.59455446661
+3,100,10,16,Yakkasaroy,Yaxshi,Panel,110185.81073099398
+2,54,1,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,55205.73265398502
+3,206,6,16,Olmazor,Yangi,G‘isht,187870.7661326159
+2,65,5,5,Olmazor,Yangi,G‘isht,72432.24353045973
+5,101,1,5,Uchtepa,Ta’mirtalab,Panel,62329.43878528808
+4,171,10,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,228078.5731483781
+1,136,8,16,Yunusobod,Ta’mirtalab,G‘isht,122487.58492401769
+5,99,12,12,Chilonzor,Yangi,Yangi qurilish,122024.37470063717
+4,134,5,5,Yunusobod,Ta’mirtalab,Yangi qurilish,130411.90990057067
+2,110,10,16,Sergeli,Yaxshi,G‘isht,86377.78312407163
+3,81,9,9,Olmazor,Yaxshi,G‘isht,71695.37349718148
+1,141,9,9,Sergeli,Yaxshi,Panel,105169.00380847987
+1,96,9,9,Uchtepa,Yaxshi,Yangi qurilish,89008.05166816253
+3,212,9,9,Sergeli,Yaxshi,Panel,146994.7461767013
+4,115,9,9,Uchtepa,Yaxshi,G‘isht,103914.57019218805
+2,172,9,9,Yunusobod,Ta’mirtalab,G‘isht,151715.23329233358
+2,70,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,74062.45979292977
+5,150,5,5,Olmazor,Yaxshi,Panel,115199.83025791336
+5,134,6,9,Sergeli,Yaxshi,Yangi qurilish,126600.37271708998
+3,170,1,5,Yakkasaroy,Yangi,G‘isht,239517.86286765494
+1,115,11,12,Uchtepa,Ta’mirtalab,G‘isht,69840.74638684327
+4,165,5,16,Olmazor,Yangi,Panel,143370.47297769622
+4,36,14,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,58713.834065784264
+5,159,5,5,Sergeli,Ta’mirtalab,Panel,88174.58895556197
+5,171,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,175884.75688195266
+4,121,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,134833.1937695222
+1,31,9,9,Olmazor,Yaxshi,G‘isht,32972.73649800496
+2,135,9,9,Sergeli,Yangi,Yangi qurilish,134665.43727638447
+4,177,9,12,Chilonzor,Yaxshi,G‘isht,193499.69486179465
+4,114,9,9,Sergeli,Yangi,G‘isht,104320.55434548171
+3,43,8,12,Sergeli,Ta’mirtalab,G‘isht,42185.604190338345
+3,102,5,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,129586.43919478235
+4,218,10,16,Mirzo Ulug‘bek,Yangi,Yangi qurilish,300641.3914838254
+3,77,5,5,Sergeli,Yangi,Panel,62797.809575958265
+1,128,4,16,Uchtepa,Yaxshi,Yangi qurilish,114724.44503368517
+5,94,1,16,Chilonzor,Yaxshi,G‘isht,95656.08153868678
+2,163,1,12,Sergeli,Yaxshi,Panel,120098.04813068542
+2,108,10,16,Uchtepa,Yangi,Panel,80608.8240689949
+1,99,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,97264.81317499366
+3,137,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,185650.66327479723
+5,136,5,5,Yunusobod,Yaxshi,G‘isht,139508.13626269426
+1,122,2,16,Yunusobod,Ta’mirtalab,Panel,97389.05491345566
+2,75,3,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,83250.80097905669
+1,46,4,9,Olmazor,Yaxshi,G‘isht,35558.730181849816
+1,159,8,12,Yunusobod,Yangi,Yangi qurilish,213602.23696825586
+4,91,9,9,Yunusobod,Ta’mirtalab,G‘isht,74292.27781325765
+2,144,3,12,Uchtepa,Yangi,Panel,114196.98427081584
+4,98,2,16,Uchtepa,Yangi,Panel,80749.07994052333
+3,191,2,9,Yunusobod,Yangi,Yangi qurilish,251816.39060459734
+4,162,13,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,164954.8856066386
+1,103,1,12,Mirzo Ulug‘bek,Yaxshi,Panel,97129.12918906083
+2,89,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,83543.17604979582
+3,171,10,16,Yunusobod,Ta’mirtalab,Panel,130370.00520502454
+1,26,2,9,Chilonzor,Ta’mirtalab,Panel,27486.228054159197
+3,36,5,5,Sergeli,Ta’mirtalab,Panel,20611.190825592144
+3,41,5,9,Chilonzor,Yangi,Yangi qurilish,66290.85008571204
+3,92,9,16,Sergeli,Yaxshi,Panel,62305.83105736392
+3,121,3,12,Chilonzor,Yaxshi,G‘isht,119452.50990995993
+4,82,11,12,Yunusobod,Ta’mirtalab,G‘isht,80526.64827060433
+4,61,12,12,Chilonzor,Yaxshi,Panel,53101.83661520262
+1,86,1,5,Mirzo Ulug‘bek,Yangi,Panel,100380.81688093174
+4,121,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,102145.90259195703
+5,82,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,95453.83466595436
+5,136,1,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,120494.83702479128
+2,99,5,5,Uchtepa,Yaxshi,G‘isht,75921.05342663154
+4,207,9,12,Yakkasaroy,Yaxshi,Yangi qurilish,285603.85712302144
+5,218,5,16,Olmazor,Yangi,Panel,184864.33980753034
+2,152,5,5,Yunusobod,Yangi,Panel,161885.1797651945
+5,133,5,5,Yakkasaroy,Yangi,Panel,169133.20225351048
+4,31,11,16,Chilonzor,Yangi,Panel,33062.08990598091
+4,146,5,5,Yunusobod,Yaxshi,Yangi qurilish,172769.31355837127
+4,99,1,12,Chilonzor,Yangi,Panel,102418.46601884003
+4,81,13,16,Chilonzor,Yangi,Panel,80433.40522198557
+5,179,1,9,Yunusobod,Ta’mirtalab,Panel,134328.75397939546
+5,33,9,9,Yunusobod,Ta’mirtalab,Panel,25882.6966392319
+3,75,6,12,Mirzo Ulug‘bek,Yangi,Panel,92734.69853186054
+3,175,2,12,Olmazor,Ta’mirtalab,Panel,101921.12452207303
+4,205,12,16,Yunusobod,Yangi,Panel,215032.6719360513
+5,125,9,12,Sergeli,Yangi,Yangi qurilish,136708.89182579095
+2,128,11,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,145896.4973900667
+2,213,5,5,Mirzo Ulug‘bek,Yangi,G‘isht,257831.3803501445
+4,43,5,9,Uchtepa,Yangi,Panel,32556.148381305855
+5,118,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,140555.89507350133
+5,72,4,12,Yunusobod,Ta’mirtalab,Panel,54027.83815241608
+1,117,5,5,Yunusobod,Yangi,Yangi qurilish,149051.83797964195
+5,201,11,16,Yunusobod,Yangi,G‘isht,247006.40165101615
+4,141,16,16,Olmazor,Ta’mirtalab,Yangi qurilish,109684.54158100284
+1,218,1,16,Sergeli,Ta’mirtalab,Panel,125570.96583182152
+1,123,10,16,Yunusobod,Yangi,Panel,116315.43318474057
+2,193,5,5,Yakkasaroy,Ta’mirtalab,Panel,171128.86400460836
+5,58,12,12,Yakkasaroy,Yangi,Yangi qurilish,100802.7368577266
+4,87,7,12,Chilonzor,Yaxshi,G‘isht,91956.8500006125
+3,78,12,12,Uchtepa,Ta’mirtalab,Panel,44815.513704023826
+4,174,4,16,Olmazor,Yaxshi,Panel,123151.18471011409
+3,125,12,12,Yakkasaroy,Yaxshi,Panel,139764.13519822268
+5,68,5,5,Olmazor,Ta’mirtalab,G‘isht,45251.18680344371
+1,58,16,16,Chilonzor,Yaxshi,Panel,56436.2588737654
+2,99,4,9,Uchtepa,Ta’mirtalab,Panel,59915.586967566254
+2,54,5,9,Sergeli,Ta’mirtalab,G‘isht,33248.236754557205
+5,160,10,12,Uchtepa,Yangi,Panel,124024.9408519904
+3,190,9,16,Uchtepa,Ta’mirtalab,Yangi qurilish,137450.18167234957
+4,213,3,12,Sergeli,Ta’mirtalab,Yangi qurilish,146089.98006009465
+5,70,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,79168.43395633237
+1,110,7,12,Sergeli,Yaxshi,Yangi qurilish,90903.49715879935
+5,123,3,12,Yakkasaroy,Yaxshi,Yangi qurilish,178423.36645141442
+1,121,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,117923.34716350543
+4,113,12,12,Sergeli,Ta’mirtalab,Panel,74657.69400723831
+4,67,1,16,Uchtepa,Yaxshi,Yangi qurilish,66580.25938046677
+5,46,15,16,Yunusobod,Yangi,Panel,61321.12741256281
+1,103,9,9,Yakkasaroy,Ta’mirtalab,Panel,100966.37782580845
+5,42,5,12,Olmazor,Yangi,Yangi qurilish,51941.28660818491
+4,37,13,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,52194.772736797735
+1,127,12,12,Mirzo Ulug‘bek,Yangi,G‘isht,152754.44430683454
+3,192,9,9,Chilonzor,Yaxshi,Yangi qurilish,195144.4394463664
+5,130,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,170864.98431052218
+3,29,4,5,Sergeli,Yangi,Panel,30302.870130857988
+2,188,3,12,Uchtepa,Ta’mirtalab,Yangi qurilish,143086.64886561866
+2,158,4,16,Yakkasaroy,Yaxshi,Panel,168378.3875560243
+3,84,12,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,106518.88977347958
+5,78,5,16,Olmazor,Yangi,Panel,68166.28149071947
+4,200,6,12,Yunusobod,Ta’mirtalab,Yangi qurilish,189953.83536667863
+4,117,9,9,Yunusobod,Ta’mirtalab,G‘isht,103310.32918622269
+4,52,4,12,Yakkasaroy,Yaxshi,Yangi qurilish,87374.74550867504
+4,79,7,9,Olmazor,Yaxshi,Yangi qurilish,70595.11543093632
+3,76,5,5,Yunusobod,Yaxshi,Yangi qurilish,87279.90368463495
+4,103,5,12,Chilonzor,Ta’mirtalab,Yangi qurilish,111527.94307088615
+2,92,10,12,Olmazor,Yangi,G‘isht,94642.52128611169
+3,131,12,16,Sergeli,Ta’mirtalab,G‘isht,84102.8050047361
+2,88,5,5,Sergeli,Ta’mirtalab,Panel,44548.70416858785
+5,149,1,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,129663.16124323766
+4,121,5,5,Chilonzor,Ta’mirtalab,G‘isht,99612.78445044003
+3,208,9,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,168415.78030396064
+3,186,11,16,Yakkasaroy,Yangi,G‘isht,274668.0283643563
+3,89,8,9,Yakkasaroy,Yangi,Panel,98946.38672243767
+4,33,13,16,Uchtepa,Yangi,G‘isht,27073.140233277012
+2,139,10,12,Yunusobod,Yaxshi,G‘isht,148610.77124581533
+5,90,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,123616.35536308395
+2,200,9,9,Yunusobod,Yangi,Panel,210963.1662655838
+1,104,8,12,Yakkasaroy,Yaxshi,Panel,115307.19852940798
+4,81,5,5,Olmazor,Yangi,Yangi qurilish,80509.2806615774
+4,91,5,5,Uchtepa,Yaxshi,Panel,54873.59555585823
+2,193,11,16,Yunusobod,Yaxshi,Yangi qurilish,225868.37295633834
+4,46,5,5,Yakkasaroy,Ta’mirtalab,Panel,45752.218320490865
+4,211,5,5,Olmazor,Ta’mirtalab,Yangi qurilish,161547.40761641672
+4,70,6,16,Chilonzor,Yaxshi,Panel,59754.68116027853
+5,190,3,16,Sergeli,Ta’mirtalab,G‘isht,125001.0188671413
+5,131,7,16,Chilonzor,Yangi,Yangi qurilish,151735.06617426974
+3,136,5,5,Chilonzor,Yangi,Panel,135882.8406884831
+2,64,12,16,Chilonzor,Ta’mirtalab,Yangi qurilish,51101.72607265007
+1,165,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,118735.21261800565
+3,151,5,5,Sergeli,Yangi,Yangi qurilish,149723.01631284493
+4,118,15,16,Olmazor,Yangi,Yangi qurilish,130734.17417770342
+4,114,4,9,Sergeli,Yangi,Panel,86417.27878222357
+1,141,12,12,Olmazor,Yangi,Yangi qurilish,151418.56613975178
+4,116,2,5,Yakkasaroy,Yaxshi,G‘isht,147174.1686499037
+4,215,4,5,Olmazor,Yangi,G‘isht,204817.6883998333
+4,33,1,16,Chilonzor,Ta’mirtalab,Yangi qurilish,44453.84830678883
+3,73,7,12,Sergeli,Yaxshi,G‘isht,55534.21986485866
+1,190,3,16,Olmazor,Ta’mirtalab,Panel,117029.79063086439
+3,179,5,5,Uchtepa,Yaxshi,Panel,134271.47064238708
+4,92,3,16,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,90157.17971456211
+3,123,1,16,Yunusobod,Yangi,G‘isht,148817.9936557964
+3,30,8,16,Olmazor,Yaxshi,Yangi qurilish,45589.326228034086
+3,59,5,5,Chilonzor,Yangi,Yangi qurilish,72232.86493627419
+3,209,5,5,Olmazor,Ta’mirtalab,Panel,127754.80475021321
+2,150,6,12,Sergeli,Yaxshi,Panel,101792.57596979606
+4,32,5,5,Sergeli,Yangi,G‘isht,35130.76807296819
+2,179,1,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,146256.54086159196
+3,103,8,16,Chilonzor,Ta’mirtalab,Panel,70553.01028407735
+3,135,12,12,Sergeli,Yangi,Yangi qurilish,120856.79200178578
+4,192,3,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,156276.95818830933
+5,188,3,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,144368.3541327927
+4,51,5,5,Yunusobod,Yaxshi,Panel,56859.89687273463
+1,96,9,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,106020.98924377644
+4,78,5,5,Olmazor,Ta’mirtalab,Panel,57634.55117152485
+2,203,9,9,Uchtepa,Yaxshi,Yangi qurilish,175425.0155085381
+1,177,6,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,190747.51217507687
+1,151,5,5,Chilonzor,Yangi,Panel,135135.40583104323
+5,36,9,12,Chilonzor,Ta’mirtalab,Panel,21577.10568298888
+3,181,3,5,Yunusobod,Ta’mirtalab,G‘isht,168032.75435664994
+2,134,13,16,Chilonzor,Yangi,Panel,112986.51104527636
+1,78,10,16,Sergeli,Yaxshi,G‘isht,69893.73851685815
+4,111,4,12,Sergeli,Yangi,G‘isht,106399.51811137878
+4,111,5,5,Olmazor,Yaxshi,Panel,83678.31233977145
+2,82,10,12,Mirzo Ulug‘bek,Yangi,G‘isht,105243.2389661261
+1,202,12,12,Olmazor,Ta’mirtalab,Yangi qurilish,154144.44937414708
+2,203,9,9,Yunusobod,Ta’mirtalab,G‘isht,175704.56757474286
+4,34,6,9,Yunusobod,Ta’mirtalab,G‘isht,37299.795793338715
+1,207,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,155581.45663536052
+2,103,1,16,Uchtepa,Ta’mirtalab,Yangi qurilish,71163.24745116338
+1,180,5,5,Sergeli,Yangi,Yangi qurilish,177166.58719020724
+3,177,10,12,Sergeli,Ta’mirtalab,Yangi qurilish,112278.31487439276
+1,141,9,9,Sergeli,Ta’mirtalab,G‘isht,79765.54865064961
+1,170,4,12,Olmazor,Yangi,Yangi qurilish,178257.3032351168
+1,157,4,5,Yunusobod,Yangi,Yangi qurilish,201606.75799301272
+4,191,13,16,Chilonzor,Ta’mirtalab,Panel,126257.66687879214
+3,107,9,9,Yunusobod,Yaxshi,Panel,100744.23442187985
+5,169,11,16,Mirzo Ulug‘bek,Yangi,Panel,181581.33824331753
+2,215,5,5,Yunusobod,Yaxshi,Panel,190654.54931421563
+2,209,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,206485.4914224335
+2,53,4,12,Chilonzor,Yaxshi,Panel,32779.226440231825
+5,122,16,16,Sergeli,Yaxshi,Panel,94432.55050418907
+3,124,2,5,Sergeli,Yaxshi,Yangi qurilish,108418.55290889741
+2,146,10,12,Chilonzor,Yangi,G‘isht,162540.750540577
+4,151,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,204871.82993008007
+3,190,9,9,Yakkasaroy,Yaxshi,Panel,210297.30469127194
+1,128,4,5,Chilonzor,Yangi,G‘isht,135031.11113197557
+4,161,5,5,Sergeli,Ta’mirtalab,Panel,95164.76773758413
+1,200,3,16,Olmazor,Yaxshi,Panel,144394.73926897132
+1,44,3,12,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,51075.10608059539
+4,150,7,16,Chilonzor,Yaxshi,G‘isht,138576.21016628345
+3,96,12,12,Yakkasaroy,Ta’mirtalab,Yangi qurilish,117208.17634622905
+2,201,5,12,Uchtepa,Yaxshi,G‘isht,174811.30414924835
+1,132,5,5,Mirzo Ulug‘bek,Yangi,Panel,150263.97216483118
+3,142,10,16,Olmazor,Yaxshi,Panel,101929.64557805815
+4,172,5,5,Uchtepa,Yangi,G‘isht,155972.47007319066
+2,72,5,5,Yunusobod,Yaxshi,G‘isht,75223.96408907037
+3,130,4,12,Sergeli,Yaxshi,Yangi qurilish,115183.05688606534
+2,175,12,12,Chilonzor,Yaxshi,Panel,143227.753733179
+5,176,5,5,Yakkasaroy,Yaxshi,Panel,189509.46502132752
+4,69,4,12,Uchtepa,Yaxshi,Yangi qurilish,57084.46699745487
+2,188,12,12,Uchtepa,Ta’mirtalab,Panel,109463.78499229808
+3,56,9,9,Yunusobod,Ta’mirtalab,Yangi qurilish,34518.76484417247
+5,76,2,12,Sergeli,Ta’mirtalab,Panel,48799.55467444724
+2,192,12,12,Chilonzor,Yangi,Yangi qurilish,217570.82054532808
+1,145,9,9,Yunusobod,Yaxshi,Yangi qurilish,173821.25442298347
+2,130,5,5,Olmazor,Yangi,G‘isht,130661.26670118347
+4,133,9,9,Sergeli,Yaxshi,Yangi qurilish,127369.69744161156
+5,213,4,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,213538.87827161083
+2,69,3,9,Uchtepa,Yaxshi,Yangi qurilish,56324.31392223782
+1,83,3,12,Olmazor,Ta’mirtalab,Yangi qurilish,58076.794440366975
+1,120,3,9,Chilonzor,Ta’mirtalab,G‘isht,95582.5694406791
+3,189,10,12,Chilonzor,Ta’mirtalab,G‘isht,139037.51341223228
+1,131,12,12,Sergeli,Ta’mirtalab,G‘isht,94925.73968151622
+1,166,8,9,Uchtepa,Ta’mirtalab,G‘isht,108689.29479331733
+4,184,1,12,Yunusobod,Ta’mirtalab,Yangi qurilish,183283.66487087903
+5,198,7,16,Yakkasaroy,Yangi,Panel,233425.6902607105
+2,114,12,16,Olmazor,Yangi,Yangi qurilish,113051.81283257072
+3,114,14,16,Uchtepa,Yaxshi,Yangi qurilish,92404.58555323353
+3,40,5,5,Sergeli,Ta’mirtalab,Panel,33218.69170970749
+4,40,6,16,Uchtepa,Yaxshi,G‘isht,37088.669190812376
+5,120,11,12,Uchtepa,Yangi,Yangi qurilish,129451.88219733554
+5,171,2,9,Olmazor,Ta’mirtalab,Yangi qurilish,135382.68543514548
+2,188,7,9,Sergeli,Ta’mirtalab,G‘isht,127122.35185043034
+5,104,5,5,Uchtepa,Yaxshi,Yangi qurilish,96800.62790734458
+1,136,1,16,Chilonzor,Ta’mirtalab,Panel,89755.3936684196
+5,183,1,16,Chilonzor,Ta’mirtalab,Yangi qurilish,160921.57177773988
+1,87,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,93275.93575702698
+1,55,4,12,Sergeli,Yangi,Panel,45777.88973791718
+1,204,3,12,Uchtepa,Yangi,Yangi qurilish,220779.61974604774
+1,131,5,5,Sergeli,Yaxshi,Yangi qurilish,125116.61382796743
+3,55,5,12,Yunusobod,Ta’mirtalab,G‘isht,40435.13289171735
+4,74,16,16,Uchtepa,Ta’mirtalab,G‘isht,53811.02439347284
+4,88,9,9,Chilonzor,Yangi,G‘isht,95724.71703827428
+1,64,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,63685.00812526498
+2,110,5,16,Olmazor,Yaxshi,G‘isht,92250.3882430921
+1,183,9,9,Uchtepa,Ta’mirtalab,Panel,107834.18770340332
+1,168,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,158440.21940317922
+4,203,4,9,Chilonzor,Yangi,Panel,178788.5147259437
+4,187,5,5,Chilonzor,Yaxshi,Panel,169807.655664166
+2,85,9,9,Uchtepa,Yangi,Panel,68871.78858835361
+2,36,2,12,Yunusobod,Yaxshi,Yangi qurilish,38034.20984745138
+5,54,5,5,Sergeli,Ta’mirtalab,G‘isht,43856.1726629465
+3,179,3,12,Mirzo Ulug‘bek,Ta’mirtalab,Panel,134644.89080255866
+2,91,11,16,Yunusobod,Ta’mirtalab,Yangi qurilish,87228.51097767806
+5,165,8,9,Sergeli,Yaxshi,G‘isht,127648.9833949139
+1,114,1,16,Olmazor,Yangi,Yangi qurilish,112444.0080843427
+2,199,9,9,Yakkasaroy,Yaxshi,G‘isht,248944.3115185189
+4,124,11,12,Yakkasaroy,Yaxshi,Yangi qurilish,182978.54554318864
+3,200,5,5,Yakkasaroy,Yaxshi,Panel,221716.2990499405
+1,73,9,9,Sergeli,Yangi,Panel,60691.23823362361
+5,176,13,16,Olmazor,Ta’mirtalab,G‘isht,127121.67276613413
+2,127,12,12,Sergeli,Yaxshi,Yangi qurilish,117593.91913940231
+4,62,12,12,Yunusobod,Yaxshi,Yangi qurilish,71836.02474926892
+2,70,9,12,Yunusobod,Yangi,Yangi qurilish,88667.89135761914
+4,86,1,5,Sergeli,Yangi,Yangi qurilish,91503.8059644697
+5,55,6,16,Sergeli,Yaxshi,Panel,42711.54196482335
+4,207,9,9,Mirzo Ulug‘bek,Yaxshi,Panel,199103.1019856416
+5,66,2,5,Olmazor,Ta’mirtalab,G‘isht,51354.07369355513
+3,141,2,16,Mirzo Ulug‘bek,Ta’mirtalab,Panel,120555.5736946496
+1,136,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,136914.89406241267
+3,130,15,16,Yakkasaroy,Yangi,Yangi qurilish,199683.52255633564
+3,147,6,9,Yunusobod,Yangi,Yangi qurilish,182964.85724521024
+4,203,5,5,Sergeli,Yangi,G‘isht,179943.81414423036
+2,213,5,5,Uchtepa,Yangi,Panel,161418.3190473083
+4,195,5,12,Uchtepa,Ta’mirtalab,Panel,121497.51421519398
+3,114,4,12,Yakkasaroy,Yangi,Panel,147228.51359903402
+4,166,5,5,Yunusobod,Ta’mirtalab,Panel,122173.54181025313
+3,61,9,9,Yakkasaroy,Yaxshi,G‘isht,75815.21906939348
+2,197,5,5,Chilonzor,Yaxshi,Yangi qurilish,195582.3029328418
+2,63,12,12,Sergeli,Ta’mirtalab,Panel,38650.97240289794
+5,47,2,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,59950.03322178683
+1,186,7,9,Chilonzor,Yangi,Yangi qurilish,220443.73181335302
+2,172,10,16,Yakkasaroy,Ta’mirtalab,G‘isht,182460.8334146363
+3,51,2,9,Olmazor,Yangi,G‘isht,55877.34731186519
+1,213,5,5,Yunusobod,Yaxshi,G‘isht,215797.9367413927
+5,46,9,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,58286.180762150325
+2,34,5,16,Uchtepa,Yangi,Yangi qurilish,42668.71248083083
+2,211,4,16,Sergeli,Yaxshi,Panel,141544.45522999283
+2,68,1,12,Olmazor,Yaxshi,G‘isht,48862.52181595123
+1,70,9,9,Yakkasaroy,Ta’mirtalab,G‘isht,78473.23226916578
+4,179,16,16,Yakkasaroy,Ta’mirtalab,G‘isht,185649.38753240634
+3,143,1,12,Yakkasaroy,Yaxshi,G‘isht,190085.64045857472
+2,126,7,16,Yakkasaroy,Ta’mirtalab,G‘isht,131978.64431453796
+5,217,11,12,Yunusobod,Ta’mirtalab,Yangi qurilish,210942.96662114296
+4,41,7,12,Chilonzor,Yangi,Panel,51745.980792301896
+3,205,11,16,Olmazor,Ta’mirtalab,Panel,115627.48347560839
+3,77,12,16,Yakkasaroy,Ta’mirtalab,Panel,81445.37766760206
+4,146,12,12,Yakkasaroy,Yangi,G‘isht,206162.42602895154
+1,88,5,5,Sergeli,Ta’mirtalab,G‘isht,59229.868092054065
+5,82,9,9,Mirzo Ulug‘bek,Yangi,Panel,94331.10327026629
+2,87,5,12,Uchtepa,Yaxshi,Panel,60123.22114684378
+1,134,3,12,Yakkasaroy,Ta’mirtalab,G‘isht,133841.3275144999
+3,196,2,9,Yakkasaroy,Ta’mirtalab,Yangi qurilish,222041.47577172655
+5,46,2,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,52525.1625553468
+4,154,14,16,Yunusobod,Ta’mirtalab,Panel,132745.7001791622
+2,192,1,16,Yunusobod,Yangi,Yangi qurilish,247910.53669053307
+2,168,5,5,Yunusobod,Ta’mirtalab,Panel,134889.10915379462
+3,216,9,9,Yunusobod,Yaxshi,Panel,206159.82423074605
+2,27,9,9,Yunusobod,Ta’mirtalab,Panel,25344.821303219607
+5,95,2,16,Yunusobod,Yaxshi,Panel,92374.58627856917
+2,108,14,16,Uchtepa,Yangi,G‘isht,101420.70200602249
+2,129,7,9,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,160558.05348715206
+1,86,1,9,Olmazor,Ta’mirtalab,Panel,52324.49899387757
+4,74,3,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,61887.54956081638
+1,191,5,5,Olmazor,Yaxshi,Yangi qurilish,163314.3014443743
+5,70,9,9,Olmazor,Yangi,Panel,73086.10345477653
+5,211,9,9,Olmazor,Ta’mirtalab,G‘isht,133985.28512909944
+1,32,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,27261.745498574535
+1,107,12,12,Chilonzor,Ta’mirtalab,Yangi qurilish,90026.78540579278
+5,143,5,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,148383.62044805163
+1,214,4,9,Sergeli,Ta’mirtalab,Yangi qurilish,145038.1121819787
+3,174,9,9,Sergeli,Yaxshi,Yangi qurilish,156454.2036715718
+5,27,6,9,Sergeli,Ta’mirtalab,G‘isht,26227.862822137973
+1,170,5,5,Uchtepa,Yaxshi,Yangi qurilish,169004.0763573184
+4,88,11,12,Yunusobod,Ta’mirtalab,G‘isht,82840.17430236275
+2,192,3,9,Yakkasaroy,Yangi,G‘isht,280456.00819438294
+3,176,15,16,Yakkasaroy,Yangi,G‘isht,241059.98310958775
+5,62,3,9,Yunusobod,Yangi,G‘isht,87261.35556729497
+4,95,16,16,Sergeli,Yaxshi,Panel,71424.77646921949
+2,185,5,9,Chilonzor,Ta’mirtalab,G‘isht,146915.16394618258
+5,204,5,5,Uchtepa,Yangi,Panel,166651.6755324925
+3,142,5,9,Chilonzor,Ta’mirtalab,Yangi qurilish,135102.30311351264
+1,67,9,16,Chilonzor,Ta’mirtalab,G‘isht,54643.82652719672
+2,100,1,9,Yunusobod,Ta’mirtalab,G‘isht,84261.5066802925
+2,180,3,16,Uchtepa,Yaxshi,G‘isht,143581.4027447356
+4,141,9,12,Uchtepa,Yangi,Panel,120039.2487101206
+5,64,12,12,Uchtepa,Yaxshi,Yangi qurilish,66712.46047843083
+1,80,16,16,Olmazor,Yangi,Panel,55297.84119682439
+4,63,12,12,Uchtepa,Yangi,G‘isht,66022.49185508549
+5,116,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,119317.2146807565
+5,111,5,5,Chilonzor,Yaxshi,Panel,99509.4271284666
+4,130,12,12,Yakkasaroy,Ta’mirtalab,G‘isht,133960.59874962913
+2,209,6,12,Yunusobod,Yaxshi,Yangi qurilish,242241.41872461644
+1,152,5,5,Yunusobod,Yaxshi,Panel,135169.1450243685
+5,139,12,12,Sergeli,Ta’mirtalab,Yangi qurilish,115418.53039102998
+3,96,9,12,Yunusobod,Yaxshi,G‘isht,108214.41037701514
+2,148,2,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,155925.10251499765
+4,211,1,5,Mirzo Ulug‘bek,Yangi,Panel,245376.33766250877
+4,26,5,5,Chilonzor,Yaxshi,G‘isht,30669.48472254461
+5,93,5,5,Sergeli,Ta’mirtalab,Yangi qurilish,82861.78821095794
+5,36,5,5,Olmazor,Ta’mirtalab,Panel,23955.54217364682
+5,64,5,5,Yakkasaroy,Ta’mirtalab,Yangi qurilish,87475.58771454095
+1,38,9,12,Chilonzor,Yangi,G‘isht,36135.23249171002
+1,140,9,9,Olmazor,Yaxshi,G‘isht,117583.80164499246
+2,184,5,5,Yakkasaroy,Yangi,Yangi qurilish,288510.18476942804
+4,208,5,5,Yunusobod,Ta’mirtalab,Panel,164477.0149953723
+3,71,10,12,Uchtepa,Yaxshi,G‘isht,53259.16432618043
+5,161,9,16,Uchtepa,Yangi,Yangi qurilish,160500.87749492435
+5,89,2,16,Yakkasaroy,Ta’mirtalab,Panel,89636.00551201083
+5,86,11,16,Yakkasaroy,Ta’mirtalab,Yangi qurilish,101616.46233911483
+1,143,3,9,Uchtepa,Yangi,G‘isht,121065.75469240105
+4,157,6,12,Yunusobod,Yangi,Panel,164269.41922570197
+5,138,5,5,Mirzo Ulug‘bek,Yangi,Panel,150977.53321019548
+5,44,2,5,Yakkasaroy,Yangi,G‘isht,70225.30737850789
+2,105,5,5,Mirzo Ulug‘bek,Yaxshi,G‘isht,120769.31858615745
+4,80,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,87258.01383404179
+3,25,9,9,Chilonzor,Yangi,Panel,21997.87488569415
+1,32,5,5,Yunusobod,Yaxshi,Yangi qurilish,35740.01495336663
+2,112,6,16,Mirzo Ulug‘bek,Yaxshi,Panel,113560.22650637088
+2,44,7,12,Olmazor,Ta’mirtalab,G‘isht,29416.600364220187
+5,169,1,12,Mirzo Ulug‘bek,Yaxshi,G‘isht,188947.5516187161
+1,35,4,5,Yunusobod,Ta’mirtalab,G‘isht,21947.655978334835
+1,70,13,16,Olmazor,Ta’mirtalab,Panel,42150.806944341966
+3,217,2,5,Mirzo Ulug‘bek,Yangi,G‘isht,271378.36202094366
+3,163,8,16,Uchtepa,Yangi,G‘isht,138300.6140800949
+3,133,3,12,Chilonzor,Yangi,Panel,117195.4925196448
+1,27,5,5,Chilonzor,Yangi,Yangi qurilish,23296.349719293048
+3,33,5,5,Uchtepa,Yaxshi,Yangi qurilish,38656.03954071933
+5,202,8,12,Chilonzor,Yangi,Panel,176796.99672259638
+1,180,13,16,Chilonzor,Yaxshi,G‘isht,169671.05011876754
+4,210,5,9,Sergeli,Yangi,G‘isht,195392.18400714608
+1,182,5,5,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,219764.94071927576
+2,25,5,9,Yakkasaroy,Ta’mirtalab,G‘isht,25755.01868764681
+5,182,9,9,Mirzo Ulug‘bek,Yaxshi,G‘isht,207922.74451404187
+2,114,2,9,Mirzo Ulug‘bek,Yaxshi,Panel,116136.52645323574
+3,160,5,16,Yakkasaroy,Yaxshi,Panel,175160.52453139776
+2,105,9,9,Yunusobod,Yangi,Panel,94604.42798592923
+4,165,5,5,Yunusobod,Yaxshi,G‘isht,187230.01314894677
+3,189,5,12,Yunusobod,Ta’mirtalab,G‘isht,170318.90725789202
+3,215,5,12,Chilonzor,Yangi,Yangi qurilish,251436.1036274409
+5,130,5,12,Yakkasaroy,Ta’mirtalab,Panel,108796.18298646607
+3,79,5,12,Yakkasaroy,Yangi,Yangi qurilish,123645.87407941419
+3,144,9,9,Chilonzor,Yangi,G‘isht,149948.91800463136
+5,122,9,9,Yakkasaroy,Yangi,Panel,145935.62479073092
+3,64,5,5,Olmazor,Yangi,Yangi qurilish,68775.57470044859
+5,166,5,5,Chilonzor,Yangi,Yangi qurilish,194839.85524426535
+4,40,9,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,42059.99778280772
+5,103,9,9,Uchtepa,Ta’mirtalab,Panel,70458.28138287467
+3,160,7,12,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,149018.33891077575
+3,204,16,16,Chilonzor,Yangi,Yangi qurilish,235785.3136497431
+1,146,5,12,Yakkasaroy,Ta’mirtalab,Panel,125674.64206447636
+1,215,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,163084.20929201224
+1,187,1,5,Yunusobod,Yangi,Panel,188953.10050434346
+4,71,5,5,Chilonzor,Yaxshi,G‘isht,76332.201198443
+2,189,9,9,Uchtepa,Ta’mirtalab,Yangi qurilish,132567.01415742777
+2,90,5,5,Olmazor,Yangi,Panel,84194.0149137864
+4,148,8,16,Sergeli,Yangi,G‘isht,139988.92194232965
+2,64,3,9,Chilonzor,Yaxshi,G‘isht,45179.46805931923
+1,129,12,12,Uchtepa,Yaxshi,Panel,90871.27002378553
+3,157,5,5,Yakkasaroy,Yaxshi,Panel,179411.78818194268
+3,203,5,5,Yakkasaroy,Ta’mirtalab,G‘isht,215018.35840304516
+1,208,5,5,Uchtepa,Yaxshi,Panel,142027.78376183193
+2,181,1,9,Yakkasaroy,Ta’mirtalab,Panel,161560.72343230783
+2,133,9,9,Yunusobod,Yangi,Panel,138625.27166311163
+4,197,9,9,Yunusobod,Yangi,Panel,210174.05165505156
+2,45,13,16,Uchtepa,Yangi,G‘isht,34285.68348719596
+1,219,2,12,Yakkasaroy,Yangi,Yangi qurilish,333233.0607039624
+2,64,8,12,Sergeli,Yangi,Yangi qurilish,75309.89383243863
+3,103,5,5,Sergeli,Ta’mirtalab,Panel,61572.62895132608
+4,201,5,9,Yunusobod,Yangi,G‘isht,253016.49188970754
+1,164,12,12,Mirzo Ulug‘bek,Yangi,Yangi qurilish,239953.93874559767
+5,190,4,12,Uchtepa,Yangi,G‘isht,175233.37375574766
+2,159,2,16,Yunusobod,Yangi,Yangi qurilish,200624.04858115566
+2,142,4,9,Uchtepa,Yangi,Panel,110773.09037993044
+1,58,9,9,Yunusobod,Yangi,Panel,67282.84466471676
+2,219,2,16,Mirzo Ulug‘bek,Yaxshi,Yangi qurilish,272221.27316654584
+3,149,9,9,Chilonzor,Yangi,G‘isht,175655.27365351954
+4,155,3,12,Sergeli,Yangi,Yangi qurilish,155091.48412444422
+4,108,5,5,Mirzo Ulug‘bek,Ta’mirtalab,Panel,91825.41535109119
+3,210,5,5,Yakkasaroy,Yangi,Panel,251772.69726879545
+1,112,1,5,Sergeli,Yangi,Panel,69650.80582904551
+2,62,4,9,Sergeli,Yangi,Yangi qurilish,62474.54546528524
+4,60,10,16,Uchtepa,Yaxshi,Panel,39810.597350691896
+4,161,1,5,Yakkasaroy,Ta’mirtalab,Panel,151575.24182118784
+3,170,8,16,Yunusobod,Ta’mirtalab,Panel,118107.32341649543
+3,65,10,16,Sergeli,Ta’mirtalab,G‘isht,41556.156210336005
+3,161,4,5,Chilonzor,Yangi,G‘isht,175222.294823663
+5,219,3,5,Olmazor,Yaxshi,Yangi qurilish,209007.77908818529
+3,128,8,16,Mirzo Ulug‘bek,Yaxshi,G‘isht,143564.44489140558
+3,214,12,12,Olmazor,Ta’mirtalab,G‘isht,162290.53059155223
+2,55,1,5,Yunusobod,Yaxshi,G‘isht,71124.76363275925
+3,103,6,16,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,92016.1422950715
+4,133,12,12,Sergeli,Ta’mirtalab,Yangi qurilish,110274.57484061133
+5,94,6,12,Sergeli,Ta’mirtalab,Panel,70844.56541713618
+4,44,6,12,Chilonzor,Ta’mirtalab,Panel,34175.89456872479
+4,114,5,5,Chilonzor,Ta’mirtalab,G‘isht,93897.56529853902
+4,91,8,9,Uchtepa,Ta’mirtalab,G‘isht,65608.82490467711
+1,64,5,5,Yakkasaroy,Yaxshi,Yangi qurilish,84891.50397697714
+2,97,12,12,Olmazor,Yaxshi,G‘isht,79965.58508266845
+2,106,1,16,Chilonzor,Yaxshi,G‘isht,110910.84672057787
+4,197,12,12,Yakkasaroy,Ta’mirtalab,Panel,181852.28493047727
+4,120,7,12,Sergeli,Yangi,Panel,92875.84794409787
+1,106,5,5,Uchtepa,Yaxshi,Panel,68462.02552968956
+1,100,12,12,Sergeli,Yaxshi,G‘isht,75112.2824090124
+3,141,16,16,Sergeli,Yaxshi,G‘isht,114176.34105677306
+5,78,3,5,Mirzo Ulug‘bek,Yaxshi,Panel,86233.00426749719
+1,195,4,5,Uchtepa,Yangi,G‘isht,171339.27239874582
+5,106,12,12,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,117017.51269288779
+1,108,5,5,Yunusobod,Yangi,Panel,111970.81086408843
+2,37,5,5,Olmazor,Yangi,Panel,33410.96062645784
+4,197,11,16,Uchtepa,Yangi,Yangi qurilish,206775.71496294846
+4,116,5,5,Olmazor,Yaxshi,Panel,94010.03166660863
+5,51,1,9,Yunusobod,Yangi,G‘isht,58526.56169828488
+1,58,2,9,Olmazor,Ta’mirtalab,G‘isht,33929.900302245165
+1,96,9,9,Mirzo Ulug‘bek,Ta’mirtalab,G‘isht,85722.41475860993
+3,177,2,9,Yunusobod,Yaxshi,Yangi qurilish,210974.4733497027
+3,43,1,9,Uchtepa,Ta’mirtalab,Yangi qurilish,44389.72675895161
+2,48,4,16,Uchtepa,Yangi,Panel,40436.69891810563
+4,134,5,5,Mirzo Ulug‘bek,Yangi,Yangi qurilish,196051.92994171148
+2,122,5,5,Chilonzor,Yaxshi,Yangi qurilish,123624.35915974154
+5,211,9,9,Yunusobod,Ta’mirtalab,Panel,160190.89274718365
+1,171,11,16,Yakkasaroy,Yaxshi,G‘isht,213177.56372057475
+4,153,9,9,Chilonzor,Ta’mirtalab,G‘isht,118259.72358338536
+3,90,5,5,Yunusobod,Yaxshi,Yangi qurilish,115846.62913266224
+1,147,7,12,Yunusobod,Yaxshi,G‘isht,138309.14907410627
+4,138,9,12,Uchtepa,Ta’mirtalab,Panel,80637.46194600644
+1,79,9,9,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,86216.73632129023
+3,97,5,5,Mirzo Ulug‘bek,Yaxshi,Panel,93000.02987305023
+4,206,12,16,Mirzo Ulug‘bek,Ta’mirtalab,Yangi qurilish,214419.30805703124

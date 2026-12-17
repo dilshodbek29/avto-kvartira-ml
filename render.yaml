@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: avto-kvartira-narx-baholash
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python train_models.py
+    startCommand: gunicorn app:app
